@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Jogo base, ROMs e binarios (direitos autorais)
+Jogo_base/
+*.nes
+*.exe
+*.pck
+*.dll
+
+# Modelos e logs de treino
+models/*
+!models/.gitkeep
+runs/
+logs/
+tensorboard/
+wandb/
+*.zip
+*.pt
+*.pth
+
+# Videos pesados
+results/*.mp4
+!results/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
