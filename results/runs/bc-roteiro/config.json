@@ -1,0 +1,10 @@
+{
+  "algo": "ppo",
+  "reward": "R0",
+  "steps": 1,
+  "perfil": "mario",
+  "demos": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/demos/*.npz",
+  "epocas": 10,
+  "acuracia_treino": 1.0,
+  "acuracia_validacao": 1.0
+}

@@ -1,19 +1,24 @@
 """Launch the game, play with policy advice, train PPO or DQN, evaluate or measure speed."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import csv
 import json
 from pathlib import Path
 import re
 import shutil
 import time
+from copy import deepcopy
 import zipfile
 
+import gymnasium as gym
 import numpy as np
 import torch
 from stable_baselines3 import PPO
 from stable_baselines3.common.callbacks import CheckpointCallback
 from stable_baselines3.common.monitor import Monitor
+from stable_baselines3.common.vec_env import DummyVecEnv
 
+from . import demos
 from .dqn import DoubleDuelingDQN
 from .env import MarioEnv, ROOT
 from .rewards import VARIANTS
@@ -25,7 +30,73 @@ RUNS = ROOT / "results" / "runs"
 NOOP_MAX = 30  # decisões "Parar" aleatórias no início de cada episódio de avaliação
 
 
+class ThreadedVecEnv(DummyVecEnv):
+    """Vários jogos no mesmo treino: cada jogo é um processo, e os passos rodam em threads.
+
+    O DummyVecEnv espera um jogo de cada vez. Aqui todos recebem a ação ao mesmo tempo,
+    o que aproveita os 2 núcleos como as execuções paralelas da fila.
+    """
+
+    def __init__(self, env_fns):
+        super().__init__(env_fns)
+        self.pool = ThreadPoolExecutor(self.num_envs)
+
+    def _step_one(self, index):
+        obs, reward, terminated, truncated, info = self.envs[index].step(self.actions[index])
+        done = terminated or truncated
+        info["TimeLimit.truncated"] = truncated and not terminated
+        reset_info = None
+        if done:
+            info["terminal_observation"] = obs
+            obs, reset_info = self.envs[index].reset()
+        return obs, reward, done, info, reset_info
+
+    def step_wait(self):
+        for index, (obs, reward, done, info, reset_info) in enumerate(
+                self.pool.map(self._step_one, range(self.num_envs))):
+            self.buf_rews[index], self.buf_dones[index], self.buf_infos[index] = reward, done, info
+            if reset_info is not None:
+                self.reset_infos[index] = reset_info
+            self._save_obs(index, obs)
+        return (self._obs_from_buf(), np.copy(self.buf_rews), np.copy(self.buf_dones), deepcopy(self.buf_infos))
+
+    def close(self):
+        super().close()
+        self.pool.shutdown(wait=False)
+
+
+class SpacesEnv(gym.Env):
+    """Só os espaços de observação e ação, para criar modelos sem abrir o jogo (clonagem)."""
+    observation_space = gym.spaces.Box(0, 255, (4, 84, 84), np.uint8)
+    action_space = gym.spaces.Discrete(6)
+
+    def reset(self, *, seed=None, options=None):
+        super().reset(seed=seed)
+        return np.zeros((4, 84, 84), np.uint8), {}
+
+    def step(self, action):
+        return np.zeros((4, 84, 84), np.uint8), 0., True, False, {}
+
+
+def warm_lr(total, warm=20_000, low=1e-5, high=1e-4):
+    """lr baixa nas primeiras `warm` decisões, para não apagar a clonagem, depois a normal."""
+    def schedule(progress_remaining):
+        return low if (1 - progress_remaining) * total < warm else high
+    return schedule
+
+
 def new_model(args, env):
+    if getattr(args, "perfil", "estudo") == "mario":
+        # Plano da bandeira, fase 2: hiperparâmetros de implementações de PPO que
+        # concluem fases de Mario (lr 1e-4, γ 0,9, GAE λ 1,0, entropia 0,01).
+        return PPO("CnnPolicy", env, device="cpu", learning_rate=warm_lr(getattr(args, "steps", 100_000)),
+                   n_steps=512, batch_size=64, n_epochs=10, gamma=0.9, gae_lambda=1.0,
+                   ent_coef=0.01, clip_range=0.2, seed=args.seed, verbose=1, policy_kwargs=FEATURES)
+    if getattr(args, "perfil", "estudo") == "artigo":
+        # Método de Dario Prawara Teh (2024): só learning_rate e n_steps mudam; o resto
+        # é o padrão do SB3 (batch 64, 10 épocas, clip 0,2, NatureCNN com 512).
+        return PPO("CnnPolicy", env, device="cpu", learning_rate=3e-6, n_steps=512,
+                   seed=args.seed, verbose=1)
     if args.algo == "ppo":
         return PPO("CnnPolicy", env, device="cpu", n_steps=getattr(args, "n_steps", 64),
                    batch_size=32, n_epochs=4, seed=args.seed, verbose=1, policy_kwargs=FEATURES)
@@ -52,6 +123,11 @@ def detect_algo(path):
 
 def run_name(args):
     name = f"{args.algo}-{args.reward}-s{args.seed}"
+    if args.perfil in ("artigo", "mario"):
+        name += f"-{args.perfil}"
+        if args.init:
+            name += "-bc"
+        return name
     if args.algo == "dqn" and args.target_update != 10_000:
         name += f"-alvo{args.target_update}"
     if args.algo == "ppo" and args.n_steps != 64:
@@ -59,13 +135,15 @@ def run_name(args):
     return name
 
 
-def policy_action(model, obs, algo, rng, epsilon):
+def policy_action(model, obs, algo, rng, epsilon, deterministic=False):
     """Ação de avaliação de cada algoritmo.
 
     DQN: gulosa nos valores Q, com ε fixo. PPO: sorteada da própria política. No piloto,
     o argmax do PPO escolhia a mesma ação em todos os estados e dois modelos diferentes
     tiveram avaliações idênticas; a política estocástica é o que o PPO aprende.
     """
+    if algo == "ppo" and deterministic:
+        return int(model.predict(obs, deterministic=True)[0])
     if algo == "ppo":
         torch.manual_seed(int(rng.integers(2 ** 31)))  # sorteio reprodutível pela semente
         action, _ = model.predict(obs, deterministic=False)
@@ -79,8 +157,9 @@ def policy_action(model, obs, algo, rng, epsilon):
 def evaluate(args, model, env, out):
     """Episódios sem aprendizado, com início aleatório (decisões Parar) e a ação de policy_action."""
     rng = np.random.default_rng(1000 + args.seed)
-    print(f"Avaliação: {'política estocástica' if args.algo == 'ppo' else f'ε-gulosa (ε = {args.epsilon})'}",
-          flush=True)
+    kind = ("gulosa" if args.deterministico else "política estocástica") if args.algo == "ppo" \
+        else f"ε-gulosa (ε = {args.epsilon})"
+    print(f"Avaliação: {kind}, 0 a {args.noop_max} decisões Parar no início", flush=True)
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="") as handle:
         writer = csv.writer(handle)
@@ -88,13 +167,13 @@ def evaluate(args, model, env, out):
                          "freq_pulo", "retorno", "noops"])
         for episode in range(args.episodes):
             obs, _ = env.reset()
-            noops = int(rng.integers(0, NOOP_MAX + 1))
+            noops = int(rng.integers(0, args.noop_max + 1))
             total, done, step = 0., False, 0
             while not done:
                 if step < noops:
                     action = 0
                 else:
-                    action = policy_action(model, obs, args.algo, rng, args.epsilon)
+                    action = policy_action(model, obs, args.algo, rng, args.epsilon, args.deterministico)
                 obs, reward, terminated, truncated, info = env.step(action)
                 total += reward
                 step += 1
@@ -206,7 +285,14 @@ def run_session(args, base):
         monitor = args.run_dir / "monitor.csv"
     else:
         monitor = base.log_path.with_suffix(".monitor.csv")
-    env = Monitor(base, str(monitor), info_keywords=("distance", "win", "jump_rate", "result"))
+    keywords = ("distance", "win", "jump_rate", "result")
+    env = Monitor(base, str(monitor), info_keywords=keywords)
+    if args.mode == "treinar" and args.jogos > 1:
+        # Os outros jogos não têm painel; cada um grava o próprio monitor-<n>.csv.
+        extra = [Monitor(MarioEnv(reward=args.reward, fast=args.rapido),
+                         str(args.run_dir / f"monitor-{index + 2}.csv"), info_keywords=keywords)
+                 for index in range(args.jogos - 1)]
+        env = ThreadedVecEnv([lambda e=e: e for e in [env, *extra]])
     try:
         if args.mode == "medir":
             measure(args, base)
@@ -217,8 +303,16 @@ def run_session(args, base):
         algorithm = ALGORITHMS[args.algo]
         if args.model:
             model = algorithm.load(args.model, env=env, device="cpu")
+        elif args.mode == "gravar":
+            model = None
         else:
             model = new_model(args, env)
+            if args.init:  # pesos de partida, por exemplo da clonagem de comportamento
+                model.policy.load_state_dict(PPO.load(args.init, device="cpu").policy.state_dict())
+                print(f"Pesos iniciais de {args.init}", flush=True)
+        if args.mode == "gravar":
+            demos.record(args, env, model)
+            return
         base.policy = model.policy
         if args.mode == "treinar":
             (args.run_dir / "config.json").write_text(json.dumps(
@@ -227,8 +321,8 @@ def run_session(args, base):
             if not args.model:  # o agente antes de aprender, para o começo do vídeo
                 model.save(args.run_dir / "checkpoints" / "modelo_0_steps.zip")
             model.learn(args.steps, reset_num_timesteps=not bool(args.model),
-                        callback=CheckpointCallback(args.checkpoint, str(args.run_dir / "checkpoints"),
-                                                    "modelo"))
+                        callback=CheckpointCallback(max(1, args.checkpoint // args.jogos),
+                                                    str(args.run_dir / "checkpoints"), "modelo"))
             model.save(args.output)
             print(f"Modelo salvo em {args.output}", flush=True)
         elif args.mode == "avaliar":
@@ -241,15 +335,31 @@ def run_session(args, base):
                 if done or truncated:
                     obs, _ = env.reset()
     except (InterruptedError, EOFError, BrokenPipeError, ConnectionResetError):
-        if args.mode in ("treinar", "avaliar", "medir", "assistir") and not base.stopping.is_set():
+        if args.mode in ("treinar", "avaliar", "medir", "assistir", "gravar") and not base.stopping.is_set():
             raise
     finally:
         env.close()
 
 
+def clone_session(args):
+    """Fase 1 do plano da bandeira: PPO (perfil mario) treinado por imitação, sem abrir o jogo."""
+    args.perfil, args.algo = "mario", "ppo"
+    model = new_model(args, SpacesEnv())
+    train_acc, valid_acc = demos.clone(model, args.demos, epochs=args.epocas, seed=args.seed,
+                                       log=lambda text: print(text, flush=True))
+    (args.run_dir / "checkpoints").mkdir(parents=True, exist_ok=True)
+    model.save(args.run_dir / "modelo.zip")
+    model.save(args.run_dir / "checkpoints" / "modelo_0_steps.zip")
+    (args.run_dir / "config.json").write_text(json.dumps(
+        dict(algo="ppo", reward=args.reward, steps=1, perfil="mario", demos=args.demos, epocas=args.epocas,
+             acuracia_treino=float(train_acc), acuracia_validacao=float(valid_acc)), indent=2))
+    print(f"Clonagem salva em {args.run_dir / 'modelo.zip'}", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description="SMB1R • Mundo 1-1")
-    parser.add_argument("mode", choices=["jogar", "agente", "treinar", "avaliar", "medir", "assistir"])
+    parser.add_argument("mode", choices=["jogar", "agente", "treinar", "avaliar", "medir", "assistir",
+                                         "gravar", "clonar"])
     parser.add_argument("--algo", choices=sorted(ALGORITHMS),
                         help="ppo ou dqn (padrão: ppo; lido do --model quando houver)")
     parser.add_argument("--reward", choices=VARIANTS, default="R0", help="variante de recompensa")
@@ -264,6 +374,17 @@ def main():
     parser.add_argument("--intervalo", type=int, default=1, help="assistir: mostra 1 a cada N checkpoints")
     parser.add_argument("--target-update", type=int, default=10_000, help="DQN: decisões entre cópias da rede-alvo")
     parser.add_argument("--n-steps", type=int, default=64, help="PPO: decisões por atualização")
+    parser.add_argument("--perfil", choices=["estudo", "artigo", "mario"], default="estudo",
+                        help="artigo: PPO do post de Dario Prawara Teh; mario: PPO do plano da bandeira")
+    parser.add_argument("--init", type=Path, help="treinar: modelo PPO cujos pesos iniciam o treino")
+    parser.add_argument("--jogos", type=int, default=1, help="treinar: jogos no mesmo PPO (em paralelo)")
+    parser.add_argument("--noop-max", type=int, default=NOOP_MAX, help="avaliar: máximo de Parar no início")
+    parser.add_argument("--deterministico", action="store_true", help="avaliar: PPO com a ação mais provável")
+    parser.add_argument("--fonte", choices=["roteiro", "humano", "modelo"], default="roteiro",
+                        help="gravar: quem joga as demonstrações")
+    parser.add_argument("--todas", action="store_true", help="gravar: salva também episódios sem bandeira")
+    parser.add_argument("--demos", default=str(demos.DEMOS / "*.npz"), help="clonar: arquivos de demonstração")
+    parser.add_argument("--epocas", type=int, default=10, help="clonar: épocas de treino supervisionado")
     parser.add_argument("--episodes", type=int, help="episódios no modo avaliar (padrão 30) ou por checkpoint no assistir (padrão 1)")
     parser.add_argument("--epsilon", type=float, default=0.05, help="ações aleatórias no modo avaliar")
     parser.add_argument("--eval-output", type=Path, help="CSV da avaliação")
@@ -298,6 +419,15 @@ def main():
             parser.error(f"{args.model} é um modelo {found}, não {args.algo}")
         args.algo = found
     args.algo = args.algo or "ppo"
+    if args.perfil == "artigo" and args.algo != "ppo":
+        parser.error("o perfil artigo é PPO")
+    if args.jogos < 1:
+        parser.error("--jogos deve ser positivo")
+    if args.init and (args.algo != "ppo" or args.model):
+        parser.error("--init vale para um PPO novo (sem --model)")
+    if args.mode == "clonar":
+        args.nome = args.nome or "bc-mario"
+        args.run_dir = RUNS / args.nome
     if args.mode == "treinar":
         args.nome = args.nome or run_name(args)
         args.run_dir = RUNS / args.nome
@@ -313,6 +443,14 @@ def main():
         args.eval_output = args.model.parent / f"avaliacao-{args.model.stem}.csv"
 
     torch.set_num_threads(args.threads)
+    if args.mode == "clonar":
+        clone_session(args)
+        return
+    human = args.mode == "jogar" or (args.mode == "gravar" and args.fonte == "humano")
+    if args.sem_painel and human:
+        parser.error("jogar e gravar com --fonte humano usam o painel")
+    if args.mode == "gravar" and args.fonte == "modelo" and not args.model:
+        parser.error("gravar com --fonte modelo precisa de --model")
     if args.sem_painel:
         base = MarioEnv(reward=args.reward, fast=args.rapido)
         try:
@@ -326,10 +464,10 @@ def main():
     except ImportError as exc:
         parser.exit(1, f"Dependência do painel indisponível: {exc}\n")
     try:
-        dashboard = Dashboard(args.mode, args.algo)
+        dashboard = Dashboard("jogar" if human else args.mode, args.algo)
     except tk.TclError as exc:
         parser.exit(1, f"O painel precisa de uma sessão gráfica X11 ou XWayland: {exc}\n")
-    base = MarioEnv(manual=args.mode == "jogar", dashboard=dashboard,
+    base = MarioEnv(manual=human, dashboard=dashboard,
                     reward=args.reward, fast=args.rapido)
     try:
         dashboard.run(base, lambda: run_session(args, base))

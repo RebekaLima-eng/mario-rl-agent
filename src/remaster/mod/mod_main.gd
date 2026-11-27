@@ -87,7 +87,7 @@ func _physics_process(_delta):
 	frame.resize(WIDTH, WIDTH, Image.INTERPOLATE_BILINEAR)
 	frame.convert(Image.FORMAT_L8)
 	var observation := {"pixels": Marshalls.raw_to_base64(frame.get_data()), "x": player.global_position.x,
-		"dead": player.is_dead, "win": player.state_machine.get_state() in ["FlagPole", "LevelExit"], "stage": "1-1"}
+		"dead": player.is_dead, "win": player.state_machine.get_state() in ["FlagPole", "LevelExit"], "stage": "1-1", "time": Global.time, "buttons": pressed_mask()}
 	if embed_size != Vector2i.ZERO:
 		observation["grid"] = scene_grid(player)
 	if peer.put_data((JSON.stringify(observation) + "\n").to_utf8_buffer()) != OK:
@@ -116,6 +116,15 @@ func _physics_process(_delta):
 				event.action = BUTTONS[i]
 				event.pressed = pressed
 				Input.parse_input_event(event)
+
+# Botões seguros agora, com os mesmos bits de MASKS (direita 1, pulo 2, corrida 4,
+# esquerda 8). No modo jogar, permite gravar as decisões do jogador.
+func pressed_mask() -> int:
+	var mask := 0
+	for i in BUTTONS.size():
+		if Input.is_action_pressed(BUTTONS[i]):
+			mask |= 1 << i
+	return mask
 
 # Novo episódio sem reabrir o jogo: usa o mesmo caminho do jogo para recomeçar a
 # fase (reset_values limpa os checkpoints e aponta a fase inicial para o 1-1).

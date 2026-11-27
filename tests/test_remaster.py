@@ -50,6 +50,14 @@ class RewardTest(unittest.TestCase):
             bonus = rewards.compute("R3", 0, False, False, action) - rewards.compute("R0", 0, False, False, action)
             self.assertAlmostEqual(bonus, rewards.JUMP_BONUS if action in (2, 3) else 0)
 
+    def test_native_reward_of_the_article(self):
+        self.assertEqual(rewards.compute("RA", 0, False, False, 1, dx=8, dtime=0), 8)
+        self.assertEqual(rewards.compute("RA", 0, False, False, 1, dx=8, dtime=-1), 7)
+        self.assertEqual(rewards.compute("RA", 0, False, False, 5, dx=-6, dtime=0), -6)
+        self.assertEqual(rewards.compute("RA", 0, False, False, 1, dx=500, dtime=0), 0)  # teleporte
+        self.assertEqual(rewards.compute("RA", 0, False, True, 1, dx=-3, dtime=-1), -15)  # recorte
+        self.assertEqual(rewards.compute("RA", 0, True, False, 1, dx=12, dtime=0), 12)
+
     def test_milestones(self):
         self.assertEqual(rewards.milestone(-10), 0)
         self.assertEqual(rewards.milestone(rewards.LEVEL_LENGTH * 0.25), 2)
@@ -91,6 +99,12 @@ class NetworkTest(unittest.TestCase):
         changed = any(not torch.equal(a, b) for a, b in zip(before, model.policy.q_net.parameters()))
         self.assertTrue(changed)
 
+    def test_article_profile(self):
+        model = new_model(Namespace(algo="ppo", seed=0, perfil="artigo"), StubEnv())
+        self.assertAlmostEqual(model.learning_rate, 3e-6)
+        self.assertEqual((model.n_steps, model.batch_size, model.n_epochs), (512, 64, 10))
+        self.assertEqual(model.policy.pi_features_extractor.features_dim, 512)
+
     def test_same_trunk_in_both_algorithms(self):
         for algo in ("ppo", "dqn"):
             model = new_model(Namespace(algo=algo, seed=0), StubEnv())
@@ -126,9 +140,10 @@ class StudyTest(unittest.TestCase):
         import tomllib
         with estudo.CONFIG.open("rb") as handle:
             config = tomllib.load(handle)
-        names = [name for stage in ("piloto", "etapa1") for name, _ in estudo.runs(stage, config, None)]
-        self.assertEqual(len(names), 24)
-        self.assertEqual(len(set(names)), 24)
+        names = [name for stage in ("piloto", "etapa1", "artigo") for name, _ in estudo.runs(stage, config, None)]
+        self.assertEqual(len(names), 26)
+        self.assertEqual(len(set(names)), 26)
+        self.assertIn("ppo-RA-s0-artigo", names)
 
     def run_fake_queue(self, jobs, paralelo, free_gb):
         import threading, time
@@ -175,6 +190,61 @@ class StudyTest(unittest.TestCase):
                 path = Path(folder) / f"{algo}.zip"
                 new_model(Namespace(algo=algo, seed=0), StubEnv()).save(path)
                 self.assertEqual(detect_algo(path), algo)
+
+
+class FlagPlanTest(unittest.TestCase):
+    def test_buttons_to_actions(self):
+        from src.remaster.demos import action_from_mask
+        self.assertEqual([action_from_mask(m) for m in (0, 1, 3, 7, 5, 8, 9, 4)], [0, 1, 2, 3, 4, 5, 5, 0])
+        self.assertIsNone(action_from_mask(2))  # pulo sem direita não existe entre as 6 ações
+
+    def test_scripted_route(self):
+        from src.remaster.demos import scripted_action
+        self.assertEqual([scripted_action(i) for i in range(10)], [3] * 8 + [1] * 2)
+
+    def test_cloning_learns_synthetic_demonstrations(self):
+        import tempfile
+        from src.remaster import demos
+        from src.remaster.run import SpacesEnv
+        rng = np.random.default_rng(0)
+        obs = rng.integers(0, 255, (400, 4, 84, 84), dtype=np.uint8)
+        actions = (obs[:, 0, 0, 0] > 127).astype(np.int64) * 3  # ação decidida por um pixel
+        obs[:, :, :8, :8] = np.where(actions[:, None, None, None] == 3, 255, 0)
+        with tempfile.TemporaryDirectory() as folder:
+            np.savez(Path(folder) / "a.npz", obs=obs, actions=actions, win=True, distance=3000.)
+            model = new_model(Namespace(algo="ppo", seed=0, perfil="mario", steps=1000), SpacesEnv())
+            train, valid = demos.clone(model, Path(folder) / "*.npz", epochs=15, lr=1e-3, log=lambda _: None)
+        self.assertGreater(valid, 0.9)
+
+    def test_threaded_vec_env_steps_and_resets(self):
+        from src.remaster.run import ThreadedVecEnv
+
+        class Counter(StubEnv):
+            def reset(self, *, seed=None, options=None):
+                self.n = 0
+                return super().reset(seed=seed)
+
+            def step(self, action):
+                self.n += 1
+                obs, *_ = super().step(action)
+                return obs, float(action), self.n >= 3, False, {}
+
+        vec = ThreadedVecEnv([Counter, Counter])
+        vec.reset()
+        for _ in range(2):
+            _, rewards, dones, _ = vec.step(np.array([1, 2]))
+        self.assertEqual(list(rewards), [1., 2.])
+        _, _, dones, infos = vec.step(np.array([1, 2]))
+        self.assertTrue(all(dones))
+        self.assertIn("terminal_observation", infos[0])
+        vec.close()
+
+    def test_warm_learning_rate(self):
+        from src.remaster.run import warm_lr
+        schedule = warm_lr(100_000)
+        self.assertEqual(schedule(1.0), 1e-5)    # início
+        self.assertEqual(schedule(0.85), 1e-5)   # 15 mil decisões
+        self.assertEqual(schedule(0.5), 1e-4)    # 50 mil decisões
 
 
 if __name__ == "__main__":

@@ -138,6 +138,7 @@ class MarioEnv(gym.Env):
             info = self.launch()
         self.start_x = self.best_x = info["x"]
         self.x = self.start_x
+        self.clock = info.get("time", 0)
         self.episode_reward = 0.
         self.steps = self.stalled = self.jumps = 0
         self.milestone = 0
@@ -261,7 +262,8 @@ class MarioEnv(gym.Env):
         self.obs, info = self.observe()
         self.steps += 1
         self.total_steps += 1
-        self.x = info["x"]
+        dx, self.x = info["x"] - self.x, info["x"]
+        dtime, self.clock = info.get("time", self.clock) - self.clock, info.get("time", self.clock)
         progress = max(0, self.x - self.best_x)
         self.best_x += progress
         self.stalled = self.stalled + 1 if progress < 0.01 else 0
@@ -269,7 +271,7 @@ class MarioEnv(gym.Env):
         milestone = rewards.milestone(self.best_x - self.start_x)
         crossed, self.milestone = max(0, milestone - self.milestone), max(milestone, self.milestone)
         self.jumps += int(action) in rewards.JUMP_ACTIONS
-        reward = rewards.compute(self.reward_variant, progress, won, died, action, crossed)
+        reward = rewards.compute(self.reward_variant, progress, won, died, action, crossed, dx, dtime)
         self.episode_reward += reward
         terminated = bool(won or died)
         truncated = not self.manual and not terminated and (self.steps >= self.max_steps or self.stalled >= 150)

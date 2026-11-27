@@ -1,0 +1,23 @@
+{
+  "mode": "treinar",
+  "algo": "ppo",
+  "reward": "RA",
+  "steps": 300000,
+  "seed": 1,
+  "model": null,
+  "output": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/ppo-RA-s1-artigo/modelo.zip",
+  "nome": "ppo-RA-s1-artigo",
+  "checkpoint": 15000,
+  "run": null,
+  "intervalo": 1,
+  "target_update": 10000,
+  "n_steps": 64,
+  "perfil": "artigo",
+  "episodes": 30,
+  "epsilon": 0.05,
+  "eval_output": null,
+  "rapido": true,
+  "sem_painel": false,
+  "threads": 2,
+  "run_dir": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/ppo-RA-s1-artigo"
+}
