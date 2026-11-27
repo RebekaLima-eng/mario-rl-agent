@@ -30,7 +30,7 @@ from .rewards import VARIANTS
 
 CONFIG = ROOT / "configs" / "estudo.toml"
 RUNS = ROOT / "results" / "runs"
-DEFAULTS = {"target_update": 10_000, "n_steps": 64}
+DEFAULTS = {"target_update": 10_000, "n_steps": 64, "perfil": "estudo"}
 # Pico estimado por execução: jogo (~0,35 GB), PyTorch e SB3 (~0,5 GB), painel e,
 # no DQN, o replay de 50 mil observações 4×84×84 (~1,4 GB).
 MEMORIA_GB = {"dqn": 2.5, "ppo": 1.0}
@@ -64,7 +64,7 @@ def runs(stage, config, winner):
                 value = entry.get(key, default)
                 options += [f"--{key.replace('_', '-')}", str(value)]
                 if value != default:
-                    name += {"target_update": "-alvo", "n_steps": "-n"}[key] + str(value)
+                    name += {"target_update": "-alvo", "n_steps": "-n", "perfil": "-"}[key] + str(value)
             yield name, ["--algo", entry["algo"], "--reward", reward, "--seed", str(seed),
                          "--steps", str(section["passos"]), "--nome", name, *options]
 
@@ -173,7 +173,7 @@ def summary():
 
 def main():
     parser = argparse.ArgumentParser(description="Fila de execuções do estudo")
-    parser.add_argument("etapa", choices=["piloto", "etapa1", "etapa2", "resumo"])
+    parser.add_argument("etapa", choices=["piloto", "etapa1", "etapa2", "artigo", "resumo"])
     parser.add_argument("--recompensa", choices=VARIANTS, help="vencedora da etapa 1 (etapa 2)")
     parser.add_argument("--sem-painel", action="store_true", help="não abre o painel")
     parser.add_argument("--tempo-real", action="store_true",
