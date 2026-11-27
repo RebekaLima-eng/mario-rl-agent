@@ -26,8 +26,10 @@ MOD = Path(__file__).with_name("mod")
 
 
 class MarioEnv(gym.Env):
-    def __init__(self, manual=False, max_steps=1800, dashboard=None, reward="R0", fast=False):
+    def __init__(self, manual=False, max_steps=1800, dashboard=None, reward="R0", fast=False, noop_max=0, n_actions=6):
         super().__init__()
+        # Início aleatório no treino: 0 a noop_max decisões "Parar" antes de o agente agir.
+        self.noop_max = 0 if manual else noop_max
         if reward not in rewards.VARIANTS:
             raise ValueError(f"recompensa desconhecida: {reward}")
         self.manual = manual
@@ -37,7 +39,8 @@ class MarioEnv(gym.Env):
         self.dashboard = dashboard
         self.stopping = Event()
         self.max_steps = max_steps
-        self.action_space = gym.spaces.Discrete(6)
+        # 6 ações, ou 5 sem "Esquerda" (as ações 0 a 4 são o RIGHT_ONLY do gym-super-mario-bros).
+        self.action_space = gym.spaces.Discrete(n_actions)
         self.observation_space = gym.spaces.Box(0, 255, (4, 84, 84), np.uint8)
         self.frames = deque(maxlen=4)
         self.policy = None
@@ -143,6 +146,13 @@ class MarioEnv(gym.Env):
         self.steps = self.stalled = self.jumps = 0
         self.milestone = 0
         print(f"Episódio {self.episode} | Mundo {info['stage']} | x={self.start_x:.1f}", flush=True)
+        for _ in range(int(self.np_random.integers(0, self.noop_max + 1)) if self.noop_max else 0):
+            _, _, terminated, truncated, info = self.step(0)
+            if terminated or truncated:
+                return self.reset()
+        # As decisões "Parar" do início não contam para o episódio do agente.
+        self.episode_reward = 0.
+        self.steps = self.stalled = self.jumps = 0
         return self.obs, info
 
     def launch(self):
@@ -160,6 +170,9 @@ class MarioEnv(gym.Env):
                 launch += ["--audio-driver", "Dummy"]
             if self.fast:
                 launch += ["--fixed-fps", "60", "--disable-vsync"]
+            if not self.dashboard and not self.manual:
+                # Mesma resolução do painel, para a imagem da rede não mudar sem ele.
+                launch += ["--resolution", "512x480"]
             if self.dashboard:
                 window_id, width, height = self.dashboard.game_window
                 launch += ["--display-driver", "x11", "--wid", str(window_id),

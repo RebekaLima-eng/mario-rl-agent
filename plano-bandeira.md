@@ -130,3 +130,19 @@ Na melhor hipótese, Mario chega à bandeira de forma robusta **no mesmo dia**, 
 - `gravar --fonte humano` usa o modo manual: o mod envia os botões pressionados e cada quadro vira a ação mais próxima das 6. Combinações com esquerda viram "Esquerda". Pulo sem direita não existe entre as 6 ações, e esses quadros são descartados.
 - `--jogos 2` roda 2 jogos no mesmo PPO, em threads, sem processo extra. O painel mostra o primeiro jogo, e os monitores ficam em `monitor.csv` e `monitor-2.csv`.
 - O perfil `mario` usa lr 1e-5 nas primeiras 20 mil decisões e 1e-4 depois, para o PPO não apagar a clonagem logo nas primeiras atualizações.
+
+---
+
+## 8. Resultados (27/11/2026)
+
+| Agente | Teste mínimo (1 partida gulosa, início fixo) | Teste robusto, ação mais provável (30 episódios, 0–30 "Parar" no início) | Teste robusto, ação sorteada da política |
+| --- | --- | --- | --- |
+| DQN da etapa 1 (197 checkpoints, fase 0) | nenhum chegou (melhor: 2.108 px) | – | – |
+| **Clonagem do roteiro** (`bc-roteiro`, fase 1) | **bandeira, 416 decisões** | **30/30 (100%)** | 27/30 (90%) |
+| Clonagem + PPO, 100 mil decisões (`ppo-R1-s0-mario-bc`, fase 2) | – | **30/30 (100%)** | 17/30 (57%) |
+
+- **Objetivo atingido:** com a ação mais provável, Mario chega à bandeira em 100% dos episódios com início aleatório, tanto pela clonagem quanto pela clonagem + PPO.
+- **O PPO não acrescentou nada mensurável.** Com a ação mais provável, os dois ficam em 100%. Com a ação sorteada, o ajuste fino caiu de 90% para 57%, porque a política ficou um pouco menos concentrada (entropia ~0,01 em vez de ~0) e os sorteios fora do roteiro matam Mario nos mesmos pontos de sempre (~270 px, ~556 px, ~860 px). No treino, a taxa ficou estável (77%) do começo ao fim, sem tendência de melhora.
+- Uma primeira tentativa de ajuste fino com bônus de entropia 0,01 e 10 épocas desfez a clonagem: caiu para 12–43% em 17 mil decisões (`ppo-R1-s0-mario-bc-entropia/`).
+- **Para o artigo:** quem resolve a fase é a imitação (aprendizado supervisionado), não o reforço. Com o orçamento desta máquina, o RL puro (DQN da etapa 1, PPO do post) não chegou à bandeira de forma confiável. O RL a partir da clonagem manteve o resultado, mas não o melhorou. É uma conclusão honesta e útil: as demonstrações resolvem o problema de exploração que o RL puro não resolveu.
+- **Execução sem janelas:** `./oculto.sh <comando>` roda os jogos num KWin sem tela (`kwin_wayland --virtual`). A clonagem chegou à bandeira em 416 decisões também por esse caminho, então a imagem é a mesma.
