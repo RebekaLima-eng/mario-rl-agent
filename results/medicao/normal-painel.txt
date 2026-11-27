@@ -1,0 +1,2 @@
+normal-painel: 400 decisões em 46.1 s = 8.7 decisões/s (15.0 sem contar 19.5 s de abertura e reinícios)
+abertura do jogo: 8.8 s; reinícios: 3.54, 3.60, 3.51 s

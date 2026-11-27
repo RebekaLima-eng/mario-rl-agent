@@ -1,0 +1,1 @@
+rapido-painel: 400 decisões em 37.1 s = 10.8 decisões/s (48.7 sem contar 28.9 s de abertura do jogo)
