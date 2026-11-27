@@ -1,0 +1,2 @@
+rapido-sem-painel: 400 decisões em 21.4 s = 18.7 decisões/s (46.1 sem contar 12.7 s de abertura e reinícios)
+abertura do jogo: 7.8 s; reinícios: 1.62, 1.62, 1.62 s

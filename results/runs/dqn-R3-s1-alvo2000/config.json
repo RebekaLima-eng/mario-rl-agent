@@ -1,0 +1,22 @@
+{
+  "mode": "treinar",
+  "algo": "dqn",
+  "reward": "R3",
+  "steps": 100000,
+  "seed": 1,
+  "model": null,
+  "output": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/dqn-R3-s1-alvo2000/modelo.zip",
+  "nome": "dqn-R3-s1-alvo2000",
+  "checkpoint": 5000,
+  "run": null,
+  "intervalo": 1,
+  "target_update": 2000,
+  "n_steps": 64,
+  "episodes": 30,
+  "epsilon": 0.05,
+  "eval_output": null,
+  "rapido": true,
+  "sem_painel": false,
+  "threads": 2,
+  "run_dir": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/dqn-R3-s1-alvo2000"
+}

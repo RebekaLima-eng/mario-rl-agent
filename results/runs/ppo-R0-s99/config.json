@@ -1,0 +1,22 @@
+{
+  "mode": "treinar",
+  "algo": "ppo",
+  "reward": "R0",
+  "steps": 20000,
+  "seed": 99,
+  "model": null,
+  "output": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/ppo-R0-s99/modelo.zip",
+  "nome": "ppo-R0-s99",
+  "checkpoint": 1000,
+  "run": null,
+  "intervalo": 1,
+  "target_update": 10000,
+  "n_steps": 64,
+  "episodes": 30,
+  "epsilon": 0.05,
+  "eval_output": null,
+  "rapido": true,
+  "sem_painel": false,
+  "threads": 2,
+  "run_dir": "/home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/ppo-R0-s99"
+}

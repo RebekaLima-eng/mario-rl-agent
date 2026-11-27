@@ -1,0 +1,2 @@
+par2-1: 400 decisões em 29.1 s = 13.7 decisões/s (28.7 sem contar 15.2 s de abertura e reinícios)
+abertura do jogo: 8.9 s; reinícios: 2.30, 2.00, 2.00 s
