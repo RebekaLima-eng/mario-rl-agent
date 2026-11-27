@@ -86,6 +86,13 @@ def warm_lr(total, warm=20_000, low=1e-5, high=1e-4):
 
 
 def new_model(args, env):
+    if getattr(args, "perfil", "estudo") == "mario" and getattr(args, "init", None):
+        # Ajuste fino a partir da clonagem, conservador: sem bônus de entropia, lr fixa e
+        # baixa, 4 épocas e clip 0,1. Com entropia 0,01 e 10 épocas, a política clonada
+        # (90% de bandeiras) caiu para 12–43% em 17 mil decisões.
+        return PPO("CnnPolicy", env, device="cpu", learning_rate=1e-5, n_steps=512, batch_size=64,
+                   n_epochs=4, gamma=0.9, gae_lambda=1.0, ent_coef=0.0, clip_range=0.1,
+                   seed=args.seed, verbose=1, policy_kwargs=FEATURES)
     if getattr(args, "perfil", "estudo") == "mario":
         # Plano da bandeira, fase 2: hiperparâmetros de implementações de PPO que
         # concluem fases de Mario (lr 1e-4, γ 0,9, GAE λ 1,0, entropia 0,01).
@@ -127,6 +134,8 @@ def run_name(args):
         name += f"-{args.perfil}"
         if args.init:
             name += "-bc"
+        if args.acoes == "direita":
+            name += "-direita"
         return name
     if args.algo == "dqn" and args.target_update != 10_000:
         name += f"-alvo{args.target_update}"
@@ -289,8 +298,9 @@ def run_session(args, base):
     env = Monitor(base, str(monitor), info_keywords=keywords)
     if args.mode == "treinar" and args.jogos > 1:
         # Os outros jogos não têm painel; cada um grava o próprio monitor-<n>.csv.
-        extra = [Monitor(MarioEnv(reward=args.reward, fast=args.rapido),
-                         str(args.run_dir / f"monitor-{index + 2}.csv"), info_keywords=keywords)
+        extra = [Monitor(MarioEnv(reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
+                                  n_actions=args.n_actions),
+                         str(args.run_dir / f"jogo-{index + 2}.monitor.csv"), info_keywords=keywords)
                  for index in range(args.jogos - 1)]
         env = ThreadedVecEnv([lambda e=e: e for e in [env, *extra]])
     try:
@@ -378,6 +388,9 @@ def main():
                         help="artigo: PPO do post de Dario Prawara Teh; mario: PPO do plano da bandeira")
     parser.add_argument("--init", type=Path, help="treinar: modelo PPO cujos pesos iniciam o treino")
     parser.add_argument("--jogos", type=int, default=1, help="treinar: jogos no mesmo PPO (em paralelo)")
+    parser.add_argument("--acoes", choices=["todas", "direita"], default="todas",
+                        help="direita: 5 ações sem 'Esquerda' (RIGHT_ONLY do gym-super-mario-bros)")
+    parser.add_argument("--noop-treino", type=int, help="treinar: 0 a N decisões Parar no início (padrão: 30 no perfil mario, 0 nos outros)")
     parser.add_argument("--noop-max", type=int, default=NOOP_MAX, help="avaliar: máximo de Parar no início")
     parser.add_argument("--deterministico", action="store_true", help="avaliar: PPO com a ação mais provável")
     parser.add_argument("--fonte", choices=["roteiro", "humano", "modelo"], default="roteiro",
@@ -419,8 +432,17 @@ def main():
             parser.error(f"{args.model} é um modelo {found}, não {args.algo}")
         args.algo = found
     args.algo = args.algo or "ppo"
+    # Número de ações: o do modelo carregado, senão o pedido em --acoes.
+    args.n_actions = 5 if args.acoes == "direita" else 6
+    reference = args.model or (args.checkpoints[0][1] if args.mode == "assistir" else None)
+    if reference:
+        args.n_actions = int(ALGORITHMS[detect_algo(reference)].load(reference, device="cpu").action_space.n)
     if args.perfil == "artigo" and args.algo != "ppo":
         parser.error("o perfil artigo é PPO")
+    if args.noop_treino is None:
+        args.noop_treino = 30 if args.perfil == "mario" else 0
+    if args.mode != "treinar":
+        args.noop_treino = 0
     if args.jogos < 1:
         parser.error("--jogos deve ser positivo")
     if args.init and (args.algo != "ppo" or args.model):
@@ -452,7 +474,8 @@ def main():
     if args.mode == "gravar" and args.fonte == "modelo" and not args.model:
         parser.error("gravar com --fonte modelo precisa de --model")
     if args.sem_painel:
-        base = MarioEnv(reward=args.reward, fast=args.rapido)
+        base = MarioEnv(reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
+                        n_actions=args.n_actions)
         try:
             run_session(args, base)
         except KeyboardInterrupt:
@@ -468,7 +491,8 @@ def main():
     except tk.TclError as exc:
         parser.exit(1, f"O painel precisa de uma sessão gráfica X11 ou XWayland: {exc}\n")
     base = MarioEnv(manual=human, dashboard=dashboard,
-                    reward=args.reward, fast=args.rapido)
+                    reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
+                    n_actions=args.n_actions)
     try:
         dashboard.run(base, lambda: run_session(args, base))
     except KeyboardInterrupt:

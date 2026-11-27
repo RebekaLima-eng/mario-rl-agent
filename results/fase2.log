@@ -1,0 +1,2331 @@
+Using cpu device
+Pesos iniciais de results/runs/bc-roteiro/modelo.zip
+Episódio 1 | Mundo 1-1 | x=-208.0
+Episódio 1 | Mundo 1-1 | x=-208.0
+Episódio 2 | Mundo 1-1 | x=-208.0
+Episódio 2 | Mundo 1-1 | x=-208.0
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 416      |
+|    ep_rew_mean     | 195      |
+| time/              |          |
+|    fps             | 31       |
+|    iterations      | 1        |
+|    time_elapsed    | 32       |
+|    total_timesteps | 1024     |
+---------------------------------
+Episódio 3 | Mundo 1-1 | x=-208.0
+Episódio 3 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 416          |
+|    ep_rew_mean          | 195          |
+| time/                   |              |
+|    fps                  | 37           |
+|    iterations           | 2            |
+|    time_elapsed         | 54           |
+|    total_timesteps      | 2048         |
+| train/                  |              |
+|    approx_kl            | 6.973278e-08 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.000647    |
+|    explained_variance   | -0.0793      |
+|    learning_rate        | 1e-05        |
+|    loss                 | 1.18         |
+|    n_updates            | 4            |
+|    policy_gradient_loss | 1.2e-05      |
+|    value_loss           | 5.66         |
+------------------------------------------
+Episódio 4 | Mundo 1-1 | x=-208.0
+Episódio 4 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 416           |
+|    ep_rew_mean          | 195           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 3             |
+|    time_elapsed         | 77            |
+|    total_timesteps      | 3072          |
+| train/                  |               |
+|    approx_kl            | 1.4936086e-07 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.000996     |
+|    explained_variance   | 0.0056        |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.652         |
+|    n_updates            | 8             |
+|    policy_gradient_loss | 1.22e-05      |
+|    value_loss           | 1.87          |
+-------------------------------------------
+Episódio 5 | Mundo 1-1 | x=-208.0
+Episódio 5 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 416           |
+|    ep_rew_mean          | 195           |
+| time/                   |               |
+|    fps                  | 33            |
+|    iterations           | 4             |
+|    time_elapsed         | 122           |
+|    total_timesteps      | 4096          |
+| train/                  |               |
+|    approx_kl            | 1.6327249e-07 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00121      |
+|    explained_variance   | 0.331         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.602         |
+|    n_updates            | 12            |
+|    policy_gradient_loss | -8.68e-06     |
+|    value_loss           | 1.17          |
+-------------------------------------------
+Episódio 6 | Mundo 1-1 | x=-208.0
+Episódio 6 | Mundo 1-1 | x=-208.0
+Episódio 7 | Mundo 1-1 | x=-208.0
+Episódio 7 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 416           |
+|    ep_rew_mean          | 195           |
+| time/                   |               |
+|    fps                  | 34            |
+|    iterations           | 5             |
+|    time_elapsed         | 147           |
+|    total_timesteps      | 5120          |
+| train/                  |               |
+|    approx_kl            | 3.8845697e-05 |
+|    clip_fraction        | 0.00146       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0035       |
+|    explained_variance   | 0.532         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.317         |
+|    n_updates            | 16            |
+|    policy_gradient_loss | -0.000103     |
+|    value_loss           | 0.978         |
+-------------------------------------------
+Episódio 8 | Mundo 1-1 | x=-208.0
+Episódio 8 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 416           |
+|    ep_rew_mean          | 195           |
+| time/                   |               |
+|    fps                  | 35            |
+|    iterations           | 6             |
+|    time_elapsed         | 175           |
+|    total_timesteps      | 6144          |
+| train/                  |               |
+|    approx_kl            | 1.1047814e-07 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00266      |
+|    explained_variance   | 0.545         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.567         |
+|    n_updates            | 20            |
+|    policy_gradient_loss | 1.17e-07      |
+|    value_loss           | 0.883         |
+-------------------------------------------
+Episódio 9 | Mundo 1-1 | x=-208.0
+Episódio 9 | Mundo 1-1 | x=-208.0
+Episódio 10 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 404          |
+|    ep_rew_mean          | 190          |
+| time/                   |              |
+|    fps                  | 34           |
+|    iterations           | 7            |
+|    time_elapsed         | 207          |
+|    total_timesteps      | 7168         |
+| train/                  |              |
+|    approx_kl            | 8.414092e-06 |
+|    clip_fraction        | 0            |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0037      |
+|    explained_variance   | 0.641        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.291        |
+|    n_updates            | 24           |
+|    policy_gradient_loss | -6.16e-05    |
+|    value_loss           | 0.715        |
+------------------------------------------
+Episódio 10 | Mundo 1-1 | x=-208.0
+Episódio 11 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 405           |
+|    ep_rew_mean          | 191           |
+| time/                   |               |
+|    fps                  | 35            |
+|    iterations           | 8             |
+|    time_elapsed         | 229           |
+|    total_timesteps      | 8192          |
+| train/                  |               |
+|    approx_kl            | 8.0118014e-05 |
+|    clip_fraction        | 0.00171       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0104       |
+|    explained_variance   | 0.715         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.214         |
+|    n_updates            | 28            |
+|    policy_gradient_loss | -0.000157     |
+|    value_loss           | 0.565         |
+-------------------------------------------
+Episódio 11 | Mundo 1-1 | x=-208.0
+Episódio 12 | Mundo 1-1 | x=-208.0
+Episódio 12 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 407           |
+|    ep_rew_mean          | 191           |
+| time/                   |               |
+|    fps                  | 35            |
+|    iterations           | 9             |
+|    time_elapsed         | 262           |
+|    total_timesteps      | 9216          |
+| train/                  |               |
+|    approx_kl            | 1.2557313e-05 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00679      |
+|    explained_variance   | 0.772         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.215         |
+|    n_updates            | 32            |
+|    policy_gradient_loss | -0.00016      |
+|    value_loss           | 0.484         |
+-------------------------------------------
+Episódio 13 | Mundo 1-1 | x=-208.0
+Episódio 14 | Mundo 1-1 | x=-208.0
+Episódio 13 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 398           |
+|    ep_rew_mean          | 188           |
+| time/                   |               |
+|    fps                  | 35            |
+|    iterations           | 10            |
+|    time_elapsed         | 290           |
+|    total_timesteps      | 10240         |
+| train/                  |               |
+|    approx_kl            | 0.00024113967 |
+|    clip_fraction        | 0.00269       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0141       |
+|    explained_variance   | 0.803         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.183         |
+|    n_updates            | 36            |
+|    policy_gradient_loss | -0.000498     |
+|    value_loss           | 0.429         |
+-------------------------------------------
+Episódio 15 | Mundo 1-1 | x=-208.0
+Episódio 14 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 400          |
+|    ep_rew_mean          | 188          |
+| time/                   |              |
+|    fps                  | 36           |
+|    iterations           | 11           |
+|    time_elapsed         | 311          |
+|    total_timesteps      | 11264        |
+| train/                  |              |
+|    approx_kl            | 0.0016842528 |
+|    clip_fraction        | 0.00659      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00945     |
+|    explained_variance   | 0.757        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.204        |
+|    n_updates            | 40           |
+|    policy_gradient_loss | -0.000674    |
+|    value_loss           | 0.532        |
+------------------------------------------
+Episódio 16 | Mundo 1-1 | x=-208.0
+Episódio 15 | Mundo 1-1 | x=-208.0
+Episódio 16 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 395          |
+|    ep_rew_mean          | 186          |
+| time/                   |              |
+|    fps                  | 36           |
+|    iterations           | 12           |
+|    time_elapsed         | 335          |
+|    total_timesteps      | 12288        |
+| train/                  |              |
+|    approx_kl            | 7.082947e-05 |
+|    clip_fraction        | 0.000244     |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00452     |
+|    explained_variance   | 0.85         |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.157        |
+|    n_updates            | 44           |
+|    policy_gradient_loss | 4.31e-06     |
+|    value_loss           | 0.3          |
+------------------------------------------
+Episódio 17 | Mundo 1-1 | x=-208.0
+Episódio 17 | Mundo 1-1 | x=-208.0
+Episódio 18 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 397          |
+|    ep_rew_mean          | 187          |
+| time/                   |              |
+|    fps                  | 37           |
+|    iterations           | 13           |
+|    time_elapsed         | 358          |
+|    total_timesteps      | 13312        |
+| train/                  |              |
+|    approx_kl            | 4.427653e-05 |
+|    clip_fraction        | 0.000488     |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00359     |
+|    explained_variance   | 0.784        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.138        |
+|    n_updates            | 48           |
+|    policy_gradient_loss | -4.83e-05    |
+|    value_loss           | 0.466        |
+------------------------------------------
+Episódio 19 | Mundo 1-1 | x=-208.0
+Episódio 18 | Mundo 1-1 | x=-208.0
+Episódio 20 | Mundo 1-1 | x=-208.0
+Episódio 21 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 379           |
+|    ep_rew_mean          | 175           |
+| time/                   |               |
+|    fps                  | 37            |
+|    iterations           | 14            |
+|    time_elapsed         | 386           |
+|    total_timesteps      | 14336         |
+| train/                  |               |
+|    approx_kl            | 7.5377757e-06 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00414      |
+|    explained_variance   | 0.874         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.136         |
+|    n_updates            | 52            |
+|    policy_gradient_loss | -8.17e-05     |
+|    value_loss           | 0.273         |
+-------------------------------------------
+Episódio 19 | Mundo 1-1 | x=-208.0
+Episódio 22 | Mundo 1-1 | x=-208.0
+Episódio 20 | Mundo 1-1 | x=-208.0
+Episódio 23 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 368          |
+|    ep_rew_mean          | 171          |
+| time/                   |              |
+|    fps                  | 37           |
+|    iterations           | 15           |
+|    time_elapsed         | 413          |
+|    total_timesteps      | 15360        |
+| train/                  |              |
+|    approx_kl            | 0.0004932107 |
+|    clip_fraction        | 0.00635      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0133      |
+|    explained_variance   | 0.242        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 1.03         |
+|    n_updates            | 56           |
+|    policy_gradient_loss | 0.00035      |
+|    value_loss           | 3.33         |
+------------------------------------------
+Episódio 21 | Mundo 1-1 | x=-208.0
+Episódio 24 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 371           |
+|    ep_rew_mean          | 172           |
+| time/                   |               |
+|    fps                  | 37            |
+|    iterations           | 16            |
+|    time_elapsed         | 435           |
+|    total_timesteps      | 16384         |
+| train/                  |               |
+|    approx_kl            | 0.00019597547 |
+|    clip_fraction        | 0.0022        |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00944      |
+|    explained_variance   | 0.764         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.183         |
+|    n_updates            | 60            |
+|    policy_gradient_loss | -0.000251     |
+|    value_loss           | 0.486         |
+-------------------------------------------
+Episódio 25 | Mundo 1-1 | x=-208.0
+Episódio 22 | Mundo 1-1 | x=-208.0
+Episódio 26 | Mundo 1-1 | x=-208.0
+Episódio 23 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 370           |
+|    ep_rew_mean          | 169           |
+| time/                   |               |
+|    fps                  | 37            |
+|    iterations           | 17            |
+|    time_elapsed         | 467           |
+|    total_timesteps      | 17408         |
+| train/                  |               |
+|    approx_kl            | 6.6381646e-05 |
+|    clip_fraction        | 0.00171       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00799      |
+|    explained_variance   | 0.577         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.31          |
+|    n_updates            | 64            |
+|    policy_gradient_loss | 4.08e-05      |
+|    value_loss           | 0.995         |
+-------------------------------------------
+Episódio 24 | Mundo 1-1 | x=-208.0
+Episódio 27 | Mundo 1-1 | x=-208.0
+Episódio 25 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 364           |
+|    ep_rew_mean          | 166           |
+| time/                   |               |
+|    fps                  | 37            |
+|    iterations           | 18            |
+|    time_elapsed         | 490           |
+|    total_timesteps      | 18432         |
+| train/                  |               |
+|    approx_kl            | 0.00020393787 |
+|    clip_fraction        | 0.00366       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00778      |
+|    explained_variance   | 0.668         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.222         |
+|    n_updates            | 68            |
+|    policy_gradient_loss | -0.000296     |
+|    value_loss           | 0.754         |
+-------------------------------------------
+Episódio 28 | Mundo 1-1 | x=-208.0
+Episódio 26 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 366           |
+|    ep_rew_mean          | 167           |
+| time/                   |               |
+|    fps                  | 38            |
+|    iterations           | 19            |
+|    time_elapsed         | 511           |
+|    total_timesteps      | 19456         |
+| train/                  |               |
+|    approx_kl            | 0.00018526468 |
+|    clip_fraction        | 0.0022        |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0104       |
+|    explained_variance   | 0.864         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.264         |
+|    n_updates            | 72            |
+|    policy_gradient_loss | 0.000175      |
+|    value_loss           | 0.595         |
+-------------------------------------------
+Episódio 29 | Mundo 1-1 | x=-208.0
+Episódio 27 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 368           |
+|    ep_rew_mean          | 168           |
+| time/                   |               |
+|    fps                  | 38            |
+|    iterations           | 20            |
+|    time_elapsed         | 533           |
+|    total_timesteps      | 20480         |
+| train/                  |               |
+|    approx_kl            | 1.7294893e-05 |
+|    clip_fraction        | 0.000732      |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00618      |
+|    explained_variance   | 0.842         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.207         |
+|    n_updates            | 76            |
+|    policy_gradient_loss | -0.00031      |
+|    value_loss           | 0.327         |
+-------------------------------------------
+Episódio 30 | Mundo 1-1 | x=-208.0
+Episódio 28 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 370           |
+|    ep_rew_mean          | 169           |
+| time/                   |               |
+|    fps                  | 38            |
+|    iterations           | 21            |
+|    time_elapsed         | 555           |
+|    total_timesteps      | 21504         |
+| train/                  |               |
+|    approx_kl            | 6.6287466e-06 |
+|    clip_fraction        | 0             |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00522      |
+|    explained_variance   | 0.866         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0901        |
+|    n_updates            | 80            |
+|    policy_gradient_loss | -0.000109     |
+|    value_loss           | 0.283         |
+-------------------------------------------
+Episódio 31 | Mundo 1-1 | x=-208.0
+Episódio 29 | Mundo 1-1 | x=-208.0
+Episódio 32 | Mundo 1-1 | x=-208.0
+Episódio 30 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 373          |
+|    ep_rew_mean          | 171          |
+| time/                   |              |
+|    fps                  | 38           |
+|    iterations           | 22           |
+|    time_elapsed         | 580          |
+|    total_timesteps      | 22528        |
+| train/                  |              |
+|    approx_kl            | 0.0004867937 |
+|    clip_fraction        | 0.00391      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0115      |
+|    explained_variance   | 0.844        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.129        |
+|    n_updates            | 84           |
+|    policy_gradient_loss | -0.000523    |
+|    value_loss           | 0.306        |
+------------------------------------------
+Episódio 33 | Mundo 1-1 | x=-208.0
+Episódio 31 | Mundo 1-1 | x=-208.0
+Episódio 34 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 371           |
+|    ep_rew_mean          | 170           |
+| time/                   |               |
+|    fps                  | 38            |
+|    iterations           | 23            |
+|    time_elapsed         | 611           |
+|    total_timesteps      | 23552         |
+| train/                  |               |
+|    approx_kl            | 0.00043472822 |
+|    clip_fraction        | 0.00171       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00694      |
+|    explained_variance   | 0.893         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.149         |
+|    n_updates            | 88            |
+|    policy_gradient_loss | -0.000215     |
+|    value_loss           | 0.205         |
+-------------------------------------------
+Episódio 32 | Mundo 1-1 | x=-208.0
+Episódio 35 | Mundo 1-1 | x=-208.0
+Episódio 33 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 370          |
+|    ep_rew_mean          | 169          |
+| time/                   |              |
+|    fps                  | 38           |
+|    iterations           | 24           |
+|    time_elapsed         | 633          |
+|    total_timesteps      | 24576        |
+| train/                  |              |
+|    approx_kl            | 8.824555e-05 |
+|    clip_fraction        | 0.00244      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00692     |
+|    explained_variance   | 0.809        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.287        |
+|    n_updates            | 92           |
+|    policy_gradient_loss | 7.71e-05     |
+|    value_loss           | 0.602        |
+------------------------------------------
+Episódio 34 | Mundo 1-1 | x=-208.0
+Episódio 36 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 368          |
+|    ep_rew_mean          | 168          |
+| time/                   |              |
+|    fps                  | 39           |
+|    iterations           | 25           |
+|    time_elapsed         | 655          |
+|    total_timesteps      | 25600        |
+| train/                  |              |
+|    approx_kl            | 9.038579e-05 |
+|    clip_fraction        | 0.00195      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00914     |
+|    explained_variance   | 0.885        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.102        |
+|    n_updates            | 96           |
+|    policy_gradient_loss | -0.000316    |
+|    value_loss           | 0.281        |
+------------------------------------------
+Episódio 35 | Mundo 1-1 | x=-208.0
+Episódio 37 | Mundo 1-1 | x=-208.0
+Episódio 36 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 370           |
+|    ep_rew_mean          | 169           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 26            |
+|    time_elapsed         | 677           |
+|    total_timesteps      | 26624         |
+| train/                  |               |
+|    approx_kl            | 0.00022137933 |
+|    clip_fraction        | 0.00415       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00734      |
+|    explained_variance   | 0.903         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0577        |
+|    n_updates            | 100           |
+|    policy_gradient_loss | -0.000807     |
+|    value_loss           | 0.204         |
+-------------------------------------------
+Episódio 38 | Mundo 1-1 | x=-208.0
+Episódio 37 | Mundo 1-1 | x=-208.0
+Episódio 39 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 366           |
+|    ep_rew_mean          | 167           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 27            |
+|    time_elapsed         | 699           |
+|    total_timesteps      | 27648         |
+| train/                  |               |
+|    approx_kl            | 0.00051725126 |
+|    clip_fraction        | 0.00293       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00823      |
+|    explained_variance   | 0.923         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0935        |
+|    n_updates            | 104           |
+|    policy_gradient_loss | -0.00047      |
+|    value_loss           | 0.161         |
+-------------------------------------------
+Episódio 38 | Mundo 1-1 | x=-208.0
+Episódio 40 | Mundo 1-1 | x=-208.0
+Episódio 41 | Mundo 1-1 | x=-208.0
+Episódio 39 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 364           |
+|    ep_rew_mean          | 166           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 28            |
+|    time_elapsed         | 723           |
+|    total_timesteps      | 28672         |
+| train/                  |               |
+|    approx_kl            | 0.00013307575 |
+|    clip_fraction        | 0.00244       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0112       |
+|    explained_variance   | 0.602         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.313         |
+|    n_updates            | 108           |
+|    policy_gradient_loss | -7.98e-05     |
+|    value_loss           | 1.16          |
+-------------------------------------------
+Episódio 42 | Mundo 1-1 | x=-208.0
+Episódio 40 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 365           |
+|    ep_rew_mean          | 167           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 29            |
+|    time_elapsed         | 750           |
+|    total_timesteps      | 29696         |
+| train/                  |               |
+|    approx_kl            | 0.00010994426 |
+|    clip_fraction        | 0.00244       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0115       |
+|    explained_variance   | 0.872         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0588        |
+|    n_updates            | 112           |
+|    policy_gradient_loss | 5.4e-05       |
+|    value_loss           | 0.217         |
+-------------------------------------------
+Episódio 43 | Mundo 1-1 | x=-208.0
+Episódio 41 | Mundo 1-1 | x=-208.0
+Episódio 44 | Mundo 1-1 | x=-208.0
+Episódio 42 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 365           |
+|    ep_rew_mean          | 166           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 30            |
+|    time_elapsed         | 772           |
+|    total_timesteps      | 30720         |
+| train/                  |               |
+|    approx_kl            | 7.5062504e-05 |
+|    clip_fraction        | 0.00171       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0101       |
+|    explained_variance   | 0.904         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0567        |
+|    n_updates            | 116           |
+|    policy_gradient_loss | -0.000182     |
+|    value_loss           | 0.217         |
+-------------------------------------------
+Episódio 45 | Mundo 1-1 | x=-208.0
+Episódio 43 | Mundo 1-1 | x=-208.0
+Episódio 44 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 362          |
+|    ep_rew_mean          | 165          |
+| time/                   |              |
+|    fps                  | 39           |
+|    iterations           | 31           |
+|    time_elapsed         | 793          |
+|    total_timesteps      | 31744        |
+| train/                  |              |
+|    approx_kl            | 0.0008943556 |
+|    clip_fraction        | 0.01         |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0202      |
+|    explained_variance   | 0.662        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.292        |
+|    n_updates            | 120          |
+|    policy_gradient_loss | 0.000746     |
+|    value_loss           | 1.15         |
+------------------------------------------
+Episódio 46 | Mundo 1-1 | x=-208.0
+Episódio 45 | Mundo 1-1 | x=-208.0
+Episódio 46 | Mundo 1-1 | x=-208.0
+Episódio 47 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 358           |
+|    ep_rew_mean          | 162           |
+| time/                   |               |
+|    fps                  | 40            |
+|    iterations           | 32            |
+|    time_elapsed         | 815           |
+|    total_timesteps      | 32768         |
+| train/                  |               |
+|    approx_kl            | 0.00032296695 |
+|    clip_fraction        | 0.00781       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0134       |
+|    explained_variance   | 0.853         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.164         |
+|    n_updates            | 124           |
+|    policy_gradient_loss | -0.000387     |
+|    value_loss           | 0.52          |
+-------------------------------------------
+Episódio 47 | Mundo 1-1 | x=-208.0
+Episódio 48 | Mundo 1-1 | x=-208.0
+Episódio 48 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 356          |
+|    ep_rew_mean          | 161          |
+| time/                   |              |
+|    fps                  | 40           |
+|    iterations           | 33           |
+|    time_elapsed         | 840          |
+|    total_timesteps      | 33792        |
+| train/                  |              |
+|    approx_kl            | 0.0013244585 |
+|    clip_fraction        | 0.0115       |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0187      |
+|    explained_variance   | 0.921        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0887       |
+|    n_updates            | 128          |
+|    policy_gradient_loss | -0.000382    |
+|    value_loss           | 0.302        |
+------------------------------------------
+Episódio 49 | Mundo 1-1 | x=-208.0
+Episódio 49 | Mundo 1-1 | x=-208.0
+Episódio 50 | Mundo 1-1 | x=-208.0
+Episódio 50 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 354           |
+|    ep_rew_mean          | 161           |
+| time/                   |               |
+|    fps                  | 39            |
+|    iterations           | 34            |
+|    time_elapsed         | 873           |
+|    total_timesteps      | 34816         |
+| train/                  |               |
+|    approx_kl            | 1.3700395e-05 |
+|    clip_fraction        | 0.00122       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0102       |
+|    explained_variance   | 0.927         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0575        |
+|    n_updates            | 132           |
+|    policy_gradient_loss | -0.000311     |
+|    value_loss           | 0.166         |
+-------------------------------------------
+Episódio 51 | Mundo 1-1 | x=-208.0
+Episódio 51 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 355           |
+|    ep_rew_mean          | 161           |
+| time/                   |               |
+|    fps                  | 40            |
+|    iterations           | 35            |
+|    time_elapsed         | 895           |
+|    total_timesteps      | 35840         |
+| train/                  |               |
+|    approx_kl            | 0.00010192499 |
+|    clip_fraction        | 0.00757       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.016        |
+|    explained_variance   | 0.79          |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.141         |
+|    n_updates            | 136           |
+|    policy_gradient_loss | -0.000388     |
+|    value_loss           | 0.446         |
+-------------------------------------------
+Episódio 52 | Mundo 1-1 | x=-208.0
+Episódio 52 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 355           |
+|    ep_rew_mean          | 161           |
+| time/                   |               |
+|    fps                  | 40            |
+|    iterations           | 36            |
+|    time_elapsed         | 914           |
+|    total_timesteps      | 36864         |
+| train/                  |               |
+|    approx_kl            | 0.00041654735 |
+|    clip_fraction        | 0.00439       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0107       |
+|    explained_variance   | 0.914         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0666        |
+|    n_updates            | 140           |
+|    policy_gradient_loss | -0.000775     |
+|    value_loss           | 0.176         |
+-------------------------------------------
+Episódio 53 | Mundo 1-1 | x=-208.0
+Episódio 53 | Mundo 1-1 | x=-208.0
+Episódio 54 | Mundo 1-1 | x=-208.0
+Episódio 55 | Mundo 1-1 | x=-208.0
+Episódio 54 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 349          |
+|    ep_rew_mean          | 159          |
+| time/                   |              |
+|    fps                  | 40           |
+|    iterations           | 37           |
+|    time_elapsed         | 938          |
+|    total_timesteps      | 37888        |
+| train/                  |              |
+|    approx_kl            | 0.0003049411 |
+|    clip_fraction        | 0.00708      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0152      |
+|    explained_variance   | 0.808        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.152        |
+|    n_updates            | 144          |
+|    policy_gradient_loss | -0.000103    |
+|    value_loss           | 0.373        |
+------------------------------------------
+Episódio 56 | Mundo 1-1 | x=-208.0
+Episódio 55 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 349          |
+|    ep_rew_mean          | 159          |
+| time/                   |              |
+|    fps                  | 40           |
+|    iterations           | 38           |
+|    time_elapsed         | 958          |
+|    total_timesteps      | 38912        |
+| train/                  |              |
+|    approx_kl            | 7.466425e-05 |
+|    clip_fraction        | 0.00781      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0137      |
+|    explained_variance   | 0.813        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0843       |
+|    n_updates            | 148          |
+|    policy_gradient_loss | -0.000793    |
+|    value_loss           | 0.395        |
+------------------------------------------
+Episódio 57 | Mundo 1-1 | x=-208.0
+Episódio 56 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 349          |
+|    ep_rew_mean          | 159          |
+| time/                   |              |
+|    fps                  | 40           |
+|    iterations           | 39           |
+|    time_elapsed         | 979          |
+|    total_timesteps      | 39936        |
+| train/                  |              |
+|    approx_kl            | 6.126973e-05 |
+|    clip_fraction        | 0.0022       |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00572     |
+|    explained_variance   | 0.942        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0448       |
+|    n_updates            | 152          |
+|    policy_gradient_loss | -0.000564    |
+|    value_loss           | 0.116        |
+------------------------------------------
+Episódio 58 | Mundo 1-1 | x=-208.0
+Episódio 57 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 349           |
+|    ep_rew_mean          | 159           |
+| time/                   |               |
+|    fps                  | 40            |
+|    iterations           | 40            |
+|    time_elapsed         | 1000          |
+|    total_timesteps      | 40960         |
+| train/                  |               |
+|    approx_kl            | 0.00013947918 |
+|    clip_fraction        | 0.00244       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00489      |
+|    explained_variance   | 0.959         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0327        |
+|    n_updates            | 156           |
+|    policy_gradient_loss | -0.000422     |
+|    value_loss           | 0.109         |
+-------------------------------------------
+Episódio 59 | Mundo 1-1 | x=-208.0
+Episódio 58 | Mundo 1-1 | x=-208.0
+Episódio 60 | Mundo 1-1 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 349         |
+|    ep_rew_mean          | 158         |
+| time/                   |             |
+|    fps                  | 40          |
+|    iterations           | 41          |
+|    time_elapsed         | 1024        |
+|    total_timesteps      | 41984       |
+| train/                  |             |
+|    approx_kl            | 3.72653e-05 |
+|    clip_fraction        | 0.000732    |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -0.00355    |
+|    explained_variance   | 0.957       |
+|    learning_rate        | 1e-05       |
+|    loss                 | 0.044       |
+|    n_updates            | 160         |
+|    policy_gradient_loss | -0.000297   |
+|    value_loss           | 0.097       |
+-----------------------------------------
+Episódio 59 | Mundo 1-1 | x=-208.0
+Episódio 61 | Mundo 1-1 | x=-208.0
+Episódio 60 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 349           |
+|    ep_rew_mean          | 158           |
+| time/                   |               |
+|    fps                  | 40            |
+|    iterations           | 42            |
+|    time_elapsed         | 1050          |
+|    total_timesteps      | 43008         |
+| train/                  |               |
+|    approx_kl            | 2.9659423e-05 |
+|    clip_fraction        | 0.00146       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00634      |
+|    explained_variance   | 0.829         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0716        |
+|    n_updates            | 164           |
+|    policy_gradient_loss | -7.14e-05     |
+|    value_loss           | 0.399         |
+-------------------------------------------
+Episódio 62 | Mundo 1-1 | x=-208.0
+Episódio 61 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 349           |
+|    ep_rew_mean          | 158           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 43            |
+|    time_elapsed         | 1071          |
+|    total_timesteps      | 44032         |
+| train/                  |               |
+|    approx_kl            | 0.00016057759 |
+|    clip_fraction        | 0.00146       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00417      |
+|    explained_variance   | 0.938         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0307        |
+|    n_updates            | 168           |
+|    policy_gradient_loss | -0.00046      |
+|    value_loss           | 0.105         |
+-------------------------------------------
+Episódio 63 | Mundo 1-1 | x=-208.0
+Episódio 64 | Mundo 1-1 | x=-208.0
+Episódio 62 | Mundo 1-1 | x=-208.0
+Episódio 65 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 348           |
+|    ep_rew_mean          | 157           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 44            |
+|    time_elapsed         | 1095          |
+|    total_timesteps      | 45056         |
+| train/                  |               |
+|    approx_kl            | 2.8070936e-05 |
+|    clip_fraction        | 0.00122       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00576      |
+|    explained_variance   | 0.968         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0324        |
+|    n_updates            | 172           |
+|    policy_gradient_loss | -0.000398     |
+|    value_loss           | 0.0702        |
+-------------------------------------------
+Episódio 63 | Mundo 1-1 | x=-208.0
+Episódio 66 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 348           |
+|    ep_rew_mean          | 157           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 45            |
+|    time_elapsed         | 1115          |
+|    total_timesteps      | 46080         |
+| train/                  |               |
+|    approx_kl            | 5.4775446e-05 |
+|    clip_fraction        | 0.00366       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00698      |
+|    explained_variance   | 0.955         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0359        |
+|    n_updates            | 176           |
+|    policy_gradient_loss | 1.02e-05      |
+|    value_loss           | 0.0901        |
+-------------------------------------------
+Episódio 64 | Mundo 1-1 | x=-208.0
+Episódio 67 | Mundo 1-1 | x=-208.0
+Episódio 65 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 350           |
+|    ep_rew_mean          | 158           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 46            |
+|    time_elapsed         | 1140          |
+|    total_timesteps      | 47104         |
+| train/                  |               |
+|    approx_kl            | 1.3277575e-05 |
+|    clip_fraction        | 0.00269       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00616      |
+|    explained_variance   | 0.972         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0254        |
+|    n_updates            | 180           |
+|    policy_gradient_loss | -0.000325     |
+|    value_loss           | 0.0613        |
+-------------------------------------------
+Episódio 68 | Mundo 1-1 | x=-208.0
+Episódio 66 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 350          |
+|    ep_rew_mean          | 158          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 47           |
+|    time_elapsed         | 1167         |
+|    total_timesteps      | 48128        |
+| train/                  |              |
+|    approx_kl            | 9.575911e-05 |
+|    clip_fraction        | 0.00244      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00492     |
+|    explained_variance   | 0.973        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0286       |
+|    n_updates            | 184          |
+|    policy_gradient_loss | -0.000114    |
+|    value_loss           | 0.0656       |
+------------------------------------------
+Episódio 69 | Mundo 1-1 | x=-208.0
+Episódio 67 | Mundo 1-1 | x=-208.0
+Episódio 70 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 351           |
+|    ep_rew_mean          | 159           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 48            |
+|    time_elapsed         | 1191          |
+|    total_timesteps      | 49152         |
+| train/                  |               |
+|    approx_kl            | 5.8750156e-06 |
+|    clip_fraction        | 0.000977      |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00595      |
+|    explained_variance   | 0.973         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0323        |
+|    n_updates            | 188           |
+|    policy_gradient_loss | -0.000375     |
+|    value_loss           | 0.0663        |
+-------------------------------------------
+Episódio 68 | Mundo 1-1 | x=-208.0
+Episódio 69 | Mundo 1-1 | x=-208.0
+Episódio 71 | Mundo 1-1 | x=-208.0
+Episódio 70 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 351           |
+|    ep_rew_mean          | 160           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 49            |
+|    time_elapsed         | 1217          |
+|    total_timesteps      | 50176         |
+| train/                  |               |
+|    approx_kl            | 0.00015500194 |
+|    clip_fraction        | 0.0083        |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0132       |
+|    explained_variance   | 0.838         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.27          |
+|    n_updates            | 192           |
+|    policy_gradient_loss | 0.000159      |
+|    value_loss           | 0.33          |
+-------------------------------------------
+Episódio 72 | Mundo 1-1 | x=-208.0
+Episódio 71 | Mundo 1-1 | x=-208.0
+Episódio 73 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 355          |
+|    ep_rew_mean          | 161          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 50           |
+|    time_elapsed         | 1242         |
+|    total_timesteps      | 51200        |
+| train/                  |              |
+|    approx_kl            | 0.0006329247 |
+|    clip_fraction        | 0.00439      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00679     |
+|    explained_variance   | 0.8          |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0465       |
+|    n_updates            | 196          |
+|    policy_gradient_loss | -0.00114     |
+|    value_loss           | 0.448        |
+------------------------------------------
+Episódio 72 | Mundo 1-1 | x=-208.0
+Episódio 74 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 357           |
+|    ep_rew_mean          | 163           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 51            |
+|    time_elapsed         | 1262          |
+|    total_timesteps      | 52224         |
+| train/                  |               |
+|    approx_kl            | 0.00017228373 |
+|    clip_fraction        | 0.00244       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00515      |
+|    explained_variance   | 0.938         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0883        |
+|    n_updates            | 200           |
+|    policy_gradient_loss | 0.000143      |
+|    value_loss           | 0.173         |
+-------------------------------------------
+Episódio 73 | Mundo 1-1 | x=-208.0
+Episódio 75 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 357           |
+|    ep_rew_mean          | 163           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 52            |
+|    time_elapsed         | 1287          |
+|    total_timesteps      | 53248         |
+| train/                  |               |
+|    approx_kl            | 2.3962755e-05 |
+|    clip_fraction        | 0.00244       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00395      |
+|    explained_variance   | 0.937         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0211        |
+|    n_updates            | 204           |
+|    policy_gradient_loss | 0.000621      |
+|    value_loss           | 0.0982        |
+-------------------------------------------
+Episódio 74 | Mundo 1-1 | x=-208.0
+Episódio 76 | Mundo 1-1 | x=-208.0
+Episódio 75 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 359          |
+|    ep_rew_mean          | 164          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 53           |
+|    time_elapsed         | 1308         |
+|    total_timesteps      | 54272        |
+| train/                  |              |
+|    approx_kl            | 9.599002e-05 |
+|    clip_fraction        | 0.00146      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00379     |
+|    explained_variance   | 0.973        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.017        |
+|    n_updates            | 208          |
+|    policy_gradient_loss | -4.54e-05    |
+|    value_loss           | 0.0631       |
+------------------------------------------
+Episódio 77 | Mundo 1-1 | x=-208.0
+Episódio 76 | Mundo 1-1 | x=-208.0
+Episódio 78 | Mundo 1-1 | x=-208.0
+Episódio 77 | Mundo 1-1 | x=-208.0
+Episódio 78 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 351          |
+|    ep_rew_mean          | 160          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 54           |
+|    time_elapsed         | 1338         |
+|    total_timesteps      | 55296        |
+| train/                  |              |
+|    approx_kl            | 0.0006245924 |
+|    clip_fraction        | 0.00195      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00421     |
+|    explained_variance   | 0.978        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0193       |
+|    n_updates            | 212          |
+|    policy_gradient_loss | -0.000571    |
+|    value_loss           | 0.0469       |
+------------------------------------------
+Episódio 79 | Mundo 1-1 | x=-208.0
+Episódio 79 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 351           |
+|    ep_rew_mean          | 160           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 55            |
+|    time_elapsed         | 1358          |
+|    total_timesteps      | 56320         |
+| train/                  |               |
+|    approx_kl            | 0.00078812824 |
+|    clip_fraction        | 0.00562       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00859      |
+|    explained_variance   | 0.851         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.118         |
+|    n_updates            | 216           |
+|    policy_gradient_loss | -0.000797     |
+|    value_loss           | 0.555         |
+-------------------------------------------
+Episódio 80 | Mundo 1-1 | x=-208.0
+Episódio 80 | Mundo 1-1 | x=-208.0
+Episódio 81 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 351          |
+|    ep_rew_mean          | 160          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 56           |
+|    time_elapsed         | 1379         |
+|    total_timesteps      | 57344        |
+| train/                  |              |
+|    approx_kl            | 7.275649e-05 |
+|    clip_fraction        | 0.00342      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00942     |
+|    explained_variance   | 0.895        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0475       |
+|    n_updates            | 220          |
+|    policy_gradient_loss | -0.000133    |
+|    value_loss           | 0.178        |
+------------------------------------------
+Episódio 81 | Mundo 1-1 | x=-208.0
+Episódio 82 | Mundo 1-1 | x=-208.0
+Episódio 82 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 351          |
+|    ep_rew_mean          | 159          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 57           |
+|    time_elapsed         | 1403         |
+|    total_timesteps      | 58368        |
+| train/                  |              |
+|    approx_kl            | 4.810287e-05 |
+|    clip_fraction        | 0.000732     |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00629     |
+|    explained_variance   | 0.961        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0249       |
+|    n_updates            | 224          |
+|    policy_gradient_loss | 7.67e-05     |
+|    value_loss           | 0.0614       |
+------------------------------------------
+Episódio 83 | Mundo 1-1 | x=-208.0
+Episódio 83 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 354           |
+|    ep_rew_mean          | 161           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 58            |
+|    time_elapsed         | 1426          |
+|    total_timesteps      | 59392         |
+| train/                  |               |
+|    approx_kl            | 0.00014022028 |
+|    clip_fraction        | 0.00293       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00716      |
+|    explained_variance   | 0.765         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.3           |
+|    n_updates            | 228           |
+|    policy_gradient_loss | 0.000735      |
+|    value_loss           | 0.56          |
+-------------------------------------------
+Episódio 84 | Mundo 1-1 | x=-208.0
+Episódio 84 | Mundo 1-1 | x=-208.0
+Episódio 85 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 354           |
+|    ep_rew_mean          | 160           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 59            |
+|    time_elapsed         | 1458          |
+|    total_timesteps      | 60416         |
+| train/                  |               |
+|    approx_kl            | 0.00042837893 |
+|    clip_fraction        | 0.00122       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00566      |
+|    explained_variance   | 0.955         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0602        |
+|    n_updates            | 232           |
+|    policy_gradient_loss | -0.000316     |
+|    value_loss           | 0.161         |
+-------------------------------------------
+Episódio 85 | Mundo 1-1 | x=-208.0
+Episódio 86 | Mundo 1-1 | x=-208.0
+Episódio 86 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 354          |
+|    ep_rew_mean          | 160          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 60           |
+|    time_elapsed         | 1488         |
+|    total_timesteps      | 61440        |
+| train/                  |              |
+|    approx_kl            | 6.549817e-06 |
+|    clip_fraction        | 0.000977     |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00475     |
+|    explained_variance   | 0.971        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0267       |
+|    n_updates            | 236          |
+|    policy_gradient_loss | -5.91e-05    |
+|    value_loss           | 0.0709       |
+------------------------------------------
+Episódio 87 | Mundo 1-1 | x=-208.0
+Episódio 87 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 354          |
+|    ep_rew_mean          | 160          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 61           |
+|    time_elapsed         | 1510         |
+|    total_timesteps      | 62464        |
+| train/                  |              |
+|    approx_kl            | 5.866622e-05 |
+|    clip_fraction        | 0.00195      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00563     |
+|    explained_variance   | 0.964        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0396       |
+|    n_updates            | 240          |
+|    policy_gradient_loss | -0.000135    |
+|    value_loss           | 0.0808       |
+------------------------------------------
+Episódio 88 | Mundo 1-1 | x=-208.0
+Episódio 88 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 358          |
+|    ep_rew_mean          | 163          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 62           |
+|    time_elapsed         | 1532         |
+|    total_timesteps      | 63488        |
+| train/                  |              |
+|    approx_kl            | 3.309321e-05 |
+|    clip_fraction        | 0.00195      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00638     |
+|    explained_variance   | 0.979        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0136       |
+|    n_updates            | 244          |
+|    policy_gradient_loss | 0.000119     |
+|    value_loss           | 0.052        |
+------------------------------------------
+Episódio 89 | Mundo 1-1 | x=-208.0
+Episódio 89 | Mundo 1-1 | x=-208.0
+Episódio 90 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 362           |
+|    ep_rew_mean          | 165           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 63            |
+|    time_elapsed         | 1553          |
+|    total_timesteps      | 64512         |
+| train/                  |               |
+|    approx_kl            | 2.5060144e-05 |
+|    clip_fraction        | 0.00317       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00652      |
+|    explained_variance   | 0.979         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0209        |
+|    n_updates            | 248           |
+|    policy_gradient_loss | 0.000523      |
+|    value_loss           | 0.0489        |
+-------------------------------------------
+Episódio 90 | Mundo 1-1 | x=-208.0
+Episódio 91 | Mundo 1-1 | x=-208.0
+Episódio 91 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 362           |
+|    ep_rew_mean          | 165           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 64            |
+|    time_elapsed         | 1577          |
+|    total_timesteps      | 65536         |
+| train/                  |               |
+|    approx_kl            | 0.00017682824 |
+|    clip_fraction        | 0.00464       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00867      |
+|    explained_variance   | 0.951         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0915        |
+|    n_updates            | 252           |
+|    policy_gradient_loss | -0.000727     |
+|    value_loss           | 0.0977        |
+-------------------------------------------
+Episódio 92 | Mundo 1-1 | x=-208.0
+Episódio 92 | Mundo 1-1 | x=-208.0
+Episódio 93 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 359           |
+|    ep_rew_mean          | 164           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 65            |
+|    time_elapsed         | 1601          |
+|    total_timesteps      | 66560         |
+| train/                  |               |
+|    approx_kl            | 0.00053011556 |
+|    clip_fraction        | 0.00562       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00799      |
+|    explained_variance   | 0.973         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0257        |
+|    n_updates            | 256           |
+|    policy_gradient_loss | -0.000842     |
+|    value_loss           | 0.0622        |
+-------------------------------------------
+Episódio 93 | Mundo 1-1 | x=-208.0
+Episódio 94 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 362          |
+|    ep_rew_mean          | 165          |
+| time/                   |              |
+|    fps                  | 41           |
+|    iterations           | 66           |
+|    time_elapsed         | 1621         |
+|    total_timesteps      | 67584        |
+| train/                  |              |
+|    approx_kl            | 0.0006804876 |
+|    clip_fraction        | 0.01         |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.014       |
+|    explained_variance   | 0.883        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0811       |
+|    n_updates            | 260          |
+|    policy_gradient_loss | 0.00109      |
+|    value_loss           | 0.29         |
+------------------------------------------
+Episódio 94 | Mundo 1-1 | x=-208.0
+Episódio 95 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 366           |
+|    ep_rew_mean          | 167           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 67            |
+|    time_elapsed         | 1641          |
+|    total_timesteps      | 68608         |
+| train/                  |               |
+|    approx_kl            | 0.00054932135 |
+|    clip_fraction        | 0.012         |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0156       |
+|    explained_variance   | 0.917         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0845        |
+|    n_updates            | 264           |
+|    policy_gradient_loss | 0.00117       |
+|    value_loss           | 0.177         |
+-------------------------------------------
+Episódio 95 | Mundo 1-1 | x=-208.0
+Episódio 96 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 368           |
+|    ep_rew_mean          | 169           |
+| time/                   |               |
+|    fps                  | 41            |
+|    iterations           | 68            |
+|    time_elapsed         | 1660          |
+|    total_timesteps      | 69632         |
+| train/                  |               |
+|    approx_kl            | 0.00020805164 |
+|    clip_fraction        | 0.00366       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0101       |
+|    explained_variance   | 0.963         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0162        |
+|    n_updates            | 268           |
+|    policy_gradient_loss | -3.73e-05     |
+|    value_loss           | 0.0693        |
+-------------------------------------------
+Episódio 96 | Mundo 1-1 | x=-208.0
+Episódio 97 | Mundo 1-1 | x=-208.0
+Episódio 97 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 370          |
+|    ep_rew_mean          | 169          |
+| time/                   |              |
+|    fps                  | 42           |
+|    iterations           | 69           |
+|    time_elapsed         | 1681         |
+|    total_timesteps      | 70656        |
+| train/                  |              |
+|    approx_kl            | 0.0009851267 |
+|    clip_fraction        | 0.0127       |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0135      |
+|    explained_variance   | 0.95         |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0193       |
+|    n_updates            | 272          |
+|    policy_gradient_loss | -0.00141     |
+|    value_loss           | 0.101        |
+------------------------------------------
+Episódio 98 | Mundo 1-1 | x=-208.0
+Episódio 98 | Mundo 1-1 | x=-208.0
+Episódio 99 | Mundo 1-1 | x=-208.0
+--------------------------------------------
+| rollout/                |                |
+|    ep_len_mean          | 373            |
+|    ep_rew_mean          | 171            |
+| time/                   |                |
+|    fps                  | 42             |
+|    iterations           | 70             |
+|    time_elapsed         | 1701           |
+|    total_timesteps      | 71680          |
+| train/                  |                |
+|    approx_kl            | 0.000108694774 |
+|    clip_fraction        | 0.00317        |
+|    clip_range           | 0.1            |
+|    entropy_loss         | -0.00768       |
+|    explained_variance   | 0.914          |
+|    learning_rate        | 1e-05          |
+|    loss                 | 0.0538         |
+|    n_updates            | 276            |
+|    policy_gradient_loss | -0.000345      |
+|    value_loss           | 0.174          |
+--------------------------------------------
+Episódio 99 | Mundo 1-1 | x=-208.0
+Episódio 100 | Mundo 1-1 | x=-208.0
+Episódio 100 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 378           |
+|    ep_rew_mean          | 173           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 71            |
+|    time_elapsed         | 1723          |
+|    total_timesteps      | 72704         |
+| train/                  |               |
+|    approx_kl            | 5.9746497e-05 |
+|    clip_fraction        | 0.00439       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00608      |
+|    explained_variance   | 0.963         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0245        |
+|    n_updates            | 280           |
+|    policy_gradient_loss | 0.000282      |
+|    value_loss           | 0.0615        |
+-------------------------------------------
+Episódio 101 | Mundo 1-1 | x=-208.0
+Episódio 101 | Mundo 1-1 | x=-208.0
+Episódio 102 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 375          |
+|    ep_rew_mean          | 172          |
+| time/                   |              |
+|    fps                  | 42           |
+|    iterations           | 72           |
+|    time_elapsed         | 1744         |
+|    total_timesteps      | 73728        |
+| train/                  |              |
+|    approx_kl            | 0.0016227218 |
+|    clip_fraction        | 0.00708      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00765     |
+|    explained_variance   | 0.977        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0304       |
+|    n_updates            | 284          |
+|    policy_gradient_loss | -0.000746    |
+|    value_loss           | 0.0419       |
+------------------------------------------
+Episódio 103 | Mundo 1-1 | x=-208.0
+Episódio 102 | Mundo 1-1 | x=-208.0
+Episódio 104 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 373           |
+|    ep_rew_mean          | 170           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 73            |
+|    time_elapsed         | 1765          |
+|    total_timesteps      | 74752         |
+| train/                  |               |
+|    approx_kl            | 0.00053103664 |
+|    clip_fraction        | 0.00537       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00596      |
+|    explained_variance   | 0.935         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.063         |
+|    n_updates            | 288           |
+|    policy_gradient_loss | -0.000608     |
+|    value_loss           | 0.143         |
+-------------------------------------------
+Episódio 103 | Mundo 1-1 | x=-208.0
+Episódio 105 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 378          |
+|    ep_rew_mean          | 173          |
+| time/                   |              |
+|    fps                  | 42           |
+|    iterations           | 74           |
+|    time_elapsed         | 1785         |
+|    total_timesteps      | 75776        |
+| train/                  |              |
+|    approx_kl            | 0.0003154194 |
+|    clip_fraction        | 0.00342      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00575     |
+|    explained_variance   | 0.97         |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0411       |
+|    n_updates            | 292          |
+|    policy_gradient_loss | -0.000459    |
+|    value_loss           | 0.0892       |
+------------------------------------------
+Episódio 104 | Mundo 1-1 | x=-208.0
+Episódio 106 | Mundo 1-1 | x=-208.0
+Episódio 105 | Mundo 1-1 | x=-208.0
+Episódio 106 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 375           |
+|    ep_rew_mean          | 171           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 75            |
+|    time_elapsed         | 1808          |
+|    total_timesteps      | 76800         |
+| train/                  |               |
+|    approx_kl            | 0.00060056994 |
+|    clip_fraction        | 0.00488       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00661      |
+|    explained_variance   | 0.966         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.00876       |
+|    n_updates            | 296           |
+|    policy_gradient_loss | -0.000905     |
+|    value_loss           | 0.0473        |
+-------------------------------------------
+Episódio 107 | Mundo 1-1 | x=-208.0
+Episódio 107 | Mundo 1-1 | x=-208.0
+Episódio 108 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 371           |
+|    ep_rew_mean          | 169           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 76            |
+|    time_elapsed         | 1829          |
+|    total_timesteps      | 77824         |
+| train/                  |               |
+|    approx_kl            | 0.00013240514 |
+|    clip_fraction        | 0.00537       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00977      |
+|    explained_variance   | 0.976         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0164        |
+|    n_updates            | 300           |
+|    policy_gradient_loss | -0.000333     |
+|    value_loss           | 0.052         |
+-------------------------------------------
+Episódio 108 | Mundo 1-1 | x=-208.0
+Episódio 109 | Mundo 1-1 | x=-208.0
+Episódio 109 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 374           |
+|    ep_rew_mean          | 171           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 77            |
+|    time_elapsed         | 1850          |
+|    total_timesteps      | 78848         |
+| train/                  |               |
+|    approx_kl            | 0.00031380204 |
+|    clip_fraction        | 0.00537       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00932      |
+|    explained_variance   | 0.897         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.201         |
+|    n_updates            | 304           |
+|    policy_gradient_loss | 0.0007        |
+|    value_loss           | 0.22          |
+-------------------------------------------
+Episódio 110 | Mundo 1-1 | x=-208.0
+Episódio 110 | Mundo 1-1 | x=-208.0
+--------------------------------------------
+| rollout/                |                |
+|    ep_len_mean          | 374            |
+|    ep_rew_mean          | 171            |
+| time/                   |                |
+|    fps                  | 42             |
+|    iterations           | 78             |
+|    time_elapsed         | 1869           |
+|    total_timesteps      | 79872          |
+| train/                  |                |
+|    approx_kl            | 0.000105336774 |
+|    clip_fraction        | 0.00586        |
+|    clip_range           | 0.1            |
+|    entropy_loss         | -0.0087        |
+|    explained_variance   | 0.977          |
+|    learning_rate        | 1e-05          |
+|    loss                 | 0.0221         |
+|    n_updates            | 308            |
+|    policy_gradient_loss | -0.000402      |
+|    value_loss           | 0.0449         |
+--------------------------------------------
+Episódio 111 | Mundo 1-1 | x=-208.0
+Episódio 111 | Mundo 1-1 | x=-208.0
+Episódio 112 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 371           |
+|    ep_rew_mean          | 170           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 79            |
+|    time_elapsed         | 1890          |
+|    total_timesteps      | 80896         |
+| train/                  |               |
+|    approx_kl            | 0.00073155464 |
+|    clip_fraction        | 0.0103        |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0155       |
+|    explained_variance   | 0.932         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0691        |
+|    n_updates            | 312           |
+|    policy_gradient_loss | 0.000468      |
+|    value_loss           | 0.165         |
+-------------------------------------------
+Episódio 112 | Mundo 1-1 | x=-208.0
+Episódio 113 | Mundo 1-1 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 373         |
+|    ep_rew_mean          | 170         |
+| time/                   |             |
+|    fps                  | 42          |
+|    iterations           | 80          |
+|    time_elapsed         | 1913        |
+|    total_timesteps      | 81920       |
+| train/                  |             |
+|    approx_kl            | 0.014606601 |
+|    clip_fraction        | 0.0303      |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -0.0206     |
+|    explained_variance   | 0.869       |
+|    learning_rate        | 1e-05       |
+|    loss                 | 0.0673      |
+|    n_updates            | 316         |
+|    policy_gradient_loss | -0.00451    |
+|    value_loss           | 0.293       |
+-----------------------------------------
+Episódio 113 | Mundo 1-1 | x=-208.0
+Episódio 114 | Mundo 1-1 | x=-208.0
+Episódio 114 | Mundo 1-1 | x=-208.0
+Episódio 115 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 373          |
+|    ep_rew_mean          | 170          |
+| time/                   |              |
+|    fps                  | 42           |
+|    iterations           | 81           |
+|    time_elapsed         | 1938         |
+|    total_timesteps      | 82944        |
+| train/                  |              |
+|    approx_kl            | 0.0004532389 |
+|    clip_fraction        | 0.00415      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00612     |
+|    explained_variance   | 0.959        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0737       |
+|    n_updates            | 320          |
+|    policy_gradient_loss | -0.00085     |
+|    value_loss           | 0.142        |
+------------------------------------------
+Episódio 115 | Mundo 1-1 | x=-208.0
+Episódio 116 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 370          |
+|    ep_rew_mean          | 169          |
+| time/                   |              |
+|    fps                  | 42           |
+|    iterations           | 82           |
+|    time_elapsed         | 1960         |
+|    total_timesteps      | 83968        |
+| train/                  |              |
+|    approx_kl            | 0.0006503316 |
+|    clip_fraction        | 0.00757      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00902     |
+|    explained_variance   | 0.906        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0506       |
+|    n_updates            | 324          |
+|    policy_gradient_loss | -0.00128     |
+|    value_loss           | 0.174        |
+------------------------------------------
+Episódio 116 | Mundo 1-1 | x=-208.0
+Episódio 117 | Mundo 1-1 | x=-208.0
+Episódio 118 | Mundo 1-1 | x=-208.0
+Episódio 117 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 368           |
+|    ep_rew_mean          | 168           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 83            |
+|    time_elapsed         | 1985          |
+|    total_timesteps      | 84992         |
+| train/                  |               |
+|    approx_kl            | 0.00018996355 |
+|    clip_fraction        | 0.00439       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.0128       |
+|    explained_variance   | 0.866         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.23          |
+|    n_updates            | 328           |
+|    policy_gradient_loss | -0.00081      |
+|    value_loss           | 0.29          |
+-------------------------------------------
+Episódio 119 | Mundo 1-1 | x=-208.0
+Episódio 118 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 368          |
+|    ep_rew_mean          | 168          |
+| time/                   |              |
+|    fps                  | 42           |
+|    iterations           | 84           |
+|    time_elapsed         | 2004         |
+|    total_timesteps      | 86016        |
+| train/                  |              |
+|    approx_kl            | 0.0005062048 |
+|    clip_fraction        | 0.00244      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00778     |
+|    explained_variance   | 0.941        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0637       |
+|    n_updates            | 332          |
+|    policy_gradient_loss | -0.00101     |
+|    value_loss           | 0.111        |
+------------------------------------------
+Episódio 120 | Mundo 1-1 | x=-208.0
+Episódio 119 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 371           |
+|    ep_rew_mean          | 169           |
+| time/                   |               |
+|    fps                  | 42            |
+|    iterations           | 85            |
+|    time_elapsed         | 2024          |
+|    total_timesteps      | 87040         |
+| train/                  |               |
+|    approx_kl            | 0.00028469827 |
+|    clip_fraction        | 0.00439       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00839      |
+|    explained_variance   | 0.952         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0131        |
+|    n_updates            | 336           |
+|    policy_gradient_loss | 0.000749      |
+|    value_loss           | 0.0547        |
+-------------------------------------------
+Episódio 121 | Mundo 1-1 | x=-208.0
+Episódio 120 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 373          |
+|    ep_rew_mean          | 171          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 86           |
+|    time_elapsed         | 2045         |
+|    total_timesteps      | 88064        |
+| train/                  |              |
+|    approx_kl            | 0.0025021625 |
+|    clip_fraction        | 0.00635      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00644     |
+|    explained_variance   | 0.97         |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.00362      |
+|    n_updates            | 340          |
+|    policy_gradient_loss | 9.49e-05     |
+|    value_loss           | 0.0621       |
+------------------------------------------
+Episódio 122 | Mundo 1-1 | x=-208.0
+Episódio 121 | Mundo 1-1 | x=-208.0
+Episódio 123 | Mundo 1-1 | x=-208.0
+Episódio 122 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 373           |
+|    ep_rew_mean          | 171           |
+| time/                   |               |
+|    fps                  | 43            |
+|    iterations           | 87            |
+|    time_elapsed         | 2069          |
+|    total_timesteps      | 89088         |
+| train/                  |               |
+|    approx_kl            | 0.00026238168 |
+|    clip_fraction        | 0.00415       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00666      |
+|    explained_variance   | 0.987         |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.00394       |
+|    n_updates            | 344           |
+|    policy_gradient_loss | -0.000693     |
+|    value_loss           | 0.0229        |
+-------------------------------------------
+Episódio 124 | Mundo 1-1 | x=-208.0
+Episódio 123 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 373           |
+|    ep_rew_mean          | 171           |
+| time/                   |               |
+|    fps                  | 43            |
+|    iterations           | 88            |
+|    time_elapsed         | 2088          |
+|    total_timesteps      | 90112         |
+| train/                  |               |
+|    approx_kl            | 0.00019580772 |
+|    clip_fraction        | 0.00464       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00812      |
+|    explained_variance   | 0.95          |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0954        |
+|    n_updates            | 348           |
+|    policy_gradient_loss | -0.000854     |
+|    value_loss           | 0.106         |
+-------------------------------------------
+Episódio 125 | Mundo 1-1 | x=-208.0
+Episódio 124 | Mundo 1-1 | x=-208.0
+Episódio 126 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 373           |
+|    ep_rew_mean          | 171           |
+| time/                   |               |
+|    fps                  | 43            |
+|    iterations           | 89            |
+|    time_elapsed         | 2109          |
+|    total_timesteps      | 91136         |
+| train/                  |               |
+|    approx_kl            | 0.00016151206 |
+|    clip_fraction        | 0.00439       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00844      |
+|    explained_variance   | 0.97          |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0209        |
+|    n_updates            | 352           |
+|    policy_gradient_loss | -0.000285     |
+|    value_loss           | 0.0417        |
+-------------------------------------------
+Episódio 125 | Mundo 1-1 | x=-208.0
+Episódio 127 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 373          |
+|    ep_rew_mean          | 171          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 90           |
+|    time_elapsed         | 2129         |
+|    total_timesteps      | 92160        |
+| train/                  |              |
+|    approx_kl            | 0.0003290809 |
+|    clip_fraction        | 0.00537      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.00881     |
+|    explained_variance   | 0.98         |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0118       |
+|    n_updates            | 356          |
+|    policy_gradient_loss | -0.000224    |
+|    value_loss           | 0.0408       |
+------------------------------------------
+Episódio 126 | Mundo 1-1 | x=-208.0
+Episódio 128 | Mundo 1-1 | x=-208.0
+Episódio 127 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 381          |
+|    ep_rew_mean          | 175          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 91           |
+|    time_elapsed         | 2149         |
+|    total_timesteps      | 93184        |
+| train/                  |              |
+|    approx_kl            | 0.0013410309 |
+|    clip_fraction        | 0.00659      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0128      |
+|    explained_variance   | 0.981        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0147       |
+|    n_updates            | 360          |
+|    policy_gradient_loss | -0.000419    |
+|    value_loss           | 0.0433       |
+------------------------------------------
+Episódio 129 | Mundo 1-1 | x=-208.0
+Episódio 128 | Mundo 1-1 | x=-208.0
+-------------------------------------------
+| rollout/                |               |
+|    ep_len_mean          | 383           |
+|    ep_rew_mean          | 177           |
+| time/                   |               |
+|    fps                  | 43            |
+|    iterations           | 92            |
+|    time_elapsed         | 2169          |
+|    total_timesteps      | 94208         |
+| train/                  |               |
+|    approx_kl            | 0.00024617265 |
+|    clip_fraction        | 0.00464       |
+|    clip_range           | 0.1           |
+|    entropy_loss         | -0.00979      |
+|    explained_variance   | 0.99          |
+|    learning_rate        | 1e-05         |
+|    loss                 | 0.0197        |
+|    n_updates            | 364           |
+|    policy_gradient_loss | 0.000253      |
+|    value_loss           | 0.0247        |
+-------------------------------------------
+Episódio 130 | Mundo 1-1 | x=-208.0
+Episódio 129 | Mundo 1-1 | x=-208.0
+Episódio 131 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 383          |
+|    ep_rew_mean          | 177          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 93           |
+|    time_elapsed         | 2190         |
+|    total_timesteps      | 95232        |
+| train/                  |              |
+|    approx_kl            | 0.0006108456 |
+|    clip_fraction        | 0.00659      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0147      |
+|    explained_variance   | 0.982        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0175       |
+|    n_updates            | 368          |
+|    policy_gradient_loss | -0.00108     |
+|    value_loss           | 0.0418       |
+------------------------------------------
+Episódio 132 | Mundo 1-1 | x=-208.0
+Episódio 130 | Mundo 1-1 | x=-208.0
+Episódio 131 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 379          |
+|    ep_rew_mean          | 174          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 94           |
+|    time_elapsed         | 2212         |
+|    total_timesteps      | 96256        |
+| train/                  |              |
+|    approx_kl            | 0.0015489648 |
+|    clip_fraction        | 0.0149       |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0275      |
+|    explained_variance   | 0.978        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0129       |
+|    n_updates            | 372          |
+|    policy_gradient_loss | -0.0027      |
+|    value_loss           | 0.0499       |
+------------------------------------------
+Episódio 133 | Mundo 1-1 | x=-208.0
+Episódio 132 | Mundo 1-1 | x=-208.0
+Episódio 134 | Mundo 1-1 | x=-208.0
+Episódio 135 | Mundo 1-1 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 376         |
+|    ep_rew_mean          | 173         |
+| time/                   |             |
+|    fps                  | 43          |
+|    iterations           | 95          |
+|    time_elapsed         | 2235        |
+|    total_timesteps      | 97280       |
+| train/                  |             |
+|    approx_kl            | 0.003101952 |
+|    clip_fraction        | 0.0483      |
+|    clip_range           | 0.1         |
+|    entropy_loss         | -0.0408     |
+|    explained_variance   | 0.87        |
+|    learning_rate        | 1e-05       |
+|    loss                 | 0.322       |
+|    n_updates            | 376         |
+|    policy_gradient_loss | -0.00299    |
+|    value_loss           | 0.482       |
+-----------------------------------------
+Episódio 133 | Mundo 1-1 | x=-208.0
+Episódio 136 | Mundo 1-1 | x=-208.0
+Episódio 134 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 376          |
+|    ep_rew_mean          | 173          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 96           |
+|    time_elapsed         | 2256         |
+|    total_timesteps      | 98304        |
+| train/                  |              |
+|    approx_kl            | 0.0011084639 |
+|    clip_fraction        | 0.00586      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0173      |
+|    explained_variance   | 0.925        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0465       |
+|    n_updates            | 380          |
+|    policy_gradient_loss | -0.000484    |
+|    value_loss           | 0.231        |
+------------------------------------------
+Episódio 137 | Mundo 1-1 | x=-208.0
+Episódio 135 | Mundo 1-1 | x=-208.0
+Episódio 136 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 372          |
+|    ep_rew_mean          | 170          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 97           |
+|    time_elapsed         | 2277         |
+|    total_timesteps      | 99328        |
+| train/                  |              |
+|    approx_kl            | 0.0005960371 |
+|    clip_fraction        | 0.00488      |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0182      |
+|    explained_variance   | 0.966        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.0118       |
+|    n_updates            | 384          |
+|    policy_gradient_loss | 0.00199      |
+|    value_loss           | 0.0538       |
+------------------------------------------
+Episódio 138 | Mundo 1-1 | x=-208.0
+Episódio 137 | Mundo 1-1 | x=-208.0
+Episódio 138 | Mundo 1-1 | x=-208.0
+Episódio 139 | Mundo 1-1 | x=-208.0
+Episódio 139 | Mundo 1-1 | x=-208.0
+Episódio 140 | Mundo 1-1 | x=-208.0
+Episódio 140 | Mundo 1-1 | x=-208.0
+Episódio 141 | Mundo 1-1 | x=-208.0
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 352          |
+|    ep_rew_mean          | 161          |
+| time/                   |              |
+|    fps                  | 43           |
+|    iterations           | 98           |
+|    time_elapsed         | 2306         |
+|    total_timesteps      | 100352       |
+| train/                  |              |
+|    approx_kl            | 0.0014980787 |
+|    clip_fraction        | 0.0188       |
+|    clip_range           | 0.1          |
+|    entropy_loss         | -0.0414      |
+|    explained_variance   | 0.728        |
+|    learning_rate        | 1e-05        |
+|    loss                 | 0.24         |
+|    n_updates            | 388          |
+|    policy_gradient_loss | -5.24e-05    |
+|    value_loss           | 1.09         |
+------------------------------------------
+Modelo salvo em /home/luan/Projetos/UFPE/IA/mario-rl-agent/results/runs/ppo-R1-s0-mario-bc/modelo.zip

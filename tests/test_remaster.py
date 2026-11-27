@@ -239,6 +239,16 @@ class FlagPlanTest(unittest.TestCase):
         self.assertIn("terminal_observation", infos[0])
         vec.close()
 
+    def test_right_only_actions(self):
+        env = MarioEnv(n_actions=5)
+        try:
+            self.assertEqual(env.action_space.n, 5)
+        finally:
+            env.close()
+        model = new_model(Namespace(algo="ppo", seed=0, perfil="mario", steps=1000),
+                          type("Right", (StubEnv,), {"action_space": gym.spaces.Discrete(5)})())
+        self.assertEqual(model.action_space.n, 5)
+
     def test_warm_learning_rate(self):
         from src.remaster.run import warm_lr
         schedule = warm_lr(100_000)
