@@ -146,3 +146,88 @@ Na melhor hipótese, Mario chega à bandeira de forma robusta **no mesmo dia**, 
 - Uma primeira tentativa de ajuste fino com bônus de entropia 0,01 e 10 épocas desfez a clonagem: caiu para 12–43% em 17 mil decisões (`ppo-R1-s0-mario-bc-entropia/`).
 - **Para o artigo:** quem resolve a fase é a imitação (aprendizado supervisionado), não o reforço. Com o orçamento desta máquina, o RL puro (DQN da etapa 1, PPO do post) não chegou à bandeira de forma confiável. O RL a partir da clonagem manteve o resultado, mas não o melhorou. É uma conclusão honesta e útil: as demonstrações resolvem o problema de exploração que o RL puro não resolveu.
 - **Execução sem janelas:** `./oculto.sh <comando>` roda os jogos num KWin sem tela (`kwin_wayland --virtual`). A clonagem chegou à bandeira em 416 decisões também por esse caminho, então a imagem é a mesma.
+
+---
+
+## 9. Reforço puro chega à bandeira (27–28/11/2026, PC novo)
+
+PPO **sem imitação** (`ppo-R0-s0-mario-direita`, partes 1 a 3): recompensa R0, 5 ações (sem "Esquerda"), perfil `mario` (γ 0,9, GAE λ 1,0, `n_steps` 512 por jogo, lote 64, 10 épocas, clip 0,2), inícios aleatórios de 0 a 30 decisões "Parar".
+
+| Parte | Decisões | Jogos em paralelo | lr / entropia | Bandeiras no treino |
+| --- | --- | --- | --- | --- |
+| 1 (PC antigo, i3) | 0 → 249 mil | 2 | 1e-4 / 0,01 | 2,4% |
+| 2 (Ryzen 5 5500) | 240 mil → 2,14 mi | 16 | 1e-4 / 0,01 | 4% → ~76% (estabilizou) |
+| 3, refinamento | 2,14 mi → | 16 | **3e-5 / 0,001** | ~83% → **~94%** |
+
+Avaliação (início com 0 a 30 "Parar" sorteadas):
+
+| Checkpoint | Ação mais provável | Ação sorteada |
+| --- | --- | --- |
+| 540 mil | 5/30 | 14/30 |
+| 940 mil | 19/30 | 15/30 |
+| 1,34 mi | 24/30 | 21/30 |
+| 1,69 mi | 22/30 | 19/30 |
+| 2,09 mi | 17/30 | 22/30 |
+| 2,49 mi (parte 3) | 30/30; 100/100 | 28/30; 95/100 |
+| **2,94 mi (parte 3)** | **30/30; 100/100** | **30/30; 98/100** |
+
+- **Critério ideal (≥ 90%) atingido só por reforço.** Modelo final em `models/ppo-rl-puro-bandeira.zip` (= `parte3/checkpoints/modelo_2940000_steps.zip`). O treino foi encerrado em 28/11, com a taxa estável em ~95% no treino.
+- **O que fez a diferença:** (1) 16 jogos em paralelo, ou seja, 8.192 decisões por atualização e episódios mais variados, gradiente menos ruidoso; (2) volume: ~2 milhões de decisões, que no PC antigo levariam ~30 h; (3) **recozimento** da taxa de aprendizado e da entropia quando o treino estabilizou. Com lr 1e-4 fixa, a política gulosa oscilava entre 57% e 80% de um checkpoint para outro. Com lr 3e-5 e entropia 0,001, ela passou a explorar o que já sabia (exploração × explotação).
+- Falhas restantes, com ação sorteada: 2 em 100 no checkpoint de 2,94 mi (no de 2,49 mi, mortes em ~1.735 px). Antes do refinamento, a gulosa também travava na escada final (~2.900 px, "Sem avanço") e morria em ~1.372, ~1.772 e ~1.911 px.
+- **Para o artigo:** isso corrige a conclusão da seção 8. Com orçamento suficiente e paralelismo, o RL puro resolve a fase. A imitação chega lá com ~8 mil pares e minutos de CPU, enquanto o RL precisa de ~3 milhões de decisões (~7 h neste PC). É a troca clássica entre eficiência de amostras e necessidade de demonstrações.
+- **Velocidade no PC novo:** a coleta escala até ~16 jogos (1: 114, 6: 190, 12: 246, 16: 263, 20: 266 decisões/s). A atualização do PPO custa ~0,25 ms por amostra por época, e o treino real fica em ~117 decisões/s. Os recursos do jogo precisam estar em `~/.local/share/SMB1R/` (`baserom.nes` + `resource_packs/BaseAssets`). Sem eles, cada jogo extrai tudo de novo ao abrir e mostra o aviso de recursos corrompidos.
+- `run.py treinar --model ... --lr X --ent Y` retoma com taxa de aprendizado e entropia novas. Sem `--lr`, o aquecimento do perfil `mario` (1e-5) se repetiria em cada retomada.
+
+---
+
+## 10. Ablações (28/11/2026)
+
+Fila em `results/fila-tempo-curto.sh` (log em `results/fila-tempo-curto.log`). Avaliação: 100 episódios, 0 a 30 "Parar" no início.
+
+**Recozimento × taxa fixa**, a partir do mesmo checkpoint (2,14 mi), 800 mil decisões cada:
+
+| Braço | Ação mais provável | Ação sorteada |
+| --- | --- | --- |
+| lr 1e-4 / entropia 0,01 fixas (`ablacao-lr-fixa`) | 96/100 | 86/100 |
+| lr 3e-5 / entropia 0,001 (`parte3`, 2,94 mi) | 100/100 | 98/100 |
+
+O recozimento ajuda sobretudo a política sorteada (12 falhas contra 2, teste exato de Fisher bilateral p = 0,003). Com a ação mais provável, a diferença (4 contra 0) não é significativa (p = 0,12). **Correção da seção 9:** com taxa fixa, o agente também continuou melhorando. O salto de ~76% para ~95% vem em parte de mais treino, e o recozimento soma a concentração final da política.
+
+**2 × 16 jogos**, a partir do mesmo checkpoint (240 mil), 300 mil decisões cada:
+
+| Braço | Ação mais provável | Ação sorteada | Bandeiras no treino (últimas ~100 mil) |
+| --- | --- | --- | --- |
+| 2 jogos (`ablacao-2jogos`) | 17/100 | 22/100 | ~13% |
+| 16 jogos (`parte2`, 540 mil) | 24/100 | 37/100 | ~42% |
+
+Com o mesmo número de decisões, 16 jogos aprendem mais rápido (sorteada: Fisher p = 0,03; ação mais provável: p = 0,29, não significativo). A velocidade em decisões/s foi parecida (~91 contra ~117), então o ganho vem principalmente dos dados: cada atualização usa 8.192 decisões de 16 episódios diferentes, contra 1.024 de 2, e o gradiente fica menos ruidoso e menos correlacionado. Ressalva: o tamanho do lote de atualização muda junto com o número de jogos (`n_steps` 512 por jogo), então o efeito é de "16 jogos com rollout de 8.192", não só do número de jogos.
+
+---
+
+## 11. Três sementes do PPO e comparação com o DQN (28–29/11/2026)
+
+Protocolo fixo para as sementes 1 e 2, do zero: 2 mi de decisões (lr 1e-4, entropia 0,01) e mais 1 mi de recozimento (lr 3e-5, entropia 0,001). Tudo com 16 jogos, R0, 5 ações e 0 a 30 "Parar" no início. Avaliação com 100 episódios.
+
+| PPO puro | Mais provável, 2 mi | Mais provável, 3 mi | Sorteada, 2 mi | Sorteada, 3 mi |
+| --- | --- | --- | --- | --- |
+| Semente 0 (em partes; recozida em 2,14 mi) | — | 100 | — | 98 |
+| Semente 1 | 92 | **100** | 62 | **97** |
+| Semente 2 | 86 | **96** | 78 | **97** |
+| **Média** | | **98,7** | | **97,3** |
+
+- As três sementes passam do critério ideal (≥ 90%). O caminho varia muito: no treino, a semente 1 estava em ~79% aos 2 mi e a semente 2 empacou em ~42–47%. O recozimento tirou as duas do platô e todas convergiram.
+- A primeira avaliação sorteada da semente 1 deu 16/100. Depois de um episódio "Sem avanço", o jogo deixou de responder e o agente ficou parado no primeiro cano em 82 episódios seguidos (`aval100-final-sorteada-travou.csv`). Refeita, deu 97/100. Correção em `env.py`: depois de dois "Sem avanço" seguidos, o jogo é reaberto em vez de reiniciado por dentro.
+
+**DQN nas mesmas condições** (`dqn-R0-s0-16jogos-3mi`, `results/fila-dqn.sh`): Double + Dueling, 16 jogos, 3 mi decisões, replay de 100 mil, alvo a cada 2.000, ε até 0,05, R0, 5 ações, semente 0.
+
+| | Bandeiras (100 ep.) | Mortes | Sem avanço |
+| --- | --- | --- | --- |
+| DQN, ε = 0 | 44 | 14 | 42 (32 em ~2.956 px, na escada final) |
+| DQN, ε = 0,05 | 53 | 47 | 0 |
+| PPO, semente 2 (a pior), mais provável | 96 | | |
+
+- No treino, o DQN subiu devagar e sem parar: 2,7% (0,4 mi), 12,5% (1 mi), 24,8% (2 mi), ~31% (2,7–3 mi). Ainda não estabilizou.
+- Com o mesmo orçamento, o PPO é muito melhor (96 × 44 na ação mais provável, Fisher p ≈ 6e-17; 97 × 53 sorteada, p ≈ 6e-14). O PPO **sem** recozimento, aos 2 mi, já supera o DQN aos 3 mi (86 × 44, p ≈ 5e-10).
+- Falha típica do DQN guloso: chega à escada final e fica empurrando o degrau, porque os valores Q das ações quase empatam e o argmax repete a mesma ação. Com ε = 0,05, o acaso tira o agente do laço, mas mata em outros pontos.
+- **Interpretação (hipótese, não testada):** o PPO aproveita melhor os 16 jogos. Cada atualização usa 8.192 decisões novas e de política atual. O DQN faz 4 passos de gradiente com lote de 32 a cada 16 decisões e aprende com experiências antigas do replay. Ressalvas: o DQN tem uma semente só, não teve recozimento e não teve seus hiperparâmetros ajustados para 16 jogos.
+- Figura: `results/figuras/eficiencia-amostras.png` (gerada por `notebooks/fig_eficiencia.py`).
