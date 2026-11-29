@@ -110,11 +110,13 @@ def new_model(args, env):
     # Replay de 50 mil (com optimize_memory_usage, cerca de 1,4 GB). Nesse modo o SB3
     # não separa truncamento de término, então o fim por estagnação conta como término.
     return DoubleDuelingDQN(env=env, device="cpu", seed=args.seed, verbose=1,
-                            learning_rate=1e-4, gamma=0.99, buffer_size=50_000,
+                            learning_rate=1e-4, gamma=0.99, buffer_size=getattr(args, "buffer", 50_000),
                             # O aprendizado começa quando o ε termina de cair (10% do orçamento, até 10 mil).
                             learning_starts=min(10_000, getattr(args, "steps", 100_000) // 10),
-                            batch_size=32, train_freq=4,
-                            gradient_steps=1,
+                            # Com N jogos, 1 passo de gradiente a cada 4 transições, como com 1 jogo:
+                            # train_freq conta chamadas a env.step (N transições cada).
+                            batch_size=32, train_freq=4 if getattr(args, "jogos", 1) == 1 else 1,
+                            gradient_steps=1 if getattr(args, "jogos", 1) == 1 else max(1, args.jogos // 4),
                             target_update_interval=getattr(args, "target_update", 10_000),
                             exploration_fraction=0.1, exploration_initial_eps=1.0,
                             exploration_final_eps=0.05, optimize_memory_usage=True,
@@ -312,7 +314,12 @@ def run_session(args, base):
             return
         algorithm = ALGORITHMS[args.algo]
         if args.model:
-            model = algorithm.load(args.model, env=env, device="cpu")
+            # --lr fixa a taxa ao retomar; sem ela, o aquecimento do perfil mario
+            # (1e-5 nas primeiras 20 mil decisões) se repetiria a cada retomada.
+            custom = {k: v for k, v in dict(learning_rate=args.lr, ent_coef=args.ent).items() if v is not None} or None
+            model = algorithm.load(args.model, env=env, device="cpu", custom_objects=custom)
+            if custom:
+                print(f"Retomada com lr {model.lr_schedule(1.0):g} e entropia {model.ent_coef:g}", flush=True)
         elif args.mode == "gravar":
             model = None
         else:
@@ -405,6 +412,9 @@ def main():
                         help="roda o jogo sem sincronia com o tempo real (validar com o modo medir)")
     parser.add_argument("--sem-painel", action="store_true", help="não abre o painel")
     parser.add_argument("--threads", type=int, default=2, help="threads do PyTorch")
+    parser.add_argument("--lr", type=float, help="treinar com --model: taxa de aprendizado fixa ao retomar")
+    parser.add_argument("--buffer", type=int, default=50_000, help="DQN: transições no replay")
+    parser.add_argument("--ent", type=float, help="treinar com --model: coeficiente de entropia ao retomar")
     args = parser.parse_args()
     if args.steps < 1:
         parser.error("--steps deve ser positivo")

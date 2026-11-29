@@ -1,0 +1,984 @@
+serie,decisoes,taxa_bandeira
+"PPO puro, semente 0",276,0.0
+"PPO puro, semente 0",12483,0.0392156862745098
+"PPO puro, semente 0",20618,0.039603960396039604
+"PPO puro, semente 0",30102,0.026490066225165563
+"PPO puro, semente 0",39742,0.03
+"PPO puro, semente 0",47626,0.03
+"PPO puro, semente 0",56528,0.03
+"PPO puro, semente 0",63992,0.03
+"PPO puro, semente 0",71821,0.02
+"PPO puro, semente 0",79855,0.01
+"PPO puro, semente 0",88067,0.01
+"PPO puro, semente 0",97507,0.015
+"PPO puro, semente 0",105928,0.015
+"PPO puro, semente 0",115650,0.025
+"PPO puro, semente 0",124365,0.015
+"PPO puro, semente 0",133896,0.015
+"PPO puro, semente 0",145004,0.02
+"PPO puro, semente 0",154787,0.015
+"PPO puro, semente 0",164257,0.02
+"PPO puro, semente 0",172651,0.015
+"PPO puro, semente 0",182375,0.015
+"PPO puro, semente 0",193773,0.03
+"PPO puro, semente 0",203303,0.035
+"PPO puro, semente 0",213278,0.045
+"PPO puro, semente 0",224090,0.045
+"PPO puro, semente 0",232895,0.035
+"PPO puro, semente 0",242191,0.025
+"PPO puro, semente 0",252851,0.025
+"PPO puro, semente 0",263243,0.03
+"PPO puro, semente 0",276510,0.04
+"PPO puro, semente 0",290083,0.07
+"PPO puro, semente 0",302816,0.1
+"PPO puro, semente 0",315915,0.14
+"PPO puro, semente 0",329062,0.195
+"PPO puro, semente 0",342410,0.215
+"PPO puro, semente 0",357432,0.245
+"PPO puro, semente 0",371271,0.285
+"PPO puro, semente 0",384172,0.29
+"PPO puro, semente 0",396962,0.33
+"PPO puro, semente 0",408404,0.34
+"PPO puro, semente 0",420916,0.34
+"PPO puro, semente 0",435032,0.385
+"PPO puro, semente 0",448470,0.415
+"PPO puro, semente 0",460554,0.455
+"PPO puro, semente 0",473336,0.46
+"PPO puro, semente 0",485765,0.435
+"PPO puro, semente 0",498175,0.425
+"PPO puro, semente 0",511045,0.4
+"PPO puro, semente 0",524392,0.405
+"PPO puro, semente 0",538300,0.42
+"PPO puro, semente 0",550904,0.42
+"PPO puro, semente 0",563849,0.425
+"PPO puro, semente 0",575689,0.405
+"PPO puro, semente 0",588768,0.405
+"PPO puro, semente 0",601413,0.405
+"PPO puro, semente 0",614113,0.395
+"PPO puro, semente 0",626792,0.41
+"PPO puro, semente 0",638869,0.385
+"PPO puro, semente 0",651998,0.375
+"PPO puro, semente 0",665357,0.405
+"PPO puro, semente 0",679915,0.45
+"PPO puro, semente 0",694024,0.515
+"PPO puro, semente 0",706257,0.525
+"PPO puro, semente 0",718500,0.51
+"PPO puro, semente 0",731206,0.48
+"PPO puro, semente 0",743335,0.425
+"PPO puro, semente 0",757433,0.475
+"PPO puro, semente 0",771269,0.51
+"PPO puro, semente 0",783114,0.505
+"PPO puro, semente 0",797092,0.56
+"PPO puro, semente 0",811745,0.55
+"PPO puro, semente 0",824970,0.525
+"PPO puro, semente 0",839794,0.6
+"PPO puro, semente 0",851866,0.55
+"PPO puro, semente 0",864910,0.515
+"PPO puro, semente 0",877995,0.525
+"PPO puro, semente 0",891827,0.495
+"PPO puro, semente 0",904427,0.52
+"PPO puro, semente 0",918507,0.55
+"PPO puro, semente 0",931590,0.56
+"PPO puro, semente 0",945654,0.57
+"PPO puro, semente 0",957938,0.555
+"PPO puro, semente 0",972230,0.565
+"PPO puro, semente 0",986733,0.6
+"PPO puro, semente 0",999516,0.58
+"PPO puro, semente 0",1014382,0.645
+"PPO puro, semente 0",1028594,0.665
+"PPO puro, semente 0",1042161,0.625
+"PPO puro, semente 0",1057028,0.675
+"PPO puro, semente 0",1070493,0.65
+"PPO puro, semente 0",1085629,0.655
+"PPO puro, semente 0",1099977,0.705
+"PPO puro, semente 0",1114819,0.69
+"PPO puro, semente 0",1127523,0.655
+"PPO puro, semente 0",1140791,0.61
+"PPO puro, semente 0",1154333,0.595
+"PPO puro, semente 0",1168034,0.58
+"PPO puro, semente 0",1182673,0.635
+"PPO puro, semente 0",1197263,0.675
+"PPO puro, semente 0",1212452,0.7
+"PPO puro, semente 0",1225077,0.69
+"PPO puro, semente 0",1240114,0.715
+"PPO puro, semente 0",1253782,0.695
+"PPO puro, semente 0",1267117,0.66
+"PPO puro, semente 0",1280812,0.66
+"PPO puro, semente 0",1295615,0.63
+"PPO puro, semente 0",1309260,0.655
+"PPO puro, semente 0",1323571,0.675
+"PPO puro, semente 0",1336637,0.665
+"PPO puro, semente 0",1351355,0.66
+"PPO puro, semente 0",1366482,0.675
+"PPO puro, semente 0",1380800,0.69
+"PPO puro, semente 0",1395412,0.745
+"PPO puro, semente 0",1410143,0.76
+"PPO puro, semente 0",1425176,0.76
+"PPO puro, semente 0",1440413,0.775
+"PPO puro, semente 0",1455448,0.79
+"PPO puro, semente 0",1468674,0.78
+"PPO puro, semente 0",1483750,0.78
+"PPO puro, semente 0",1498542,0.765
+"PPO puro, semente 0",1513501,0.76
+"PPO puro, semente 0",1527699,0.75
+"PPO puro, semente 0",1541040,0.725
+"PPO puro, semente 0",1556136,0.745
+"PPO puro, semente 0",1570843,0.735
+"PPO puro, semente 0",1585224,0.78
+"PPO puro, semente 0",1600082,0.8
+"PPO puro, semente 0",1614302,0.775
+"PPO puro, semente 0",1628409,0.765
+"PPO puro, semente 0",1642560,0.74
+"PPO puro, semente 0",1656290,0.72
+"PPO puro, semente 0",1670310,0.705
+"PPO puro, semente 0",1684250,0.675
+"PPO puro, semente 0",1697883,0.65
+"PPO puro, semente 0",1712134,0.655
+"PPO puro, semente 0",1725447,0.64
+"PPO puro, semente 0",1740376,0.685
+"PPO puro, semente 0",1754887,0.705
+"PPO puro, semente 0",1769253,0.695
+"PPO puro, semente 0",1783583,0.705
+"PPO puro, semente 0",1797596,0.675
+"PPO puro, semente 0",1811961,0.665
+"PPO puro, semente 0",1826507,0.665
+"PPO puro, semente 0",1840603,0.655
+"PPO puro, semente 0",1855739,0.675
+"PPO puro, semente 0",1870033,0.67
+"PPO puro, semente 0",1883942,0.67
+"PPO puro, semente 0",1898889,0.71
+"PPO puro, semente 0",1913962,0.71
+"PPO puro, semente 0",1929215,0.745
+"PPO puro, semente 0",1944778,0.785
+"PPO puro, semente 0",1959290,0.77
+"PPO puro, semente 0",1974221,0.765
+"PPO puro, semente 0",1988988,0.77
+"PPO puro, semente 0",2003050,0.74
+"PPO puro, semente 0",2016978,0.735
+"PPO puro, semente 0",2031807,0.74
+"PPO puro, semente 0",2046388,0.735
+"PPO puro, semente 0",2060411,0.725
+"PPO puro, semente 0",2075756,0.75
+"PPO puro, semente 0",2090480,0.745
+"PPO puro, semente 0",2104820,0.745
+"PPO puro, semente 0",2119663,0.785
+"PPO puro, semente 0",2135282,0.795
+"PPO puro, semente 0",2150381,0.815
+"PPO puro, semente 0",2165331,0.835
+"PPO puro, semente 0",2179458,0.805
+"PPO puro, semente 0",2194077,0.795
+"PPO puro, semente 0",2208597,0.8
+"PPO puro, semente 0",2223891,0.815
+"PPO puro, semente 0",2238846,0.85
+"PPO puro, semente 0",2253575,0.875
+"PPO puro, semente 0",2268858,0.905
+"PPO puro, semente 0",2284237,0.91
+"PPO puro, semente 0",2298893,0.92
+"PPO puro, semente 0",2313495,0.92
+"PPO puro, semente 0",2328529,0.92
+"PPO puro, semente 0",2343631,0.93
+"PPO puro, semente 0",2358462,0.94
+"PPO puro, semente 0",2373007,0.94
+"PPO puro, semente 0",2388013,0.94
+"PPO puro, semente 0",2402672,0.925
+"PPO puro, semente 0",2417192,0.92
+"PPO puro, semente 0",2432119,0.925
+"PPO puro, semente 0",2446746,0.92
+"PPO puro, semente 0",2461397,0.915
+"PPO puro, semente 0",2475732,0.915
+"PPO puro, semente 0",2490450,0.915
+"PPO puro, semente 0",2504762,0.905
+"PPO puro, semente 0",2519358,0.905
+"PPO puro, semente 0",2534404,0.92
+"PPO puro, semente 0",2549389,0.935
+"PPO puro, semente 0",2564117,0.945
+"PPO puro, semente 0",2578921,0.955
+"PPO puro, semente 0",2593572,0.95
+"PPO puro, semente 0",2608902,0.95
+"PPO puro, semente 0",2623873,0.96
+"PPO puro, semente 0",2638516,0.945
+"PPO puro, semente 0",2653537,0.95
+"PPO puro, semente 0",2668164,0.935
+"PPO puro, semente 0",2683430,0.93
+"PPO puro, semente 0",2698330,0.95
+"PPO puro, semente 0",2713340,0.955
+"PPO puro, semente 0",2728224,0.97
+"PPO puro, semente 0",2742790,0.96
+"PPO puro, semente 0",2757637,0.945
+"PPO puro, semente 0",2772379,0.925
+"PPO puro, semente 0",2787305,0.92
+"PPO puro, semente 0",2802240,0.925
+"PPO puro, semente 0",2817080,0.945
+"PPO puro, semente 0",2831682,0.95
+"PPO puro, semente 0",2845841,0.925
+"PPO puro, semente 0",2860961,0.94
+"PPO puro, semente 0",2876156,0.945
+"PPO puro, semente 0",2890771,0.945
+"PPO puro, semente 0",2905468,0.965
+"PPO puro, semente 0",2920315,0.96
+"PPO puro, semente 0",2935135,0.945
+"PPO puro, semente 0",2949745,0.95
+"PPO puro, semente 0",2963733,0.935
+"PPO puro, semente 0",2978769,0.94
+"PPO puro, semente 0",2993275,0.935
+"PPO puro, semente 0",3007650,0.93
+"PPO puro, semente 0",3022619,0.955
+"PPO puro, semente 0",3037221,0.93
+"PPO puro, semente 0",3051209,0.92
+"PPO puro, semente 0",3065534,0.92
+"PPO puro, semente 0",3079902,0.905
+"PPO puro, semente 0",3094911,0.925
+"PPO puro, semente 0",3109493,0.94
+"PPO puro, semente 0",3124498,0.96
+"PPO puro, semente 0",3139407,0.97
+"PPO puro, semente 0",3154062,0.96
+"PPO puro, semente 1",44,0.0
+"PPO puro, semente 1",14088,0.0
+"PPO puro, semente 1",28582,0.0
+"PPO puro, semente 1",40708,0.0
+"PPO puro, semente 1",51444,0.015
+"PPO puro, semente 1",61429,0.02
+"PPO puro, semente 1",71722,0.035
+"PPO puro, semente 1",81748,0.05
+"PPO puro, semente 1",90331,0.05
+"PPO puro, semente 1",99540,0.055
+"PPO puro, semente 1",108767,0.055
+"PPO puro, semente 1",118040,0.05
+"PPO puro, semente 1",129291,0.07
+"PPO puro, semente 1",140076,0.075
+"PPO puro, semente 1",150759,0.085
+"PPO puro, semente 1",160523,0.1
+"PPO puro, semente 1",171380,0.11
+"PPO puro, semente 1",181990,0.13
+"PPO puro, semente 1",192791,0.135
+"PPO puro, semente 1",202667,0.13
+"PPO puro, semente 1",213688,0.125
+"PPO puro, semente 1",224360,0.13
+"PPO puro, semente 1",235077,0.135
+"PPO puro, semente 1",247228,0.19
+"PPO puro, semente 1",257154,0.175
+"PPO puro, semente 1",269294,0.195
+"PPO puro, semente 1",280936,0.205
+"PPO puro, semente 1",292250,0.175
+"PPO puro, semente 1",302888,0.175
+"PPO puro, semente 1",313411,0.15
+"PPO puro, semente 1",324100,0.13
+"PPO puro, semente 1",336703,0.16
+"PPO puro, semente 1",349174,0.215
+"PPO puro, semente 1",361728,0.235
+"PPO puro, semente 1",372738,0.25
+"PPO puro, semente 1",386319,0.255
+"PPO puro, semente 1",398565,0.245
+"PPO puro, semente 1",411124,0.275
+"PPO puro, semente 1",426505,0.36
+"PPO puro, semente 1",441329,0.415
+"PPO puro, semente 1",455724,0.485
+"PPO puro, semente 1",468610,0.49
+"PPO puro, semente 1",482831,0.505
+"PPO puro, semente 1",497326,0.51
+"PPO puro, semente 1",512013,0.515
+"PPO puro, semente 1",526308,0.58
+"PPO puro, semente 1",541089,0.575
+"PPO puro, semente 1",555877,0.6
+"PPO puro, semente 1",570375,0.615
+"PPO puro, semente 1",584926,0.615
+"PPO puro, semente 1",599591,0.64
+"PPO puro, semente 1",612034,0.585
+"PPO puro, semente 1",625570,0.565
+"PPO puro, semente 1",637925,0.53
+"PPO puro, semente 1",651640,0.49
+"PPO puro, semente 1",665088,0.51
+"PPO puro, semente 1",678037,0.47
+"PPO puro, semente 1",692862,0.515
+"PPO puro, semente 1",706450,0.545
+"PPO puro, semente 1",720450,0.575
+"PPO puro, semente 1",734839,0.64
+"PPO puro, semente 1",747489,0.605
+"PPO puro, semente 1",760937,0.62
+"PPO puro, semente 1",776053,0.64
+"PPO puro, semente 1",789491,0.64
+"PPO puro, semente 1",803580,0.675
+"PPO puro, semente 1",818891,0.705
+"PPO puro, semente 1",832624,0.69
+"PPO puro, semente 1",847023,0.705
+"PPO puro, semente 1",859609,0.695
+"PPO puro, semente 1",874230,0.67
+"PPO puro, semente 1",889531,0.7
+"PPO puro, semente 1",903953,0.685
+"PPO puro, semente 1",919872,0.755
+"PPO puro, semente 1",934282,0.77
+"PPO puro, semente 1",948543,0.76
+"PPO puro, semente 1",963025,0.77
+"PPO puro, semente 1",977918,0.755
+"PPO puro, semente 1",991309,0.75
+"PPO puro, semente 1",1005357,0.735
+"PPO puro, semente 1",1018695,0.725
+"PPO puro, semente 1",1032477,0.695
+"PPO puro, semente 1",1047523,0.72
+"PPO puro, semente 1",1062603,0.755
+"PPO puro, semente 1",1076099,0.76
+"PPO puro, semente 1",1090735,0.78
+"PPO puro, semente 1",1104552,0.74
+"PPO puro, semente 1",1117471,0.695
+"PPO puro, semente 1",1132561,0.71
+"PPO puro, semente 1",1149186,0.74
+"PPO puro, semente 1",1163627,0.76
+"PPO puro, semente 1",1178720,0.79
+"PPO puro, semente 1",1193324,0.805
+"PPO puro, semente 1",1209242,0.805
+"PPO puro, semente 1",1223312,0.79
+"PPO puro, semente 1",1237384,0.77
+"PPO puro, semente 1",1252030,0.755
+"PPO puro, semente 1",1267550,0.735
+"PPO puro, semente 1",1282769,0.76
+"PPO puro, semente 1",1298267,0.795
+"PPO puro, semente 1",1312919,0.805
+"PPO puro, semente 1",1327404,0.785
+"PPO puro, semente 1",1342329,0.8
+"PPO puro, semente 1",1356815,0.785
+"PPO puro, semente 1",1371573,0.785
+"PPO puro, semente 1",1386427,0.795
+"PPO puro, semente 1",1400830,0.775
+"PPO puro, semente 1",1415857,0.775
+"PPO puro, semente 1",1431140,0.775
+"PPO puro, semente 1",1446254,0.79
+"PPO puro, semente 1",1460804,0.79
+"PPO puro, semente 1",1476174,0.79
+"PPO puro, semente 1",1490710,0.785
+"PPO puro, semente 1",1505429,0.765
+"PPO puro, semente 1",1519361,0.76
+"PPO puro, semente 1",1532709,0.74
+"PPO puro, semente 1",1547971,0.78
+"PPO puro, semente 1",1562666,0.785
+"PPO puro, semente 1",1577410,0.81
+"PPO puro, semente 1",1592231,0.845
+"PPO puro, semente 1",1607572,0.845
+"PPO puro, semente 1",1622447,0.835
+"PPO puro, semente 1",1637267,0.845
+"PPO puro, semente 1",1651497,0.835
+"PPO puro, semente 1",1666158,0.81
+"PPO puro, semente 1",1681286,0.825
+"PPO puro, semente 1",1695519,0.795
+"PPO puro, semente 1",1708769,0.77
+"PPO puro, semente 1",1723120,0.76
+"PPO puro, semente 1",1737406,0.75
+"PPO puro, semente 1",1751889,0.765
+"PPO puro, semente 1",1765802,0.77
+"PPO puro, semente 1",1780800,0.795
+"PPO puro, semente 1",1795510,0.815
+"PPO puro, semente 1",1810834,0.82
+"PPO puro, semente 1",1826005,0.86
+"PPO puro, semente 1",1840389,0.825
+"PPO puro, semente 1",1855531,0.835
+"PPO puro, semente 1",1870255,0.805
+"PPO puro, semente 1",1885386,0.82
+"PPO puro, semente 1",1899853,0.85
+"PPO puro, semente 1",1913972,0.8
+"PPO puro, semente 1",1928840,0.815
+"PPO puro, semente 1",1943595,0.8
+"PPO puro, semente 1",1958973,0.795
+"PPO puro, semente 1",1973604,0.825
+"PPO puro, semente 1",1987598,0.82
+"PPO puro, semente 1",2001489,0.785
+"PPO puro, semente 1",2011528,0.75
+"PPO puro, semente 1",2026381,0.75
+"PPO puro, semente 1",2040838,0.775
+"PPO puro, semente 1",2055891,0.805
+"PPO puro, semente 1",2070336,0.835
+"PPO puro, semente 1",2084758,0.815
+"PPO puro, semente 1",2099064,0.805
+"PPO puro, semente 1",2114752,0.825
+"PPO puro, semente 1",2130035,0.865
+"PPO puro, semente 1",2145597,0.925
+"PPO puro, semente 1",2160715,0.955
+"PPO puro, semente 1",2174707,0.935
+"PPO puro, semente 1",2189673,0.915
+"PPO puro, semente 1",2204710,0.905
+"PPO puro, semente 1",2220033,0.915
+"PPO puro, semente 1",2235034,0.95
+"PPO puro, semente 1",2250265,0.975
+"PPO puro, semente 1",2264966,0.97
+"PPO puro, semente 1",2279835,0.96
+"PPO puro, semente 1",2295010,0.95
+"PPO puro, semente 1",2309997,0.945
+"PPO puro, semente 1",2324912,0.955
+"PPO puro, semente 1",2339855,0.95
+"PPO puro, semente 1",2354399,0.95
+"PPO puro, semente 1",2369270,0.95
+"PPO puro, semente 1",2384159,0.95
+"PPO puro, semente 1",2399389,0.97
+"PPO puro, semente 1",2414763,0.985
+"PPO puro, semente 1",2429661,0.98
+"PPO puro, semente 1",2444682,0.98
+"PPO puro, semente 1",2459820,0.98
+"PPO puro, semente 1",2474988,0.975
+"PPO puro, semente 1",2490346,0.975
+"PPO puro, semente 1",2505322,0.975
+"PPO puro, semente 1",2520538,0.975
+"PPO puro, semente 1",2535511,0.975
+"PPO puro, semente 1",2550111,0.965
+"PPO puro, semente 1",2565044,0.96
+"PPO puro, semente 1",2579863,0.955
+"PPO puro, semente 1",2594811,0.955
+"PPO puro, semente 1",2609844,0.97
+"PPO puro, semente 1",2624644,0.98
+"PPO puro, semente 1",2639607,0.98
+"PPO puro, semente 1",2654523,0.98
+"PPO puro, semente 1",2669433,0.98
+"PPO puro, semente 1",2684301,0.975
+"PPO puro, semente 1",2699343,0.98
+"PPO puro, semente 1",2714370,0.98
+"PPO puro, semente 1",2729060,0.975
+"PPO puro, semente 1",2744174,0.975
+"PPO puro, semente 1",2759195,0.975
+"PPO puro, semente 1",2774228,0.98
+"PPO puro, semente 1",2789214,0.98
+"PPO puro, semente 1",2804067,0.975
+"PPO puro, semente 1",2818776,0.965
+"PPO puro, semente 1",2833595,0.955
+"PPO puro, semente 1",2848561,0.96
+"PPO puro, semente 1",2863703,0.975
+"PPO puro, semente 1",2878514,0.97
+"PPO puro, semente 1",2893567,0.98
+"PPO puro, semente 1",2908573,0.98
+"PPO puro, semente 1",2923452,0.975
+"PPO puro, semente 1",2938030,0.975
+"PPO puro, semente 1",2953110,0.975
+"PPO puro, semente 1",2968040,0.97
+"PPO puro, semente 1",2982505,0.94
+"PPO puro, semente 1",2997525,0.95
+"PPO puro, semente 2",41,0.0
+"PPO puro, semente 2",13911,0.0
+"PPO puro, semente 2",28719,0.0
+"PPO puro, semente 2",41610,0.006622516556291391
+"PPO puro, semente 2",51910,0.005
+"PPO puro, semente 2",61332,0.005
+"PPO puro, semente 2",71322,0.01
+"PPO puro, semente 2",83213,0.01
+"PPO puro, semente 2",93473,0.02
+"PPO puro, semente 2",102316,0.025
+"PPO puro, semente 2",111774,0.025
+"PPO puro, semente 2",121929,0.05
+"PPO puro, semente 2",132633,0.055
+"PPO puro, semente 2",143262,0.07
+"PPO puro, semente 2",154381,0.08
+"PPO puro, semente 2",165401,0.065
+"PPO puro, semente 2",175643,0.055
+"PPO puro, semente 2",186539,0.055
+"PPO puro, semente 2",197369,0.065
+"PPO puro, semente 2",208891,0.09
+"PPO puro, semente 2",220453,0.115
+"PPO puro, semente 2",231785,0.12
+"PPO puro, semente 2",241523,0.105
+"PPO puro, semente 2",252837,0.1
+"PPO puro, semente 2",266393,0.105
+"PPO puro, semente 2",278887,0.105
+"PPO puro, semente 2",289983,0.125
+"PPO puro, semente 2",303874,0.15
+"PPO puro, semente 2",314811,0.14
+"PPO puro, semente 2",326258,0.145
+"PPO puro, semente 2",338214,0.145
+"PPO puro, semente 2",351403,0.12
+"PPO puro, semente 2",364092,0.13
+"PPO puro, semente 2",376041,0.125
+"PPO puro, semente 2",386590,0.115
+"PPO puro, semente 2",398036,0.11
+"PPO puro, semente 2",410636,0.12
+"PPO puro, semente 2",423362,0.145
+"PPO puro, semente 2",437580,0.185
+"PPO puro, semente 2",450823,0.225
+"PPO puro, semente 2",464550,0.275
+"PPO puro, semente 2",477262,0.3
+"PPO puro, semente 2",492134,0.345
+"PPO puro, semente 2",504704,0.325
+"PPO puro, semente 2",518649,0.33
+"PPO puro, semente 2",533183,0.375
+"PPO puro, semente 2",547385,0.36
+"PPO puro, semente 2",561310,0.38
+"PPO puro, semente 2",574090,0.37
+"PPO puro, semente 2",587128,0.325
+"PPO puro, semente 2",599906,0.32
+"PPO puro, semente 2",613411,0.33
+"PPO puro, semente 2",626190,0.305
+"PPO puro, semente 2",639755,0.305
+"PPO puro, semente 2",652831,0.305
+"PPO puro, semente 2",664618,0.285
+"PPO puro, semente 2",678665,0.31
+"PPO puro, semente 2",690530,0.3
+"PPO puro, semente 2",701744,0.265
+"PPO puro, semente 2",714450,0.28
+"PPO puro, semente 2",728496,0.275
+"PPO puro, semente 2",741822,0.295
+"PPO puro, semente 2",755644,0.35
+"PPO puro, semente 2",768402,0.33
+"PPO puro, semente 2",781774,0.335
+"PPO puro, semente 2",794979,0.33
+"PPO puro, semente 2",808587,0.33
+"PPO puro, semente 2",822711,0.385
+"PPO puro, semente 2",836706,0.41
+"PPO puro, semente 2",851220,0.44
+"PPO puro, semente 2",865355,0.435
+"PPO puro, semente 2",879933,0.455
+"PPO puro, semente 2",893963,0.455
+"PPO puro, semente 2",906286,0.415
+"PPO puro, semente 2",920105,0.425
+"PPO puro, semente 2",934058,0.4
+"PPO puro, semente 2",948006,0.41
+"PPO puro, semente 2",961104,0.435
+"PPO puro, semente 2",975729,0.435
+"PPO puro, semente 2",990078,0.455
+"PPO puro, semente 2",1003505,0.45
+"PPO puro, semente 2",1016715,0.445
+"PPO puro, semente 2",1031174,0.45
+"PPO puro, semente 2",1045183,0.44
+"PPO puro, semente 2",1058833,0.41
+"PPO puro, semente 2",1071818,0.415
+"PPO puro, semente 2",1086687,0.42
+"PPO puro, semente 2",1101501,0.41
+"PPO puro, semente 2",1117174,0.445
+"PPO puro, semente 2",1132039,0.475
+"PPO puro, semente 2",1146530,0.47
+"PPO puro, semente 2",1160462,0.475
+"PPO puro, semente 2",1175051,0.465
+"PPO puro, semente 2",1189263,0.465
+"PPO puro, semente 2",1205126,0.515
+"PPO puro, semente 2",1219131,0.515
+"PPO puro, semente 2",1234881,0.525
+"PPO puro, semente 2",1250372,0.525
+"PPO puro, semente 2",1265687,0.515
+"PPO puro, semente 2",1280631,0.515
+"PPO puro, semente 2",1294398,0.495
+"PPO puro, semente 2",1308028,0.46
+"PPO puro, semente 2",1321611,0.4
+"PPO puro, semente 2",1334997,0.38
+"PPO puro, semente 2",1349145,0.365
+"PPO puro, semente 2",1362775,0.395
+"PPO puro, semente 2",1377214,0.415
+"PPO puro, semente 2",1393182,0.46
+"PPO puro, semente 2",1406036,0.45
+"PPO puro, semente 2",1421462,0.475
+"PPO puro, semente 2",1435337,0.465
+"PPO puro, semente 2",1450040,0.47
+"PPO puro, semente 2",1464139,0.505
+"PPO puro, semente 2",1477241,0.455
+"PPO puro, semente 2",1491365,0.46
+"PPO puro, semente 2",1505465,0.42
+"PPO puro, semente 2",1520911,0.42
+"PPO puro, semente 2",1533391,0.405
+"PPO puro, semente 2",1546874,0.4
+"PPO puro, semente 2",1561130,0.41
+"PPO puro, semente 2",1574012,0.39
+"PPO puro, semente 2",1585605,0.385
+"PPO puro, semente 2",1599616,0.4
+"PPO puro, semente 2",1612635,0.4
+"PPO puro, semente 2",1625200,0.395
+"PPO puro, semente 2",1639991,0.42
+"PPO puro, semente 2",1654423,0.415
+"PPO puro, semente 2",1668528,0.415
+"PPO puro, semente 2",1683866,0.44
+"PPO puro, semente 2",1697344,0.44
+"PPO puro, semente 2",1712434,0.47
+"PPO puro, semente 2",1727237,0.48
+"PPO puro, semente 2",1742313,0.515
+"PPO puro, semente 2",1755787,0.52
+"PPO puro, semente 2",1769733,0.49
+"PPO puro, semente 2",1783585,0.475
+"PPO puro, semente 2",1797996,0.465
+"PPO puro, semente 2",1813668,0.5
+"PPO puro, semente 2",1828460,0.515
+"PPO puro, semente 2",1843892,0.565
+"PPO puro, semente 2",1858589,0.565
+"PPO puro, semente 2",1872885,0.56
+"PPO puro, semente 2",1886650,0.555
+"PPO puro, semente 2",1902001,0.55
+"PPO puro, semente 2",1916469,0.555
+"PPO puro, semente 2",1931204,0.555
+"PPO puro, semente 2",1946639,0.555
+"PPO puro, semente 2",1961346,0.55
+"PPO puro, semente 2",1974849,0.495
+"PPO puro, semente 2",1990250,0.495
+"PPO puro, semente 2",2003814,0.485
+"PPO puro, semente 2",2013742,0.495
+"PPO puro, semente 2",2028852,0.585
+"PPO puro, semente 2",2044547,0.65
+"PPO puro, semente 2",2059286,0.725
+"PPO puro, semente 2",2074480,0.78
+"PPO puro, semente 2",2089407,0.795
+"PPO puro, semente 2",2103054,0.77
+"PPO puro, semente 2",2117914,0.79
+"PPO puro, semente 2",2132593,0.77
+"PPO puro, semente 2",2147827,0.795
+"PPO puro, semente 2",2162936,0.835
+"PPO puro, semente 2",2178169,0.845
+"PPO puro, semente 2",2193079,0.875
+"PPO puro, semente 2",2207676,0.87
+"PPO puro, semente 2",2222625,0.875
+"PPO puro, semente 2",2237874,0.885
+"PPO puro, semente 2",2252258,0.87
+"PPO puro, semente 2",2267410,0.89
+"PPO puro, semente 2",2282212,0.905
+"PPO puro, semente 2",2297297,0.905
+"PPO puro, semente 2",2312084,0.93
+"PPO puro, semente 2",2326899,0.925
+"PPO puro, semente 2",2341696,0.91
+"PPO puro, semente 2",2355980,0.89
+"PPO puro, semente 2",2369942,0.86
+"PPO puro, semente 2",2384502,0.86
+"PPO puro, semente 2",2399076,0.855
+"PPO puro, semente 2",2413944,0.88
+"PPO puro, semente 2",2428587,0.905
+"PPO puro, semente 2",2442870,0.885
+"PPO puro, semente 2",2457824,0.91
+"PPO puro, semente 2",2472678,0.915
+"PPO puro, semente 2",2487646,0.93
+"PPO puro, semente 2",2502315,0.945
+"PPO puro, semente 2",2517161,0.94
+"PPO puro, semente 2",2531504,0.915
+"PPO puro, semente 2",2545273,0.885
+"PPO puro, semente 2",2560182,0.895
+"PPO puro, semente 2",2574745,0.89
+"PPO puro, semente 2",2589458,0.895
+"PPO puro, semente 2",2604250,0.92
+"PPO puro, semente 2",2618773,0.905
+"PPO puro, semente 2",2633599,0.905
+"PPO puro, semente 2",2648311,0.92
+"PPO puro, semente 2",2663172,0.915
+"PPO puro, semente 2",2677794,0.925
+"PPO puro, semente 2",2692631,0.93
+"PPO puro, semente 2",2706877,0.915
+"PPO puro, semente 2",2720953,0.9
+"PPO puro, semente 2",2735528,0.895
+"PPO puro, semente 2",2750575,0.905
+"PPO puro, semente 2",2765089,0.905
+"PPO puro, semente 2",2779537,0.905
+"PPO puro, semente 2",2794152,0.915
+"PPO puro, semente 2",2808537,0.9
+"PPO puro, semente 2",2823016,0.905
+"PPO puro, semente 2",2837271,0.91
+"PPO puro, semente 2",2852419,0.925
+"PPO puro, semente 2",2866766,0.92
+"PPO puro, semente 2",2881269,0.93
+"PPO puro, semente 2",2896134,0.955
+"PPO puro, semente 2",2911019,0.94
+"PPO puro, semente 2",2926100,0.96
+"PPO puro, semente 2",2940829,0.96
+"PPO puro, semente 2",2955631,0.945
+"PPO puro, semente 2",2970549,0.955
+"PPO puro, semente 2",2985538,0.945
+"PPO puro, semente 2",3000016,0.935
+"DQN, 16 jogos, semente 0",42,0.0
+"DQN, 16 jogos, semente 0",13105,0.0
+"DQN, 16 jogos, semente 0",25997,0.0
+"DQN, 16 jogos, semente 0",38640,0.0
+"DQN, 16 jogos, semente 0",52587,0.0
+"DQN, 16 jogos, semente 0",66106,0.0
+"DQN, 16 jogos, semente 0",79962,0.0
+"DQN, 16 jogos, semente 0",93814,0.005
+"DQN, 16 jogos, semente 0",106873,0.005
+"DQN, 16 jogos, semente 0",118958,0.005
+"DQN, 16 jogos, semente 0",131768,0.005
+"DQN, 16 jogos, semente 0",142586,0.0
+"DQN, 16 jogos, semente 0",154589,0.01
+"DQN, 16 jogos, semente 0",169004,0.02
+"DQN, 16 jogos, semente 0",179382,0.025
+"DQN, 16 jogos, semente 0",190968,0.03
+"DQN, 16 jogos, semente 0",201209,0.025
+"DQN, 16 jogos, semente 0",210375,0.02
+"DQN, 16 jogos, semente 0",221117,0.015
+"DQN, 16 jogos, semente 0",230652,0.01
+"DQN, 16 jogos, semente 0",238658,0.005
+"DQN, 16 jogos, semente 0",247281,0.0
+"DQN, 16 jogos, semente 0",256051,0.005
+"DQN, 16 jogos, semente 0",263062,0.005
+"DQN, 16 jogos, semente 0",270790,0.005
+"DQN, 16 jogos, semente 0",278882,0.01
+"DQN, 16 jogos, semente 0",285708,0.005
+"DQN, 16 jogos, semente 0",293347,0.005
+"DQN, 16 jogos, semente 0",300050,0.005
+"DQN, 16 jogos, semente 0",309793,0.01
+"DQN, 16 jogos, semente 0",317835,0.02
+"DQN, 16 jogos, semente 0",326589,0.025
+"DQN, 16 jogos, semente 0",335002,0.035
+"DQN, 16 jogos, semente 0",344126,0.035
+"DQN, 16 jogos, semente 0",355271,0.06
+"DQN, 16 jogos, semente 0",361897,0.06
+"DQN, 16 jogos, semente 0",369535,0.05
+"DQN, 16 jogos, semente 0",377015,0.05
+"DQN, 16 jogos, semente 0",384212,0.025
+"DQN, 16 jogos, semente 0",391593,0.035
+"DQN, 16 jogos, semente 0",397848,0.04
+"DQN, 16 jogos, semente 0",405487,0.03
+"DQN, 16 jogos, semente 0",413270,0.03
+"DQN, 16 jogos, semente 0",421145,0.035
+"DQN, 16 jogos, semente 0",428214,0.045
+"DQN, 16 jogos, semente 0",436285,0.06
+"DQN, 16 jogos, semente 0",443488,0.07
+"DQN, 16 jogos, semente 0",450630,0.06
+"DQN, 16 jogos, semente 0",458150,0.065
+"DQN, 16 jogos, semente 0",465937,0.06
+"DQN, 16 jogos, semente 0",473596,0.04
+"DQN, 16 jogos, semente 0",482356,0.035
+"DQN, 16 jogos, semente 0",491246,0.03
+"DQN, 16 jogos, semente 0",499770,0.03
+"DQN, 16 jogos, semente 0",509220,0.05
+"DQN, 16 jogos, semente 0",518639,0.05
+"DQN, 16 jogos, semente 0",528210,0.055
+"DQN, 16 jogos, semente 0",538309,0.065
+"DQN, 16 jogos, semente 0",548976,0.065
+"DQN, 16 jogos, semente 0",558317,0.09
+"DQN, 16 jogos, semente 0",567271,0.085
+"DQN, 16 jogos, semente 0",575268,0.075
+"DQN, 16 jogos, semente 0",586227,0.09
+"DQN, 16 jogos, semente 0",595476,0.08
+"DQN, 16 jogos, semente 0",605167,0.075
+"DQN, 16 jogos, semente 0",615805,0.095
+"DQN, 16 jogos, semente 0",625498,0.1
+"DQN, 16 jogos, semente 0",635611,0.105
+"DQN, 16 jogos, semente 0",645918,0.125
+"DQN, 16 jogos, semente 0",655611,0.115
+"DQN, 16 jogos, semente 0",665749,0.08
+"DQN, 16 jogos, semente 0",676194,0.09
+"DQN, 16 jogos, semente 0",685935,0.08
+"DQN, 16 jogos, semente 0",695754,0.075
+"DQN, 16 jogos, semente 0",705033,0.085
+"DQN, 16 jogos, semente 0",716295,0.085
+"DQN, 16 jogos, semente 0",725516,0.085
+"DQN, 16 jogos, semente 0",734942,0.09
+"DQN, 16 jogos, semente 0",744452,0.095
+"DQN, 16 jogos, semente 0",754280,0.085
+"DQN, 16 jogos, semente 0",764736,0.095
+"DQN, 16 jogos, semente 0",774797,0.11
+"DQN, 16 jogos, semente 0",784195,0.115
+"DQN, 16 jogos, semente 0",793433,0.105
+"DQN, 16 jogos, semente 0",804551,0.12
+"DQN, 16 jogos, semente 0",814879,0.12
+"DQN, 16 jogos, semente 0",825713,0.115
+"DQN, 16 jogos, semente 0",835062,0.13
+"DQN, 16 jogos, semente 0",844847,0.115
+"DQN, 16 jogos, semente 0",853519,0.1
+"DQN, 16 jogos, semente 0",863940,0.115
+"DQN, 16 jogos, semente 0",874940,0.135
+"DQN, 16 jogos, semente 0",884464,0.135
+"DQN, 16 jogos, semente 0",894943,0.135
+"DQN, 16 jogos, semente 0",905401,0.14
+"DQN, 16 jogos, semente 0",915213,0.11
+"DQN, 16 jogos, semente 0",925086,0.11
+"DQN, 16 jogos, semente 0",934239,0.12
+"DQN, 16 jogos, semente 0",943951,0.13
+"DQN, 16 jogos, semente 0",951771,0.135
+"DQN, 16 jogos, semente 0",961477,0.145
+"DQN, 16 jogos, semente 0",972649,0.17
+"DQN, 16 jogos, semente 0",980264,0.125
+"DQN, 16 jogos, semente 0",988804,0.125
+"DQN, 16 jogos, semente 0",997677,0.105
+"DQN, 16 jogos, semente 0",1005986,0.075
+"DQN, 16 jogos, semente 0",1015366,0.1
+"DQN, 16 jogos, semente 0",1025779,0.13
+"DQN, 16 jogos, semente 0",1037128,0.17
+"DQN, 16 jogos, semente 0",1048764,0.205
+"DQN, 16 jogos, semente 0",1060503,0.225
+"DQN, 16 jogos, semente 0",1069440,0.205
+"DQN, 16 jogos, semente 0",1080050,0.185
+"DQN, 16 jogos, semente 0",1088862,0.165
+"DQN, 16 jogos, semente 0",1098333,0.16
+"DQN, 16 jogos, semente 0",1108191,0.16
+"DQN, 16 jogos, semente 0",1118251,0.15
+"DQN, 16 jogos, semente 0",1128383,0.155
+"DQN, 16 jogos, semente 0",1137890,0.145
+"DQN, 16 jogos, semente 0",1149828,0.175
+"DQN, 16 jogos, semente 0",1159977,0.195
+"DQN, 16 jogos, semente 0",1172281,0.22
+"DQN, 16 jogos, semente 0",1184017,0.24
+"DQN, 16 jogos, semente 0",1194630,0.23
+"DQN, 16 jogos, semente 0",1206438,0.23
+"DQN, 16 jogos, semente 0",1217096,0.2
+"DQN, 16 jogos, semente 0",1227577,0.17
+"DQN, 16 jogos, semente 0",1239001,0.175
+"DQN, 16 jogos, semente 0",1248502,0.155
+"DQN, 16 jogos, semente 0",1260870,0.185
+"DQN, 16 jogos, semente 0",1270525,0.18
+"DQN, 16 jogos, semente 0",1280697,0.165
+"DQN, 16 jogos, semente 0",1291078,0.175
+"DQN, 16 jogos, semente 0",1301686,0.14
+"DQN, 16 jogos, semente 0",1311012,0.135
+"DQN, 16 jogos, semente 0",1323009,0.16
+"DQN, 16 jogos, semente 0",1332252,0.155
+"DQN, 16 jogos, semente 0",1343757,0.185
+"DQN, 16 jogos, semente 0",1352486,0.19
+"DQN, 16 jogos, semente 0",1361577,0.155
+"DQN, 16 jogos, semente 0",1371610,0.155
+"DQN, 16 jogos, semente 0",1381372,0.14
+"DQN, 16 jogos, semente 0",1391210,0.17
+"DQN, 16 jogos, semente 0",1401573,0.16
+"DQN, 16 jogos, semente 0",1412583,0.185
+"DQN, 16 jogos, semente 0",1422111,0.175
+"DQN, 16 jogos, semente 0",1430552,0.155
+"DQN, 16 jogos, semente 0",1442518,0.215
+"DQN, 16 jogos, semente 0",1452219,0.2
+"DQN, 16 jogos, semente 0",1462942,0.205
+"DQN, 16 jogos, semente 0",1474715,0.24
+"DQN, 16 jogos, semente 0",1487570,0.245
+"DQN, 16 jogos, semente 0",1497766,0.25
+"DQN, 16 jogos, semente 0",1508055,0.235
+"DQN, 16 jogos, semente 0",1518892,0.215
+"DQN, 16 jogos, semente 0",1529290,0.165
+"DQN, 16 jogos, semente 0",1540230,0.165
+"DQN, 16 jogos, semente 0",1550909,0.175
+"DQN, 16 jogos, semente 0",1561221,0.17
+"DQN, 16 jogos, semente 0",1570001,0.15
+"DQN, 16 jogos, semente 0",1579510,0.145
+"DQN, 16 jogos, semente 0",1587956,0.135
+"DQN, 16 jogos, semente 0",1598635,0.14
+"DQN, 16 jogos, semente 0",1609148,0.18
+"DQN, 16 jogos, semente 0",1618536,0.17
+"DQN, 16 jogos, semente 0",1627999,0.18
+"DQN, 16 jogos, semente 0",1638445,0.18
+"DQN, 16 jogos, semente 0",1648562,0.175
+"DQN, 16 jogos, semente 0",1658270,0.19
+"DQN, 16 jogos, semente 0",1668933,0.2
+"DQN, 16 jogos, semente 0",1680541,0.2
+"DQN, 16 jogos, semente 0",1691068,0.21
+"DQN, 16 jogos, semente 0",1701473,0.21
+"DQN, 16 jogos, semente 0",1712149,0.19
+"DQN, 16 jogos, semente 0",1720886,0.17
+"DQN, 16 jogos, semente 0",1731295,0.155
+"DQN, 16 jogos, semente 0",1742096,0.16
+"DQN, 16 jogos, semente 0",1753412,0.185
+"DQN, 16 jogos, semente 0",1763427,0.21
+"DQN, 16 jogos, semente 0",1773606,0.22
+"DQN, 16 jogos, semente 0",1784912,0.235
+"DQN, 16 jogos, semente 0",1794356,0.21
+"DQN, 16 jogos, semente 0",1804382,0.21
+"DQN, 16 jogos, semente 0",1814292,0.205
+"DQN, 16 jogos, semente 0",1825071,0.195
+"DQN, 16 jogos, semente 0",1836322,0.23
+"DQN, 16 jogos, semente 0",1846129,0.235
+"DQN, 16 jogos, semente 0",1857427,0.255
+"DQN, 16 jogos, semente 0",1869382,0.285
+"DQN, 16 jogos, semente 0",1880038,0.275
+"DQN, 16 jogos, semente 0",1892618,0.305
+"DQN, 16 jogos, semente 0",1903084,0.275
+"DQN, 16 jogos, semente 0",1912678,0.215
+"DQN, 16 jogos, semente 0",1924270,0.24
+"DQN, 16 jogos, semente 0",1936892,0.24
+"DQN, 16 jogos, semente 0",1947499,0.245
+"DQN, 16 jogos, semente 0",1958996,0.275
+"DQN, 16 jogos, semente 0",1970079,0.24
+"DQN, 16 jogos, semente 0",1981815,0.235
+"DQN, 16 jogos, semente 0",1992349,0.255
+"DQN, 16 jogos, semente 0",2003901,0.27
+"DQN, 16 jogos, semente 0",2015479,0.29
+"DQN, 16 jogos, semente 0",2026560,0.245
+"DQN, 16 jogos, semente 0",2033998,0.2
+"DQN, 16 jogos, semente 0",2043332,0.165
+"DQN, 16 jogos, semente 0",2055496,0.17
+"DQN, 16 jogos, semente 0",2064939,0.175
+"DQN, 16 jogos, semente 0",2075461,0.215
+"DQN, 16 jogos, semente 0",2084666,0.205
+"DQN, 16 jogos, semente 0",2093832,0.17
+"DQN, 16 jogos, semente 0",2102941,0.17
+"DQN, 16 jogos, semente 0",2113636,0.17
+"DQN, 16 jogos, semente 0",2123991,0.195
+"DQN, 16 jogos, semente 0",2135251,0.2
+"DQN, 16 jogos, semente 0",2147658,0.245
+"DQN, 16 jogos, semente 0",2158663,0.255
+"DQN, 16 jogos, semente 0",2169114,0.235
+"DQN, 16 jogos, semente 0",2180012,0.26
+"DQN, 16 jogos, semente 0",2190566,0.245
+"DQN, 16 jogos, semente 0",2202371,0.24
+"DQN, 16 jogos, semente 0",2213200,0.25
+"DQN, 16 jogos, semente 0",2223719,0.235
+"DQN, 16 jogos, semente 0",2233684,0.21
+"DQN, 16 jogos, semente 0",2245086,0.21
+"DQN, 16 jogos, semente 0",2256716,0.24
+"DQN, 16 jogos, semente 0",2268074,0.265
+"DQN, 16 jogos, semente 0",2279018,0.285
+"DQN, 16 jogos, semente 0",2289599,0.265
+"DQN, 16 jogos, semente 0",2300924,0.26
+"DQN, 16 jogos, semente 0",2312790,0.275
+"DQN, 16 jogos, semente 0",2324285,0.275
+"DQN, 16 jogos, semente 0",2336171,0.315
+"DQN, 16 jogos, semente 0",2348989,0.335
+"DQN, 16 jogos, semente 0",2358091,0.28
+"DQN, 16 jogos, semente 0",2368346,0.295
+"DQN, 16 jogos, semente 0",2378893,0.28
+"DQN, 16 jogos, semente 0",2390881,0.27
+"DQN, 16 jogos, semente 0",2402730,0.315
+"DQN, 16 jogos, semente 0",2411921,0.265
+"DQN, 16 jogos, semente 0",2423065,0.26
+"DQN, 16 jogos, semente 0",2434032,0.255
+"DQN, 16 jogos, semente 0",2444634,0.23
+"DQN, 16 jogos, semente 0",2455275,0.265
+"DQN, 16 jogos, semente 0",2467536,0.29
+"DQN, 16 jogos, semente 0",2480198,0.325
+"DQN, 16 jogos, semente 0",2491734,0.36
+"DQN, 16 jogos, semente 0",2501744,0.355
+"DQN, 16 jogos, semente 0",2513018,0.34
+"DQN, 16 jogos, semente 0",2524477,0.31
+"DQN, 16 jogos, semente 0",2533708,0.28
+"DQN, 16 jogos, semente 0",2544187,0.27
+"DQN, 16 jogos, semente 0",2555817,0.275
+"DQN, 16 jogos, semente 0",2567056,0.29
+"DQN, 16 jogos, semente 0",2578100,0.305
+"DQN, 16 jogos, semente 0",2589385,0.305
+"DQN, 16 jogos, semente 0",2600006,0.265
+"DQN, 16 jogos, semente 0",2612376,0.255
+"DQN, 16 jogos, semente 0",2624608,0.27
+"DQN, 16 jogos, semente 0",2635450,0.29
+"DQN, 16 jogos, semente 0",2646975,0.33
+"DQN, 16 jogos, semente 0",2660198,0.36
+"DQN, 16 jogos, semente 0",2671879,0.34
+"DQN, 16 jogos, semente 0",2683911,0.345
+"DQN, 16 jogos, semente 0",2696119,0.35
+"DQN, 16 jogos, semente 0",2706016,0.285
+"DQN, 16 jogos, semente 0",2716228,0.25
+"DQN, 16 jogos, semente 0",2727016,0.24
+"DQN, 16 jogos, semente 0",2737430,0.205
+"DQN, 16 jogos, semente 0",2747809,0.21
+"DQN, 16 jogos, semente 0",2759612,0.245
+"DQN, 16 jogos, semente 0",2769164,0.22
+"DQN, 16 jogos, semente 0",2779654,0.245
+"DQN, 16 jogos, semente 0",2789848,0.225
+"DQN, 16 jogos, semente 0",2802402,0.25
+"DQN, 16 jogos, semente 0",2813489,0.27
+"DQN, 16 jogos, semente 0",2825317,0.27
+"DQN, 16 jogos, semente 0",2839091,0.355
+"DQN, 16 jogos, semente 0",2851629,0.36
+"DQN, 16 jogos, semente 0",2862394,0.37
+"DQN, 16 jogos, semente 0",2873726,0.36
+"DQN, 16 jogos, semente 0",2884309,0.3
+"DQN, 16 jogos, semente 0",2895662,0.28
+"DQN, 16 jogos, semente 0",2907692,0.295
+"DQN, 16 jogos, semente 0",2918760,0.295
+"DQN, 16 jogos, semente 0",2928429,0.285
+"DQN, 16 jogos, semente 0",2940376,0.28
+"DQN, 16 jogos, semente 0",2952627,0.3
+"DQN, 16 jogos, semente 0",2964010,0.32
+"DQN, 16 jogos, semente 0",2977656,0.38
+"DQN, 16 jogos, semente 0",2987688,0.38
+Clonagem + PPO,416,1.0
+Clonagem + PPO,18633,0.7647058823529411
+Clonagem + PPO,35953,0.7326732673267327
+Clonagem + PPO,54479,0.7682119205298014
+Clonagem + PPO,73452,0.785
+Clonagem + PPO,92080,0.805
+DQN etapa 1,2500,0.0
+DQN etapa 1,7500,0.0
+DQN etapa 1,12500,0.0
+DQN etapa 1,17500,0.0
+DQN etapa 1,22500,0.0
+DQN etapa 1,27500,0.01568627450980392
+DQN etapa 1,32500,0.0
+DQN etapa 1,37500,0.008928571428571428
+DQN etapa 1,42500,0.0
+DQN etapa 1,47500,0.0
+DQN etapa 1,52500,0.0
+DQN etapa 1,57500,0.0
+DQN etapa 1,62500,0.0
+DQN etapa 1,67500,0.0
+DQN etapa 1,72500,0.0
+DQN etapa 1,77500,0.0
+DQN etapa 1,82500,0.0
+DQN etapa 1,87500,0.003205128205128205
+DQN etapa 1,92500,0.013064516129032259
+DQN etapa 1,97500,0.0

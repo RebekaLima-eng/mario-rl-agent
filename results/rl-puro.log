@@ -6476,3 +6476,28 @@ Episódio 670 | Mundo 1-1 | x=-208.0
 |    policy_gradient_loss | -0.0442     |
 |    value_loss           | 0.383       |
 -----------------------------------------
+Episódio 674 | Mundo 1-1 | x=-208.0
+Episódio 671 | Mundo 1-1 | x=-208.0
+Episódio 672 | Mundo 1-1 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 198         |
+|    ep_rew_mean          | 75.7        |
+| time/                   |             |
+|    fps                  | 18          |
+|    iterations           | 246         |
+|    time_elapsed         | 13409       |
+|    total_timesteps      | 251904      |
+| train/                  |             |
+|    approx_kl            | 0.034499668 |
+|    clip_fraction        | 0.214       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.703      |
+|    explained_variance   | 0.589       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0421     |
+|    n_updates            | 2450        |
+|    policy_gradient_loss | -0.0399     |
+|    value_loss           | 0.481       |
+-----------------------------------------
+Episódio 675 | Mundo 1-1 | x=-208.0

@@ -134,7 +134,11 @@ class MarioEnv(gym.Env):
         self.check_stop()
         self.frames.clear()
         self.episode += 1
-        restarted = self.soft_reset()
+        # Dois "Sem avanço" seguidos: o jogo pode ter ficado sem responder ao pulo depois do
+        # reinício interno (visto numa avaliação: 82 episódios parados no 1º cano), então reabre.
+        restarted = None if getattr(self, "stall_streak", 0) >= 2 else self.soft_reset()
+        if not restarted:
+            self.stall_streak = 0
         if restarted:
             self.obs, info = restarted
         else:
@@ -300,6 +304,7 @@ class MarioEnv(gym.Env):
             else:
                 result = "Sem avanço"
             info["result"] = result
+            self.stall_streak = getattr(self, "stall_streak", 0) + 1 if result == "Sem avanço" else 0
             self.last_result = (self.episode, result, info["distance"], self.episode_reward)
             if self.dashboard:
                 self.dashboard.publish_metrics(self.metrics())

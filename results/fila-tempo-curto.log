@@ -1,0 +1,34 @@
+[28/11 06:38] início ablacao-lr-fixa (800000 decisões)
+[28/11 06:45] início ablacao-lr-fixa (800000 decisões)
+[28/11 08:37] fim ablacao-lr-fixa (código 0)
+[28/11 08:42] results/runs/ablacao-lr-fixa final gulosa: 96/100 bandeiras, dist 3117
+[28/11 08:48] results/runs/ablacao-lr-fixa final sorteada: 86/100 bandeiras, dist 2901
+[28/11 08:48] início ablacao-2jogos (300000 decisões)
+[28/11 09:43] fim ablacao-2jogos (código 0)
+[28/11 09:47] results/runs/ablacao-2jogos final gulosa: 17/100 bandeiras, dist 1712
+[28/11 09:52] results/runs/ablacao-2jogos final sorteada: 22/100 bandeiras, dist 1701
+[28/11 09:57] results/runs/ablacao-2jogos ref16-540k gulosa: 24/100 bandeiras, dist 2095
+[28/11 10:01] results/runs/ablacao-2jogos ref16-540k sorteada: 37/100 bandeiras, dist 1971
+[28/11 10:01] início ppo-R0-s1-mario-direita (2000000 decisões)
+[28/11 14:41] fim ppo-R0-s1-mario-direita (código 0)
+[28/11 14:41] início ppo-R0-s1-mario-direita-recozido (1000000 decisões)
+[28/11 17:12] fim ppo-R0-s1-mario-direita-recozido (código 0)
+[28/11 17:19] results/runs/ppo-R0-s1-mario-direita-recozido antes gulosa: 92/100 bandeiras, dist 3030
+[28/11 17:25] results/runs/ppo-R0-s1-mario-direita-recozido antes sorteada: 62/100 bandeiras, dist 2456
+[28/11 17:31] results/runs/ppo-R0-s1-mario-direita-recozido final gulosa: 100/100 bandeiras, dist 3125
+[28/11 17:35] results/runs/ppo-R0-s1-mario-direita-recozido final sorteada: 16/100 bandeiras, dist 859
+[28/11 17:35] início ppo-R0-s2-mario-direita (2000000 decisões)
+[28/11 17:54] results/runs/ppo-R0-s1-mario-direita-recozido final sorteada (refeita; a 1ª travou o jogo após o ep. 17): 97/100 bandeiras, dist 3064
+[28/11 22:32] fim ppo-R0-s2-mario-direita (código 0)
+[28/11 22:32] início ppo-R0-s2-mario-direita-recozido (1000000 decisões)
+[29/11 01:01] fim ppo-R0-s2-mario-direita-recozido (código 0)
+[29/11 01:07] results/runs/ppo-R0-s2-mario-direita-recozido antes gulosa: 86/100 bandeiras, dist 3003
+[29/11 01:13] results/runs/ppo-R0-s2-mario-direita-recozido antes sorteada: 78/100 bandeiras, dist 2824
+[29/11 01:18] results/runs/ppo-R0-s2-mario-direita-recozido final gulosa: 96/100 bandeiras, dist 3069
+[29/11 01:24] results/runs/ppo-R0-s2-mario-direita-recozido final sorteada: 97/100 bandeiras, dist 3082
+[29/11 01:24] FILA CONCLUÍDA
+[29/11 01:24] início dqn-R0-s0-16jogos-3mi (3000000 decisões)
+[29/11 10:39] fim dqn-R0-s0-16jogos-3mi (código 0)
+[29/11 10:45] dqn-R0-s0-16jogos-3mi ε=0: 44/100 bandeiras, dist 2791
+[29/11 10:50] dqn-R0-s0-16jogos-3mi ε=0.05: 53/100 bandeiras, dist 2277
+[29/11 10:50] DQN CONCLUÍDO
