@@ -231,3 +231,15 @@ Protocolo fixo para as sementes 1 e 2, do zero: 2 mi de decisões (lr 1e-4, entr
 - Falha típica do DQN guloso: chega à escada final e fica empurrando o degrau, porque os valores Q das ações quase empatam e o argmax repete a mesma ação. Com ε = 0,05, o acaso tira o agente do laço, mas mata em outros pontos.
 - **Interpretação (hipótese, não testada):** o PPO aproveita melhor os 16 jogos. Cada atualização usa 8.192 decisões novas e de política atual. O DQN faz 4 passos de gradiente com lote de 32 a cada 16 decisões e aprende com experiências antigas do replay. Ressalvas: o DQN tem uma semente só, não teve recozimento e não teve seus hiperparâmetros ajustados para 16 jogos.
 - Figura: `results/figuras/eficiencia-amostras.png` (gerada por `notebooks/fig_eficiencia.py`).
+
+---
+
+## 12. Tentativa do Mundo 1 completo (29–30/11/2026), encerrada
+
+Ideia: treinar a 1-2, a 1-3 e a 1-4 a partir do melhor modelo da 1-1 (semente 0), com o mesmo protocolo (2 mi + 1 mi recozido). Fila em `results/fila-mundo1.sh`, log em `results/fila-mundo1.log`. **Encerrada a pedido em 30/11: o projeto fica com o 1-1.**
+
+- **Infraestrutura (fica no código):** `--fase 1-1|1-2|1-3|1-4` escolhe a fase (variável `MARIO_RL_LEVEL` no mod). A vitória no castelo (1-4) vem do sinal `axe_touched`. O mod também envia `y` e o nome da cena. Em `env.py`, um recuo de x maior que 100 px sem morte conta como teleporte por cano e a distância continua.
+- **Sem transferência direta:** o modelo da 1-1 morre logo no começo da 1-3 e da 1-4 e trava na 1-2.
+- **1-2** (~3,4 mi de decisões, 0 bandeiras): no fim, metade dos episódios corre pelo teto até a Warp Zone. Ali só se entra nos canos apertando para baixo, ação que o agente não tem, então ele fica preso na parede (x ≈ 2.824). A outra metade empurra o cano de saída lateral (x ≈ 2.428) sem entrar. Quando entra, o jogo o leva a x ≈ 1.232 e reinicia o relógio. Antes da correção de teleporte, isso não dava recompensa. O treino extra parou quando um jogo ficou 90 s sem responder (`TimeoutError`).
+- **1-3** (~1,5 mi, 0 bandeiras): quase todos os episódios terminam caindo perto de 700 px.
+- **Próximos passos, se alguém retomar:** (1) tratar `TimeoutError` em `env.step` reabrindo o jogo em vez de derrubar o treino; (2) na 1-2, encerrar o episódio como fracasso no teto depois do cano de saída, para tirar o atalho falso; (3) dar a partida com demonstrações (clonagem) na 1-2 e na 1-3, depois reforço.

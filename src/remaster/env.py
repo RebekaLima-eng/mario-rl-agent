@@ -26,7 +26,7 @@ MOD = Path(__file__).with_name("mod")
 
 
 class MarioEnv(gym.Env):
-    def __init__(self, manual=False, max_steps=1800, dashboard=None, reward="R0", fast=False, noop_max=0, n_actions=6):
+    def __init__(self, manual=False, max_steps=1800, dashboard=None, reward="R0", fast=False, noop_max=0, n_actions=6, level="1-1"):
         super().__init__()
         # Início aleatório no treino: 0 a noop_max decisões "Parar" antes de o agente agir.
         self.noop_max = 0 if manual else noop_max
@@ -39,6 +39,7 @@ class MarioEnv(gym.Env):
         self.dashboard = dashboard
         self.stopping = Event()
         self.max_steps = max_steps
+        self.level = level
         # 6 ações, ou 5 sem "Esquerda" (as ações 0 a 4 são o RIGHT_ONLY do gym-super-mario-bros).
         self.action_space = gym.spaces.Discrete(n_actions)
         self.observation_space = gym.spaces.Box(0, 255, (4, 84, 84), np.uint8)
@@ -168,7 +169,7 @@ class MarioEnv(gym.Env):
             env = dict(os.environ, XDG_DATA_HOME=self.profile.name,
                        MARIO_RL_PORT=str(server.getsockname()[1]),
                        MARIO_RL_MANUAL=str(int(self.manual)),
-                       MARIO_RL_FAST=str(int(self.fast)))
+                       MARIO_RL_FAST=str(int(self.fast)), MARIO_RL_LEVEL=self.level)
             launch = [GAME / "SMB1R.x86_64"]
             if not self.manual:
                 launch += ["--audio-driver", "Dummy"]
@@ -281,6 +282,11 @@ class MarioEnv(gym.Env):
         self.total_steps += 1
         dx, self.x = info["x"] - self.x, info["x"]
         dtime, self.clock = info.get("time", self.clock) - self.clock, info.get("time", self.clock)
+        if dx < -100 and not info["dead"]:
+            # Teleporte por cano (ex.: saída lateral da 1-2 leva a uma área com x menor). Desloca a
+            # origem para a distância continuar igual e o avanço voltar a contar a partir daqui.
+            self.start_x -= self.best_x - self.x
+            self.best_x = self.x
         progress = max(0, self.x - self.best_x)
         self.best_x += progress
         self.stalled = self.stalled + 1 if progress < 0.01 else 0
