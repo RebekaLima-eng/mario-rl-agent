@@ -1,0 +1,14 @@
+[29/11 12:41] início ppo-mundo1-1-2 (2000000 decisões)
+[29/11 20:13] fim ppo-mundo1-1-2 (código 0)
+[29/11 20:13] início ppo-mundo1-1-2-recozido (1000000 decisões)
+[30/11 00:40] fim ppo-mundo1-1-2-recozido (código 0)
+[30/11 00:49] 1-2 antes gulosa: 0/100 bandeiras, dist 2254
+[30/11 00:58] 1-2 antes sorteada: 0/100 bandeiras, dist 1898
+[30/11 01:10] 1-2 final gulosa: 0/100 bandeiras, dist 2702
+[30/11 01:23] 1-2 final sorteada: 0/100 bandeiras, dist 2439
+[30/11 01:23] início ppo-mundo1-1-2-extra (2000000 decisões)
+[30/11 07:15] fim ppo-mundo1-1-2-extra (código 1)
+[30/11 07:15] 
+[30/11 07:15] 
+[30/11 07:15] início ppo-mundo1-1-3 (2000000 decisões)
+[30/11 13:54] interrompida a pedido: projeto fica só com o 1-1

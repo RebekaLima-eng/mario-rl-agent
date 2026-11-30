@@ -1,7 +1,12 @@
 extends Node
 
 const WIDTH := 84
-const STAGE := "res://Scenes/Levels/SMB1/World1/1-1.tscn"
+# Fase do episódio (MARIO_RL_LEVEL, padrão 1-1). Subáreas como 1-1a e 1-2a contam como a mesma fase.
+var level := "1-1"
+var world_num := 1
+var level_num := 1
+var stage_prefix := "res://Scenes/Levels/SMB1/World1/1-1"
+var axe_hit := false # fim do castelo: o jogo pausa ao tocar o machado, antes de virar LevelExit
 const BUTTONS := ["move_right_0", "jump_0", "run_0", "move_left_0"]
 const MASKS := [0, 1, 3, 7, 5, 8]
 const TILE_SIZE := 16
@@ -21,6 +26,11 @@ func _ready():
 		return
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	manual = OS.get_environment("MARIO_RL_MANUAL") == "1"
+	if OS.has_environment("MARIO_RL_LEVEL"):
+		level = OS.get_environment("MARIO_RL_LEVEL")
+	world_num = int(level.get_slice("-", 0))
+	level_num = int(level.get_slice("-", 1))
+	stage_prefix = "res://Scenes/Levels/SMB1/World%d/%s" % [world_num, level]
 	if OS.get_environment("MARIO_RL_FAST") == "1":
 		fast_mode()
 	var dimensions := OS.get_environment("MARIO_RL_EMBED_SIZE").split(",", false)
@@ -55,14 +65,15 @@ func _physics_process(_delta):
 			get_window().size = embed_size
 		Global.current_campaign = "SMB1"
 		Global.current_game_mode = Global.GameMode.CAMPAIGN
-		Global.world_num = 1
-		Global.level_num = 1
+		Global.world_num = world_num
+		Global.level_num = level_num
 		Global.clear_saved_values()
 		scene.start_game()
 		if OS.get_environment("MARIO_RL_FAST") == "1":
 			fast_mode() # As opções do jogo podem reaplicar o limite de FPS ao iniciar.
 		return
-	if scene.scene_file_path not in [STAGE, "res://Scenes/Levels/SMB1/World1/1-1a.tscn"]:
+	var path: String = scene.scene_file_path
+	if not path.begins_with(stage_prefix):
 		return
 	var player = get_tree().get_first_node_in_group("Players")
 	if not is_instance_valid(player) or not player.is_node_ready():
@@ -71,7 +82,13 @@ func _physics_process(_delta):
 		if player.get_instance_id() == stale_player:
 			return
 		stale_player = 0
-	if get_tree().paused and not player.is_dead:
+	if not player.has_meta("mario_rl_hooked"):
+		player.set_meta("mario_rl_hooked", true)
+		axe_hit = false
+		for node in scene.find_children("*", "", true, false):
+			if node.has_signal("axe_touched") and not node.is_connected("axe_touched", on_axe):
+				node.connect("axe_touched", on_axe)
+	if get_tree().paused and not player.is_dead and not axe_hit:
 		return
 	ticks += 1
 	if ticks % 4 != 0:
@@ -86,8 +103,8 @@ func _physics_process(_delta):
 	frame = frame.get_region(Rect2i(0, top, frame.get_width(), frame.get_height()-top))
 	frame.resize(WIDTH, WIDTH, Image.INTERPOLATE_BILINEAR)
 	frame.convert(Image.FORMAT_L8)
-	var observation := {"pixels": Marshalls.raw_to_base64(frame.get_data()), "x": player.global_position.x,
-		"dead": player.is_dead, "win": player.state_machine.get_state() in ["FlagPole", "LevelExit"], "stage": "1-1", "time": Global.time, "buttons": pressed_mask()}
+	var observation := {"pixels": Marshalls.raw_to_base64(frame.get_data()), "x": player.global_position.x, "y": player.global_position.y,
+		"dead": player.is_dead, "win": axe_hit or player.state_machine.get_state() in ["FlagPole", "LevelExit"], "stage": level, "scene": path.get_file().get_basename(), "time": Global.time, "buttons": pressed_mask()}
 	if embed_size != Vector2i.ZERO:
 		observation["grid"] = scene_grid(player)
 	if peer.put_data((JSON.stringify(observation) + "\n").to_utf8_buffer()) != OK:
@@ -117,6 +134,9 @@ func _physics_process(_delta):
 				event.pressed = pressed
 				Input.parse_input_event(event)
 
+func on_axe():
+	axe_hit = true
+
 # Botões seguros agora, com os mesmos bits de MASKS (direita 1, pulo 2, corrida 4,
 # esquerda 8). No modo jogar, permite gravar as decisões do jogador.
 func pressed_mask() -> int:
@@ -139,8 +159,9 @@ func restart_episode(player):
 			Input.parse_input_event(event)
 	get_tree().paused = false
 	Global.death_load = false
-	Global.world_num = 1
-	Global.level_num = 1
+	axe_hit = false
+	Global.world_num = world_num
+	Global.level_num = level_num
 	Global.clear_saved_values()
 	Global.player_power_states = "0000"
 	Global.reset_values()

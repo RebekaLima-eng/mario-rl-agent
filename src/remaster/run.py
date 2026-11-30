@@ -301,7 +301,7 @@ def run_session(args, base):
     if args.mode == "treinar" and args.jogos > 1:
         # Os outros jogos não têm painel; cada um grava o próprio monitor-<n>.csv.
         extra = [Monitor(MarioEnv(reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
-                                  n_actions=args.n_actions),
+                                  n_actions=args.n_actions, level=args.fase),
                          str(args.run_dir / f"jogo-{index + 2}.monitor.csv"), info_keywords=keywords)
                  for index in range(args.jogos - 1)]
         env = ThreadedVecEnv([lambda e=e: e for e in [env, *extra]])
@@ -380,6 +380,7 @@ def main():
     parser.add_argument("--algo", choices=sorted(ALGORITHMS),
                         help="ppo ou dqn (padrão: ppo; lido do --model quando houver)")
     parser.add_argument("--reward", choices=VARIANTS, default="R0", help="variante de recompensa")
+    parser.add_argument("--fase", default="1-1", choices=["1-1", "1-2", "1-3", "1-4"], help="fase do Mundo 1")
     parser.add_argument("--steps", type=int, default=4096, help="decisões de treino (ou de medição)")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--model", type=Path, help="checkpoint para usar, retomar ou avaliar")
@@ -485,7 +486,7 @@ def main():
         parser.error("gravar com --fonte modelo precisa de --model")
     if args.sem_painel:
         base = MarioEnv(reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
-                        n_actions=args.n_actions)
+                        n_actions=args.n_actions, level=args.fase)
         try:
             run_session(args, base)
         except KeyboardInterrupt:
@@ -502,7 +503,7 @@ def main():
         parser.exit(1, f"O painel precisa de uma sessão gráfica X11 ou XWayland: {exc}\n")
     base = MarioEnv(manual=human, dashboard=dashboard,
                     reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
-                    n_actions=args.n_actions)
+                    n_actions=args.n_actions, level=args.fase)
     try:
         dashboard.run(base, lambda: run_session(args, base))
     except KeyboardInterrupt:
