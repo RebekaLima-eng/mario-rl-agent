@@ -19,6 +19,10 @@ var manual := false
 var embed_size := Vector2i.ZERO
 var window_sent := false
 var stale_player := 0 # jogador do episódio que terminou, até a fase recarregar
+var ignored_scene := ""
+var pending_spawn = null
+var spawn_air = null # [y, vx]: partida já em movimento; y nulo = sobre o chão encontrado pelo raio
+var spawn_top := -2000.0 # altura de onde o raio procura o chão (abaixo do teto nas fases subterrâneas) # currículo de partida: x pedido no reinício, aplicado ao novo jogador
 
 func _ready():
 	if not OS.has_environment("MARIO_RL_PORT"):
@@ -52,6 +56,11 @@ func _physics_process(_delta):
 			get_tree().quit()
 			return
 	var scene = get_tree().current_scene
+	if OS.has_environment("MARIO_RL_SHOTS") and Engine.get_physics_frames() % 120 == 0:
+		var p = get_tree().get_first_node_in_group("Players")
+		print("MARIO_RL depuração: ", Engine.get_physics_frames(), " cena ", scene.scene_file_path if is_instance_valid(scene) else "-",
+			" transição ", Global.transitioning_scene, " pausa ", get_tree().paused,
+			" jogador ", (str(p.global_position) + " " + str(p.state_machine.get_state())) if is_instance_valid(p) else "-")
 	if not is_instance_valid(scene) or Global.transitioning_scene:
 		return
 	if scene.has_method("go_to_menu") and scene.get("can_skip") == true:
@@ -73,7 +82,12 @@ func _physics_process(_delta):
 			fast_mode() # As opções do jogo podem reaplicar o limite de FPS ao iniciar.
 		return
 	var path: String = scene.scene_file_path
-	if not path.begins_with(stage_prefix):
+	# O cano final da 1-2 (e das outras fases subterrâneas) leva à área externa com a bandeira,
+	# que é uma cena à parte.
+	if not path.begins_with(stage_prefix) and path != "res://Scenes/Levels/UndergroundExit.tscn":
+		if path != ignored_scene:
+			ignored_scene = path
+			print("MARIO_RL cena ignorada: ", path)
 		return
 	var player = get_tree().get_first_node_in_group("Players")
 	if not is_instance_valid(player) or not player.is_node_ready():
@@ -88,12 +102,17 @@ func _physics_process(_delta):
 		for node in scene.find_children("*", "", true, false):
 			if node.has_signal("axe_touched") and not node.is_connected("axe_touched", on_axe):
 				node.connect("axe_touched", on_axe)
+		if pending_spawn != null:
+			place_player(player, float(pending_spawn))
+			pending_spawn = null
 	if get_tree().paused and not player.is_dead and not axe_hit:
 		return
 	ticks += 1
 	if ticks % 4 != 0:
 		return
 	var frame := get_viewport().get_texture().get_image()
+	if OS.has_environment("MARIO_RL_SHOTS"): # depuração: salva o quadro inteiro de cada decisão
+		frame.save_png("%s/%06d-x%d-c%d.png" % [OS.get_environment("MARIO_RL_SHOTS"), Engine.get_physics_frames(), int(player.global_position.x), int(get_viewport().get_canvas_transform().affine_inverse().origin.x)])
 	# Mantém a grade lógica usada pelo checkpoint antes de recortar a imagem.
 	var logical_size := Vector2i(get_viewport().get_visible_rect().size)
 	if frame.get_size() != logical_size:
@@ -122,7 +141,9 @@ func _physics_process(_delta):
 		return
 	var command = JSON.parse_string(packet[1].get_string_from_utf8())
 	if command.has("reset"):
-		restart_episode(player)
+		spawn_top = float(command.get("spawn_top", -2000.0))
+		spawn_air = command.get("spawn_air")
+		restart_episode(player, command.get("spawn_x"))
 		return
 	if not manual:
 		var mask: int = MASKS[int(command.action)]
@@ -148,8 +169,9 @@ func pressed_mask() -> int:
 
 # Novo episódio sem reabrir o jogo: usa o mesmo caminho do jogo para recomeçar a
 # fase (reset_values limpa os checkpoints e aponta a fase inicial para o 1-1).
-func restart_episode(player):
+func restart_episode(player, spawn = null):
 	stale_player = player.get_instance_id()
+	pending_spawn = spawn
 	ticks = 0
 	for action in BUTTONS:
 		if Input.is_action_pressed(action):
@@ -166,6 +188,43 @@ func restart_episode(player):
 	Global.player_power_states = "0000"
 	Global.reset_values()
 	Global.current_level.reload_level()
+
+# Põe o jogador em pé sobre o primeiro chão firme a partir de x (procura até 24 blocos
+# à direita). Sem chão por perto, fica na largada normal.
+func place_player(player, start_x: float):
+	if spawn_air != null and spawn_air[0] != null:
+		player.global_position = Vector2(start_x, float(spawn_air[0]))
+		player.velocity = Vector2(float(spawn_air[1]), 0)
+		for node in get_tree().current_scene.find_children("*", "", true, false):
+			if "camera_position" in node and "last_position" in node:
+				node.camera_position.x = start_x
+				node.camera_position.y = float(spawn_air[0])
+				node.last_position = player.global_position
+		return
+	var space = player.get_world_2d().direct_space_state
+	for i in 24:
+		var x := start_x + i * TILE_SIZE
+		var ground = null
+		for offset in [-6.0, 0.0, 6.0]:
+			var query := PhysicsRayQueryParameters2D.create(Vector2(x + offset, spawn_top), Vector2(x + offset, 2000), SOLID_LAYERS)
+			var hit: Dictionary = space.intersect_ray(query)
+			if hit.is_empty() or (ground != null and abs(hit.position.y - ground) > 1):
+				ground = null
+				break
+			ground = hit.position.y
+		if ground != null:
+			player.global_position = Vector2(x, ground - 1)
+			player.velocity = Vector2.ZERO
+			if spawn_air != null: # partida em movimento sobre o chão encontrado
+				player.velocity.x = float(spawn_air[1])
+			# A câmera calcula a velocidade pela posição anterior: sem isto, o salto do
+			# teleporte a joga muito à frente do jogador.
+			for node in get_tree().current_scene.find_children("*", "", true, false):
+				if "camera_position" in node and "last_position" in node:
+					node.camera_position.x = x
+					node.camera_position.y = ground - 1
+					node.last_position = player.global_position
+			return
 
 # Com --fixed-fps 60, cada quadro avança um passo de física de 1/60 s sem esperar o
 # relógio real. Sem limite de FPS nem VSync, o jogo roda o mais rápido possível.

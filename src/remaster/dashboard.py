@@ -64,8 +64,9 @@ def label_font(size, bold, mono=False):
 
 
 class Dashboard:
-    def __init__(self, mode, algo="ppo"):
+    def __init__(self, mode, algo="ppo", stage="1-1"):
         self.mode = mode
+        self.stage = self.shown_stage = stage
         self.algo = algo
         self.latest = None
         self.rendered = None
@@ -80,7 +81,7 @@ class Dashboard:
         self.game = None
         self.layout_images = []
         self.root = tk.Tk()
-        self.root.title("Mario RL Agent · Mundo 1-1")
+        self.root.title(f"Mario RL Agent · Mundo {stage}")
         self.root.configure(bg=BACKGROUND)
         self.root.minsize(500, 338)
         self.scale = min(1.0, self.root.winfo_screenwidth() / 1024,
@@ -98,7 +99,7 @@ class Dashboard:
         self.game_frame = game
         self.draw_layout(width)
         self.canvas.create_window(self.px(464), self.px(72), anchor="nw", window=game)
-        self.label(40, 128, "Abrindo o Mundo 1-1…", 12, MUTED, tag="startup")
+        self.label(40, 128, f"Abrindo o Mundo {self.stage}…", 12, MUTED, tag="startup")
         self.root.update_idletasks()
         self.game_window = (game.winfo_id(), width, height)
         self.x11 = display.Display(self.root.winfo_screen() or None)
@@ -155,7 +156,7 @@ class Dashboard:
         if self.rendered is not None:
             self.draw_telemetry(self.rendered)
         else:
-            self.label(40, 128, "Abrindo o Mundo 1-1…", 12, MUTED, tag="startup")
+            self.label(40, 128, f"Abrindo o Mundo {self.stage}…", 12, MUTED, tag="startup")
 
     def draw_maximize(self):
         # Quiet secondary button: raised surface, hairline, label and keycap.
@@ -584,6 +585,9 @@ class Dashboard:
                         if window_id is not None and self.embed_game(window_id, map_now=False):
                             embedded = (episode, window_id)
                 self.handle_game_events()
+                if self.stage != self.shown_stage:  # a sessão trocou de fase
+                    self.shown_stage = self.stage
+                    self.root.title(f"Mario RL Agent · Mundo {self.stage}")
                 snapshot = self.latest
                 if snapshot is not None and snapshot is not self.rendered:
                     self.draw_telemetry(snapshot)

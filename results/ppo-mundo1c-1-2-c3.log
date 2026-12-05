@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/luan/Área de trabalho/IA/mario-rl-agent/src/remaster/run.py", line 530, in <module>
+    main()
+  File "/home/luan/Área de trabalho/IA/mario-rl-agent/src/remaster/run.py", line 451, in main
+    found = detect_algo(args.model)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/luan/Área de trabalho/IA/mario-rl-agent/src/remaster/run.py", line 129, in detect_algo
+    with zipfile.ZipFile(path) as archive:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/luan/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py", line 1353, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/runs/ppo-mundo1c-1-2-c2/modelo.zip'
