@@ -27,6 +27,11 @@ ALGORITHMS = {"ppo": PPO, "dqn": DoubleDuelingDQN}
 # Mesmo tronco nos dois algoritmos: NatureCNN com camada densa de 512 unidades.
 FEATURES = dict(features_extractor_kwargs=dict(features_dim=512))
 RUNS = ROOT / "results" / "runs"
+# Modelos finais do Mundo 1 por reforço puro (04/12/2026) e se cada um usa --pulo-completo.
+MUNDO1 = {"1-1": (ROOT / "models/ppo-rl-puro-bandeira.zip", False),
+          "1-2": (ROOT / "models/ppo-rl-puro-1-2.zip", False),
+          "1-3": (ROOT / "models/ppo-rl-puro-1-3.zip", True),
+          "1-4": (ROOT / "models/ppo-rl-puro-1-4.zip", False)}
 NOOP_MAX = 30  # decisões "Parar" aleatórias no início de cada episódio de avaliação
 
 
@@ -192,6 +197,8 @@ def evaluate(args, model, env, out):
             writer.writerow([episode, round(info["distance"], 1), int(info["win"]), info["result"],
                              env.steps, round(info["jump_rate"], 4), round(total, 3), noops])
             handle.flush()
+            if getattr(args, "mundo", False) and info["win"] and env.level == "1-4":
+                env.play_out(12)  # a ponte cai com o Bowser antes de a demonstração seguir
     print(f"Avaliação salva em {out}", flush=True)
 
 
@@ -296,12 +303,15 @@ def run_session(args, base):
         monitor = args.run_dir / "monitor.csv"
     else:
         monitor = base.log_path.with_suffix(".monitor.csv")
-    keywords = ("distance", "win", "jump_rate", "result")
+    keywords = ("distance", "win", "jump_rate", "result", "spawn")
     env = Monitor(base, str(monitor), info_keywords=keywords)
     if args.mode == "treinar" and args.jogos > 1:
         # Os outros jogos não têm painel; cada um grava o próprio monitor-<n>.csv.
         extra = [Monitor(MarioEnv(reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
-                                  n_actions=args.n_actions, level=args.fase),
+                                  n_actions=args.n_actions, level=args.fase, stall_penalty=args.punir_parado,
+                        spawn_prob=args.partida_aleatoria if args.mode == "treinar" else 0.,
+                        sticky_prob=args.acoes_pegajosas if args.mode == "treinar" else 0.,
+                        full_jump=args.pulo_completo),
                          str(args.run_dir / f"jogo-{index + 2}.monitor.csv"), info_keywords=keywords)
                  for index in range(args.jogos - 1)]
         env = ThreadedVecEnv([lambda e=e: e for e in [env, *extra]])
@@ -342,6 +352,13 @@ def run_session(args, base):
                                                     str(args.run_dir / "checkpoints"), "modelo"))
             model.save(args.output)
             print(f"Modelo salvo em {args.output}", flush=True)
+        elif args.mode == "avaliar" and args.mundo:
+            # Uma fase depois da outra no mesmo painel; só o jogo reabre na fase nova.
+            for fase, (path, full_jump) in MUNDO1.items():
+                base.set_level(fase, full_jump)
+                model = algorithm.load(path, env=env, device="cpu")
+                base.policy = model.policy
+                evaluate(args, model, base, args.eval_output.with_name(f"{args.eval_output.stem}-{fase}.csv"))
         elif args.mode == "avaliar":
             evaluate(args, model, base, args.eval_output)
         else:
@@ -380,6 +397,13 @@ def main():
     parser.add_argument("--algo", choices=sorted(ALGORITHMS),
                         help="ppo ou dqn (padrão: ppo; lido do --model quando houver)")
     parser.add_argument("--reward", choices=VARIANTS, default="R0", help="variante de recompensa")
+    parser.add_argument("--partida-aleatoria", type=float, default=0., metavar="P",
+                        help="treino: fração dos episódios que começam num x sorteado até o ponto mais distante já alcançado")
+    parser.add_argument("--acoes-pegajosas", type=float, default=0., metavar="P",
+                        help="treino: probabilidade de repetir a ação anterior (sticky actions do ALE)")
+    parser.add_argument("--pulo-completo", action="store_true",
+                        help="enquanto o Mario sobe depois de um pulo, o botão de pulo fica pressionado (treino e avaliação)")
+    parser.add_argument("--punir-parado", action="store_true", help="\"Sem avanço\" recebe a penalidade da morte")
     parser.add_argument("--fase", default="1-1", choices=["1-1", "1-2", "1-3", "1-4"], help="fase do Mundo 1")
     parser.add_argument("--steps", type=int, default=4096, help="decisões de treino (ou de medição)")
     parser.add_argument("--seed", type=int, default=42)
@@ -409,6 +433,8 @@ def main():
     parser.add_argument("--episodes", type=int, help="episódios no modo avaliar (padrão 30) ou por checkpoint no assistir (padrão 1)")
     parser.add_argument("--epsilon", type=float, default=0.05, help="ações aleatórias no modo avaliar")
     parser.add_argument("--eval-output", type=Path, help="CSV da avaliação")
+    parser.add_argument("--mundo", action="store_true",
+                        help="avaliar: joga 1-1 a 1-4 em sequência com os modelos finais de models/, sem fechar o painel")
     parser.add_argument("--rapido", action="store_true",
                         help="roda o jogo sem sincronia com o tempo real (validar com o modo medir)")
     parser.add_argument("--sem-painel", action="store_true", help="não abre o painel")
@@ -417,6 +443,12 @@ def main():
     parser.add_argument("--buffer", type=int, default=50_000, help="DQN: transições no replay")
     parser.add_argument("--ent", type=float, help="treinar com --model: coeficiente de entropia ao retomar")
     args = parser.parse_args()
+    if args.mundo:
+        if args.mode != "avaliar":
+            parser.error("--mundo vale para avaliar")
+        args.fase, args.model = "1-1", MUNDO1["1-1"][0]
+        args.pulo_completo = MUNDO1["1-1"][1]
+        args.eval_output = args.eval_output or ROOT / "results" / "demo-mundo1" / "avaliacao.csv"
     if args.steps < 1:
         parser.error("--steps deve ser positivo")
     if args.mode == "avaliar" and not args.model:
@@ -486,7 +518,10 @@ def main():
         parser.error("gravar com --fonte modelo precisa de --model")
     if args.sem_painel:
         base = MarioEnv(reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
-                        n_actions=args.n_actions, level=args.fase)
+                        n_actions=args.n_actions, level=args.fase, stall_penalty=args.punir_parado,
+                        spawn_prob=args.partida_aleatoria if args.mode == "treinar" else 0.,
+                        sticky_prob=args.acoes_pegajosas if args.mode == "treinar" else 0.,
+                        full_jump=args.pulo_completo)
         try:
             run_session(args, base)
         except KeyboardInterrupt:
@@ -498,12 +533,15 @@ def main():
     except ImportError as exc:
         parser.exit(1, f"Dependência do painel indisponível: {exc}\n")
     try:
-        dashboard = Dashboard("jogar" if human else args.mode, args.algo)
+        dashboard = Dashboard("jogar" if human else args.mode, args.algo, args.fase)
     except tk.TclError as exc:
         parser.exit(1, f"O painel precisa de uma sessão gráfica X11 ou XWayland: {exc}\n")
     base = MarioEnv(manual=human, dashboard=dashboard,
                     reward=args.reward, fast=args.rapido, noop_max=args.noop_treino,
-                    n_actions=args.n_actions, level=args.fase)
+                    n_actions=args.n_actions, level=args.fase, stall_penalty=args.punir_parado,
+                        spawn_prob=args.partida_aleatoria if args.mode == "treinar" else 0.,
+                        sticky_prob=args.acoes_pegajosas if args.mode == "treinar" else 0.,
+                        full_jump=args.pulo_completo)
     try:
         dashboard.run(base, lambda: run_session(args, base))
     except KeyboardInterrupt:

@@ -243,3 +243,35 @@ Ideia: treinar a 1-2, a 1-3 e a 1-4 a partir do melhor modelo da 1-1 (semente 0)
 - **1-2** (~3,4 mi de decisões, 0 bandeiras): no fim, metade dos episódios corre pelo teto até a Warp Zone. Ali só se entra nos canos apertando para baixo, ação que o agente não tem, então ele fica preso na parede (x ≈ 2.824). A outra metade empurra o cano de saída lateral (x ≈ 2.428) sem entrar. Quando entra, o jogo o leva a x ≈ 1.232 e reinicia o relógio. Antes da correção de teleporte, isso não dava recompensa. O treino extra parou quando um jogo ficou 90 s sem responder (`TimeoutError`).
 - **1-3** (~1,5 mi, 0 bandeiras): quase todos os episódios terminam caindo perto de 700 px.
 - **Próximos passos, se alguém retomar:** (1) tratar `TimeoutError` em `env.step` reabrindo o jogo em vez de derrubar o treino; (2) na 1-2, encerrar o episódio como fracasso no teto depois do cano de saída, para tirar o atalho falso; (3) dar a partida com demonstrações (clonagem) na 1-2 e na 1-3, depois reforço.
+
+## 13. Mundo 1 completo por reforço puro (30/11–04/12/2026)
+
+A tentativa da seção 12 foi retomada a pedido: **as quatro fases do Mundo 1 chegam ao fim por reforço puro (PPO), sem clonagem nem demonstrações.** Só mudaram o ambiente, a recompensa e o currículo de partida.
+
+| Fase | Modelo | Gulosa (100 ep.) | Sorteada (100 ep.) |
+|------|--------|------------------|--------------------|
+| 1-1 | `models/ppo-rl-puro-bandeira.zip` | 100/100 (seção 9) | 98/100 |
+| 1-2 | `models/ppo-rl-puro-1-2.zip` | **100/100** | 92/100 |
+| 1-3 | `models/ppo-rl-puro-1-3.zip` (avaliar com `--pulo-completo`) | **100/100** | 81/100 |
+| 1-4 | `models/ppo-rl-puro-1-4.zip` | **95/100** | 90/100 |
+
+Ações: `--acoes direita` (RIGHT_ONLY, 5 ações). Recompensa R0 (avanço/16 − 0,01; −5 na morte; +15 na bandeira/machado) com `--punir-parado`. Log completo em `results/fila-mundo1.log`; filas em `results/fila-mundo1[c-i].sh`.
+
+**O que destravou cada fase**
+
+- **1-2:** (1) o mod ignorava a cena `UndergroundExit.tscn` (a área da bandeira depois do cano final), então o agente nunca via a bandeira; (2) subir em cima do cano de saída é beco sem saída sem a ação "esquerda" e passou a contar como morte; (3) partidas sorteadas na zona dos elevadores (2050–2450 px) e, principalmente, **partidas já em movimento** (1550–2450 px, 130–170 px/s): parado antes dos elevadores ele já vencia 85%, mas chegando correndo da largada morria.
+- **1-3:** a subida da árvore alta (~600 px) exige pousar no meio da plataforma estreita antes dela. (1) "Pulo completo" (`--pulo-completo`): enquanto o Mario sobe, o botão de pulo continua apertado, senão o pulo não alcança a árvore; (2) esse pulo sempre completo impedia o pulo curto em velocidade máxima, que é o que pousa no meio da plataforma. Ficou assim: **a ação 2 (pulo sem corrida) é o pulo completo, a ação 3 (pulo+corrida) tem altura variável** (a política já usava a 3 no fim do platô e nunca a 2); (3) partidas em movimento de 220 a 2300 px; (4) entropia 0,05 por um tempo para explorar, depois de volta a 0,02.
+- **1-4:** funcionou com o protocolo normal; o que faltava era recozer mais (blocos de 1 mi com lr 3e-5 e entropia 0,001: 81 → 80 → 85 → 95/100).
+
+**Ferramentas novas (env.py / mod)**
+
+- `--partida-aleatoria P`: currículo de partida. Uma fração das partidas começa num x sorteado (o mod procura o chão por raio e reposiciona a câmera). Parte delas cai pouco antes de mortes recentes; `SPAWN_ZONE` foca um trecho por fase; `SPAWN_AIR` dá partida já em movimento (`spawn_air` no comando de reinício). Só no treino.
+- `--pulo-completo` (treino e avaliação), `--acoes-pegajosas P` (não ajudou).
+- Regras de beco sem saída por fase contam como morte.
+
+**Lições**
+
+- **O estado de chegada importa mais que o lugar.** Partidas paradas ensinam o trecho, mas não passam para a largada; partidas com a velocidade de quem chega correndo é que transferiram (1-2 e 1-3).
+- **O treino subestima a política gulosa.** Com sorteio e entropia, o treino mostrava ~50%, e a gulosa já fazia ~77% (23/30) na 1-2 e na 1-3. Recozer a partir daí levou as duas a 100/100 em um bloco. Recozer uma política ainda fraca (1-3 com 1% no treino) seria tempo perdido.
+- **Medir antes de mexer.** As probabilidades da política no ponto crítico mostraram que ela nunca escolhia a ação 2 no fim do platô (0,00): bastou trocar o papel das ações de pulo para a passagem da árvore saltar de 1% para 10% e depois para 64%.
+- Com o PC inteiro (24 jogos, 12 threads), ~230 mil decisões/h; com duas fases dividindo, ~180 mil cada.

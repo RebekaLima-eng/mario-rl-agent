@@ -12,3 +12,149 @@
 [30/11 07:15] 
 [30/11 07:15] início ppo-mundo1-1-3 (2000000 decisões)
 [30/11 13:54] interrompida a pedido: projeto fica só com o 1-1
+[30/11 13:56] início da segunda rodada do Mundo 1 (--punir-parado)
+[30/11 13:56] início ppo-mundo1b-1-2 (2000000 decisões, de modelo_7354656_steps.zip)
+[30/11 13:57] segunda rodada parada: a fila tinha sido interrompida a pedido (13:54)
+[30/11 14:17] início da terceira rodada do Mundo 1 (3 fases em paralelo, --punir-parado, ent 0,02)
+[30/11 14:17] início ppo-mundo1c-1-2-c1 (3000000 decisões, de modelo_7354656_steps.zip)
+[30/11 14:18] início ppo-mundo1c-1-3-c1 (3000000 decisões, de modelo_4440000_steps.zip)
+[30/11 14:19] início ppo-mundo1c-1-4-c1 (3000000 decisões, de ppo-rl-puro-bandeira.zip)
+[30/11 17:33] 1-3 da terceira rodada parada em 4,84 mi (1000/1000 mortes no vão de ~530 px); segue em fila-mundo1d.sh
+[30/11 17:33] 1-3 com currículo de partida (--partida-aleatoria 0,5 / 0,25)
+[30/11 17:33] início ppo-mundo1d-1-3-c1 (3000000 decisões, de modelo_4840000_steps.zip)
+[30/11 17:47] 1-2 parada em 7,75 mi: cena da bandeira (UndergroundExit) era ignorada pelo mod; segue em fila-mundo1e.sh
+[30/11 17:47] 1-2 retomada com a cena UndergroundExit (bandeira) observada
+[30/11 17:47] início ppo-mundo1c-1-2-c1-r2 (2600000 decisões, de modelo_7754656_steps.zip)
+[01/12 01:56] 1-3: partidas sorteadas passam a se concentrar antes dos pontos de morte; fila-mundo1d.sh retomada
+[01/12 01:56] 1-3 com currículo de partida (--partida-aleatoria 0,5 / 0,25)
+[01/12 01:56] início ppo-mundo1d-1-3-c1-r2 (2150000 decisões, de modelo_5690000_steps.zip)
+[01/12 05:04] 1-3: quedas antes da árvore alta vinham de pulos curtos; segue com --pulo-completo em fila-mundo1f.sh
+[01/12 05:04] 1-3 com currículo de partida e pulo completo
+[01/12 05:04] início ppo-mundo1f-1-3-c1 (3000000 decisões, de modelo_5940000_steps.zip)
+[01/12 07:02] fim ppo-mundo1c-1-4-c1 (código 0)
+[01/12 07:02] início ppo-mundo1c-1-4-c1-recozido (1000000 decisões, de modelo.zip)
+[01/12 09:19] fim ppo-mundo1c-1-2-c1-r2 (código 0)
+[01/12 09:19] início ppo-mundo1c-1-2-c1-recozido (1000000 decisões, de modelo.zip)
+[01/12 12:09] fim ppo-mundo1c-1-4-c1-recozido (código 0)
+[01/12 12:18] 1-4 final gulosa: 71/100 bandeiras, dist 2066
+[01/12 12:27] 1-4 final sorteada: 61/100 bandeiras, dist 1970
+[01/12 12:27] início ppo-mundo1c-1-4-c2 (3000000 decisões, de modelo.zip)
+[01/12 14:58] fim ppo-mundo1c-1-2-c1-recozido (código 0)
+[01/12 15:18] 1-2 final gulosa: 12/100 bandeiras, dist 2650
+[01/12 15:36] 1-2 final sorteada: 28/100 bandeiras, dist 2570
+[01/12 15:36] início ppo-mundo1c-1-2-c2 (3000000 decisões, de modelo.zip)
+[01/12 19:06] 1-2: 2º ciclo segue com currículo de partida em fila-mundo1g.sh
+[01/12 19:06] 1-2 com currículo de partida (ciclos 2 e 3)
+[01/12 19:06] início ppo-mundo1c-1-2-c2-r2 (2450000 decisões, de modelo_10905616_steps.zip)
+[01/12 21:09] fim ppo-mundo1c-1-2-c2-r2 (código 143)
+[01/12 21:09] início ppo-mundo1c-1-2-c2-recozido (1000000 decisões, de modelo.zip)
+[01/12 21:09] 1-2: ficar em cima do cano de saída passa a contar como morte; fila-mundo1g.sh retomada
+[01/12 21:09] 1-2 com currículo de partida (ciclos 2 e 3)
+[01/12 21:09] início ppo-mundo1c-1-2-c2-r3 (2150000 decisões, de modelo_11205616_steps.zip)
+[01/12 21:09] fim ppo-mundo1c-1-2-c2-recozido (código 1)
+[01/12 21:09] 
+[01/12 21:09] 
+[01/12 21:09] início ppo-mundo1c-1-2-c3 (3000000 decisões, de modelo.zip)
+[01/12 21:09] fim ppo-mundo1c-1-2-c3 (código 1)
+[01/12 21:09] início ppo-mundo1c-1-2-c3-recozido (1000000 decisões, de modelo.zip)
+[01/12 21:09] fim ppo-mundo1c-1-2-c3-recozido (código 1)
+[01/12 21:09] 
+[01/12 21:09] 
+[01/12 21:09] fase 1-2 não resolvida após 3 ciclos
+[01/12 21:09] 1-2 (currículo de partida): fila concluída
+[01/12 21:09] (as linhas de código 1 e 'não resolvida' acima vêm da fila antiga da 1-2, que continuou depois de o treino dela ser parado; nada foi treinado nem avaliado; a fila nova segue em ppo-mundo1c-1-2-c2-r3)
+[01/12 23:41] 1-3 parada em 7,85 mi: 0% de bandeiras saindo da largada (mortes em ~700-800); retomada com 1/3 das partidas sorteadas no trecho 120-420 px (platô e subida para a árvore alta)
+[01/12 23:41] 1-3 com currículo de partida e pulo completo
+[01/12 23:41] início ppo-mundo1f-1-3-c1-r2 (1100000 decisões, de modelo_7840000_steps.zip)
+[02/12 03:48] fim ppo-mundo1c-1-4-c2 (código 0)
+[02/12 03:48] início ppo-mundo1c-1-4-c2-recozido (1000000 decisões, de modelo.zip)
+[02/12 04:52] 1-3 parada de novo: as mortes são no fim do platô baixo (pulo do x~446 cai na ponta da plataforma de -80 e não dá para subir na árvore); metade das partidas sorteadas agora cai em 280-460 px
+[02/12 04:52] 1-3 com currículo de partida e pulo completo
+[02/12 04:52] início ppo-mundo1f-1-3-c1-r3 (600000 decisões, de modelo_8340000_steps.zip)
+[02/12 07:23] 1-2 e 1-3 passam para fila-mundo1h.sh: blocos de 1 mi e recozimento só quando o treino vence >= 60% saindo da largada (recozer uma política a 0-35% era tempo perdido)
+[02/12 07:23] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo)
+[02/12 07:23] início ppo-mundo1h-1-3-b1 (1000000 decisões, de ppo-mundo1f-1-3-c1-r3/modelo_8590000_steps.zip)
+[02/12 07:24] 1-2 em blocos de 1 mi (ppo-mundo1h-1-2, extras: nenhum)
+[02/12 07:24] início ppo-mundo1h-1-2-b1 (1000000 decisões, de ppo-mundo1c-1-2-c2-r3/modelo_12655616_steps.zip)
+[02/12 08:41] fim ppo-mundo1c-1-4-c2-recozido (código 0)
+[02/12 08:50] 1-4 final gulosa: 81/100 bandeiras, dist 2139
+[02/12 08:59] 1-4 final sorteada: 81/100 bandeiras, dist 2130
+[02/12 08:59] início ppo-mundo1c-1-4-c3 (3000000 decisões, de modelo.zip)
+[02/12 09:56] 1-4 ciclo 3 (exploração, ent 0,02) cancelado: o recozido de 81/100 segue recozendo em blocos de 1 mi (fila-mundo1i.sh); ignore as linhas de fim/'não resolvida' da fila antiga da 1-4 se aparecerem
+[02/12 09:56] 1-4: recozimento em blocos de 1 mi (ppo-mundo1i-1-4)
+[02/12 09:56] início ppo-mundo1i-1-4-r1 (1000000 decisões, de modelo.zip)
+[02/12 12:32] 1-3: a sonda mostra que a subida é possível saindo da largada (pular em ~436 e soltar a direita no ar faz pousar no meio da plataforma de -80), mas a política quase nunca solta a direita no ar (NOOP 0-10%); próximos blocos com entropia 0,05
+[02/12 12:32] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05)
+[02/12 12:32] início ppo-mundo1h-1-3-b2 (1000000 decisões, de ppo-mundo1h-1-3-b1/modelo_9090000_steps.zip)
+[02/12 14:16] fim ppo-mundo1h-1-2-b1 (código 0): vitórias saindo da largada no treino 36%
+[02/12 14:16] início ppo-mundo1h-1-2-b2 (1000000 decisões, de runs/modelo.zip)
+[02/12 15:16] fim ppo-mundo1i-1-4-r1 (código 0)
+[02/12 15:25] 1-4 ppo-mundo1i-1-4-r1 gulosa: 80/100 bandeiras, dist 2062
+[02/12 15:25] início ppo-mundo1i-1-4-r2 (1000000 decisões, de modelo.zip)
+[02/12 20:04] 1-3: novo currículo 'partida em movimento' (mod aceita spawn_air): 1/4 das partidas sorteadas começa no platô baixo (360-440 px) já correndo (130-170 px/s), o estado em que o agente chega da largada; entropia 0,05 continua
+[02/12 20:04] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05)
+[02/12 20:04] início ppo-mundo1h-1-3-b3 (1000000 decisões, de ppo-mundo1h-1-3-b2/modelo_9840000_steps.zip)
+[02/12 20:40] fim ppo-mundo1i-1-4-r2 (código 0)
+[02/12 20:49] 1-4 ppo-mundo1i-1-4-r2 gulosa: 85/100 bandeiras, dist 2117
+[02/12 20:49] início ppo-mundo1i-1-4-r3 (1000000 decisões, de modelo.zip)
+[02/12 20:53] fim ppo-mundo1h-1-2-b2 (código 0): vitórias saindo da largada no treino 39%
+[02/12 20:53] início ppo-mundo1h-1-2-b3 (1000000 decisões, de runs/modelo.zip)
+[03/12 02:03] fim ppo-mundo1i-1-4-r3 (código 0)
+[03/12 02:12] 1-4 ppo-mundo1i-1-4-r3 gulosa: 95/100 bandeiras, dist 2203
+[03/12 02:12] FASE 1-4 RESOLVIDA (ppo-mundo1i-1-4-r3, gulosa 95/100)
+[03/12 03:15] fim ppo-mundo1h-1-2-b3 (código 0): vitórias saindo da largada no treino 46%
+[03/12 03:15] início ppo-mundo1h-1-2-b4 (1000000 decisões, de runs/modelo.zip)
+[03/12 04:46] fim ppo-mundo1h-1-3-b3 (código 0): vitórias saindo da largada no treino 0%
+[03/12 04:46] início ppo-mundo1h-1-3-b4 (1000000 decisões, de runs/modelo.zip)
+[03/12 06:05] 1-3: partida em movimento ampliada para 220-440 px sobre o chão encontrado (a partida só no platô passou de ~4% para ~35% no trecho, mas a largada seguiu em ~1%)
+[03/12 06:05] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05)
+[03/12 06:05] início ppo-mundo1h-1-3-b5 (1000000 decisões, de ppo-mundo1h-1-3-b4/modelo_10993520_steps.zip)
+[03/12 06:06] 1-4 resolvida libera 1/3 do PC: 1-2 e 1-3 reiniciadas com 12 jogos e 6 threads cada (antes 8 e 4); um processo órfão do bloco b4 da 1-3 foi encerrado (o b5 segue do checkpoint dele)
+[03/12 06:06] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05 --jogos 12 --threads 6)
+[03/12 06:06] início ppo-mundo1h-1-3-b6 (1000000 decisões, de ppo-mundo1h-1-3-b4/modelo_10993520_steps.zip)
+[03/12 06:07] 1-2 em blocos de 1 mi (ppo-mundo1h-1-2, extras: --jogos 12 --threads 6)
+[03/12 06:07] início ppo-mundo1h-1-2-b5 (1000000 decisões, de ppo-mundo1h-1-2-b4/modelo_16216176_steps.zip)
+[03/12 06:23] 1-2: metade das partidas sorteadas agora cai na zona dos elevadores (2050-2450 px), onde estão ~40% das falhas
+[03/12 06:23] 1-2 em blocos de 1 mi (ppo-mundo1h-1-2, extras: --jogos 12 --threads 6)
+[03/12 06:23] início ppo-mundo1h-1-2-b6 (1000000 decisões, de ppo-mundo1h-1-2-b4/modelo_16216176_steps.zip)
+[03/12 07:54] 1-3: pulo completo só para pulo+corrida (ação 3); pulo sem corrida (ação 2) volta a ser variável: um toque em velocidade máxima no fim do platô pousa no meio da plataforma (511-536 px), coisa que o pulo sempre completo impedia
+[03/12 07:54] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05 --jogos 12 --threads 6)
+[03/12 07:54] início ppo-mundo1h-1-3-b7 (1000000 decisões, de ppo-mundo1h-1-3-b6/modelo_11193488_steps.zip)
+[03/12 09:26] 1-3: a política quase nunca escolhe a ação 2 no fim do platô (probabilidade 0,00), então o pulo variável passa para a ação 3 (que ela usa ali) e o pulo completo fica na ação 2
+[03/12 09:26] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05 --jogos 12 --threads 6)
+[03/12 09:26] início ppo-mundo1h-1-3-b8 (1000000 decisões, de ppo-mundo1h-1-3-b7/modelo_11343464_steps.zip)
+[03/12 11:41] fim ppo-mundo1h-1-2-b6 (código 0): vitórias saindo da largada no treino 40%
+[03/12 11:41] início ppo-mundo1h-1-2-b7 (1000000 decisões, de runs/modelo.zip)
+[03/12 13:59] 1-2: partida em movimento (1/4 das sorteadas) em 1900-2150 px: parado antes dos elevadores vence 85%, mas chegando correndo da largada morre em 2200 px
+[03/12 13:59] 1-2 em blocos de 1 mi (ppo-mundo1h-1-2, extras: --jogos 12 --threads 6)
+[03/12 13:59] início ppo-mundo1h-1-2-b8 (1000000 decisões, de ppo-mundo1h-1-2-b7/modelo_17617584_steps.zip)
+[03/12 15:30] 1-3: partida em movimento estendida para 220-700 px (inclui a árvore alta; próximo ponto de morte é o salto do fim dela, em ~800 px)
+[03/12 15:30] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --ent 0.05 --jogos 12 --threads 6)
+[03/12 15:30] início ppo-mundo1h-1-3-b9 (1000000 decisões, de ppo-mundo1h-1-3-b8/modelo_12143336_steps.zip)
+[03/12 17:00] 1-2: partida em movimento estendida para 1550-2450 px (os dois elevadores e o trecho de 1700-1800 px)
+[03/12 17:00] 1-2 em blocos de 1 mi (ppo-mundo1h-1-2, extras: --jogos 12 --threads 6)
+[03/12 17:00] início ppo-mundo1h-1-2-b9 (1000000 decisões, de ppo-mundo1h-1-2-b8/modelo_18167496_steps.zip)
+[03/12 18:36] 1-2: avaliação rápida da política gulosa (modelo_18417456_steps.zip): 23/30 bandeiras (o treino, com sorteio e entropia 0,02, mostra ~52%); passa direto ao recozimento em blocos (fila-mundo1i.sh)
+[03/12 18:36] 1-2: recozimento em blocos de 1 mi (ppo-mundo1i-1-2)
+[03/12 18:36] início ppo-mundo1i-1-2-r1 (1000000 decisões, de modelo_18417456_steps.zip)
+[03/12 19:24] 1-3: entropia volta a 0,02 (a subida da árvore já foi aprendida; com 0,05 o treino vence ~1% e a gulosa 3/30)
+[03/12 19:24] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --jogos 12 --threads 6)
+[03/12 19:24] início ppo-mundo1h-1-3-b10 (1000000 decisões, de ppo-mundo1h-1-3-b9/modelo_12693248_steps.zip)
+[03/12 23:24] fim ppo-mundo1i-1-2-r1 (código 0)
+[03/12 23:38] 1-2 ppo-mundo1i-1-2-r1 gulosa: 100/100 bandeiras, dist 2952
+[03/12 23:38] FASE 1-2 RESOLVIDA (ppo-mundo1i-1-2-r1, gulosa 100/100)
+[03/12 23:52] 1-2 resolvida: a 1-3 passa a usar o PC inteiro (24 jogos, 12 threads)
+[03/12 23:52] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --jogos 24 --threads 12)
+[03/12 23:52] início ppo-mundo1h-1-3-b11 (1000000 decisões, de ppo-mundo1h-1-3-b10/modelo_13443128_steps.zip)
+[04/12 01:27] 1-3: partida em movimento estendida para 220-2300 px (mortes espalhadas em 800, 1100, 1500 e 2000 px)
+[04/12 01:27] 1-3 em blocos de 1 mi (ppo-mundo1h-1-3, extras: --pulo-completo --jogos 24 --threads 12)
+[04/12 01:27] início ppo-mundo1h-1-3-b12 (1000000 decisões, de ppo-mundo1h-1-3-b11/modelo_13793072_steps.zip)
+[04/12 05:24] fim ppo-mundo1h-1-3-b12 (código 0): vitórias saindo da largada no treino 37%
+[04/12 05:24] início ppo-mundo1h-1-3-b13 (1000000 decisões, de runs/modelo.zip)
+[04/12 08:23] 1-3: avaliação rápida da gulosa (modelo_15500576_steps.zip): 23/30 bandeiras (treino ~47%); passa ao recozimento em blocos (fila-mundo1i.sh, agora avaliando com --pulo-completo)
+[04/12 08:23] 1-3: recozimento em blocos de 1 mi (ppo-mundo1i-1-3)
+[04/12 08:23] início ppo-mundo1i-1-3-r1 (1000000 decisões, de modelo_15500576_steps.zip)
+[04/12 12:27] fim ppo-mundo1i-1-3-r1 (código 0)
+[04/12 12:32] 1-3 ppo-mundo1i-1-3-r1 gulosa: 100/100 bandeiras, dist 2382
+[04/12 12:32] FASE 1-3 RESOLVIDA (ppo-mundo1i-1-3-r1, gulosa 100/100)
+[04/12 13:06] MUNDO 1 COMPLETO por reforço puro. Sorteadas (100 ep.): 1-2 92/100, 1-3 81/100, 1-4 90/100. Modelos em models/ppo-rl-puro-1-{2,3,4}.zip; seção 13 do plano-bandeira.md

@@ -1,0 +1,3981 @@
+Retomada com lr 0.0001 e entropia 0.02
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 1 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=-102.1
+Episódio 2 | Mundo 1-2 | x=1848.6
+Episódio 2 | Mundo 1-2 | x=-208.0
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=-110.5
+Episódio 3 | Mundo 1-2 | x=0.8
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=1930.1
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=309.0
+Episódio 2 | Mundo 1-2 | x=2071.8
+Episódio 2 | Mundo 1-2 | x=-208.0
+Episódio 2 | Mundo 1-2 | x=302.0
+Episódio 3 | Mundo 1-2 | x=2081.6
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=-208.0
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=-208.0
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 204      |
+|    ep_rew_mean     | 107      |
+| time/              |          |
+|    fps             | 43       |
+|    iterations      | 1        |
+|    time_elapsed    | 139      |
+|    total_timesteps | 17223792 |
+---------------------------------
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 3 | Mundo 1-2 | x=2142.9
+Episódio 3 | Mundo 1-2 | x=655.7
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=1932.8
+Episódio 5 | Mundo 1-2 | x=1944.9
+Episódio 6 | Mundo 1-2 | x=951.6
+Episódio 3 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 6 | Mundo 1-2 | x=-208.0
+Episódio 7 | Mundo 1-2 | x=1434.9
+Episódio 4 | Mundo 1-2 | x=-162.0
+Episódio 4 | Mundo 1-2 | x=2085.4
+Episódio 5 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=2321.7
+Episódio 5 | Mundo 1-2 | x=2080.7
+Episódio 5 | Mundo 1-2 | x=-208.0
+Episódio 6 | Mundo 1-2 | x=-208.0
+Episódio 4 | Mundo 1-2 | x=2080.0
+Episódio 7 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=151.9
+Episódio 5 | Mundo 1-2 | x=-102.5
+Episódio 6 | Mundo 1-2 | x=2311.7
+Episódio 6 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=-208.0
+Episódio 7 | Mundo 1-2 | x=-208.0
+Episódio 8 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=-208.0
+Episódio 8 | Mundo 1-2 | x=-208.0
+Episódio 6 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 198         |
+|    ep_rew_mean          | 104         |
+| time/                   |             |
+|    fps                  | 48          |
+|    iterations           | 2           |
+|    time_elapsed         | 251         |
+|    total_timesteps      | 17229936    |
+| train/                  |             |
+|    approx_kl            | 0.047258258 |
+|    clip_fraction        | 0.204       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.594      |
+|    explained_variance   | 0.866       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.227       |
+|    n_updates            | 34260       |
+|    policy_gradient_loss | -0.0274     |
+|    value_loss           | 0.403       |
+-----------------------------------------
+Episódio 4 | Mundo 1-2 | x=-208.0
+Episódio 6 | Mundo 1-2 | x=2081.4
+Episódio 6 | Mundo 1-2 | x=-208.0
+Episódio 7 | Mundo 1-2 | x=2075.8
+Episódio 8 | Mundo 1-2 | x=-208.0
+Episódio 7 | Mundo 1-2 | x=-208.0
+Episódio 9 | Mundo 1-2 | x=2083.8
+Episódio 10 | Mundo 1-2 | x=2079.3
+Episódio 6 | Mundo 1-2 | x=-208.0
+Episódio 11 | Mundo 1-2 | x=-208.0
+Episódio 8 | Mundo 1-2 | x=2112.7
+Episódio 7 | Mundo 1-2 | x=-208.0
+Episódio 6 | Mundo 1-2 | x=2109.7
+Episódio 6 | Mundo 1-2 | x=1932.1
+Episódio 7 | Mundo 1-2 | x=2447.8
+Episódio 8 | Mundo 1-2 | x=622.1
+Episódio 9 | Mundo 1-2 | x=548.3
+Episódio 8 | Mundo 1-2 | x=1713.7
+Episódio 9 | Mundo 1-2 | x=308.6
+Episódio 7 | Mundo 1-2 | x=2077.3
+Episódio 9 | Mundo 1-2 | x=2311.4
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 5 | Mundo 1-2 | x=305.7
+Episódio 8 | Mundo 1-2 | x=2181.9
+Episódio 7 | Mundo 1-2 | x=-208.0
+Episódio 7 | Mundo 1-2 | x=2421.4
+Episódio 8 | Mundo 1-2 | x=2076.4
+Episódio 9 | Mundo 1-2 | x=150.1
+Episódio 7 | Mundo 1-2 | x=644.1
+Episódio 10 | Mundo 1-2 | x=1385.4
+Episódio 11 | Mundo 1-2 | x=-79.0
+Episódio 9 | Mundo 1-2 | x=-208.0
+Episódio 9 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 196         |
+|    ep_rew_mean          | 105         |
+| time/                   |             |
+|    fps                  | 50          |
+|    iterations           | 3           |
+|    time_elapsed         | 366         |
+|    total_timesteps      | 17236080    |
+| train/                  |             |
+|    approx_kl            | 0.059946265 |
+|    clip_fraction        | 0.227       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.626      |
+|    explained_variance   | 0.884       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.164       |
+|    n_updates            | 34270       |
+|    policy_gradient_loss | -0.0333     |
+|    value_loss           | 0.397       |
+-----------------------------------------
+Episódio 9 | Mundo 1-2 | x=-208.0
+Episódio 8 | Mundo 1-2 | x=1628.7
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 8 | Mundo 1-2 | x=-208.0
+Episódio 11 | Mundo 1-2 | x=1853.3
+Episódio 10 | Mundo 1-2 | x=1263.6
+Episódio 8 | Mundo 1-2 | x=1939.4
+Episódio 9 | Mundo 1-2 | x=588.0
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 11 | Mundo 1-2 | x=308.4
+Episódio 10 | Mundo 1-2 | x=2145.7
+Episódio 6 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=-208.0
+Episódio 9 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=1652.6
+Episódio 11 | Mundo 1-2 | x=2151.3
+Episódio 15 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 7 | Mundo 1-2 | x=-208.0
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=2106.2
+Episódio 13 | Mundo 1-2 | x=2085.7
+Episódio 9 | Mundo 1-2 | x=-208.0
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 8 | Mundo 1-2 | x=2450.0
+Episódio 9 | Mundo 1-2 | x=2324.3
+Episódio 11 | Mundo 1-2 | x=-208.0
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=2129.6
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 10 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=-208.0
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 191       |
+|    ep_rew_mean          | 100       |
+| time/                   |           |
+|    fps                  | 51        |
+|    iterations           | 4         |
+|    time_elapsed         | 475       |
+|    total_timesteps      | 17242224  |
+| train/                  |           |
+|    approx_kl            | 0.0739925 |
+|    clip_fraction        | 0.239     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.646    |
+|    explained_variance   | 0.891     |
+|    learning_rate        | 0.0001    |
+|    loss                 | -0.0131   |
+|    n_updates            | 34280     |
+|    policy_gradient_loss | -0.0341   |
+|    value_loss           | 0.339     |
+---------------------------------------
+Episódio 16 | Mundo 1-2 | x=2130.6
+Episódio 13 | Mundo 1-2 | x=990.1
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=1767.0
+Episódio 13 | Mundo 1-2 | x=2324.8
+Episódio 11 | Mundo 1-2 | x=1080.5
+Episódio 11 | Mundo 1-2 | x=2087.0
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 11 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=686.1
+Episódio 11 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=1100.0
+Episódio 11 | Mundo 1-2 | x=307.7
+Episódio 11 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=657.1
+Episódio 13 | Mundo 1-2 | x=-208.0
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=1938.8
+Episódio 13 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=-208.0
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=2326.0
+Episódio 14 | Mundo 1-2 | x=2084.3
+Episódio 18 | Mundo 1-2 | x=778.4
+Episódio 19 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 18 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 192         |
+|    ep_rew_mean          | 99.5        |
+| time/                   |             |
+|    fps                  | 52          |
+|    iterations           | 5           |
+|    time_elapsed         | 589         |
+|    total_timesteps      | 17248368    |
+| train/                  |             |
+|    approx_kl            | 0.097118616 |
+|    clip_fraction        | 0.235       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.626      |
+|    explained_variance   | 0.856       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.137       |
+|    n_updates            | 34290       |
+|    policy_gradient_loss | -0.028      |
+|    value_loss           | 0.555       |
+-----------------------------------------
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=1895.8
+Episódio 15 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 16 | Mundo 1-2 | x=-57.4
+Episódio 12 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=1850.8
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 18 | Mundo 1-2 | x=2074.9
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 19 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=2078.6
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 19 | Mundo 1-2 | x=2168.1
+Episódio 16 | Mundo 1-2 | x=2178.0
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=2085.7
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=1846.7
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 13 | Mundo 1-2 | x=2071.4
+Episódio 21 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 14 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=1941.6
+Episódio 18 | Mundo 1-2 | x=1894.1
+Episódio 19 | Mundo 1-2 | x=2081.1
+Episódio 21 | Mundo 1-2 | x=2310.1
+Episódio 17 | Mundo 1-2 | x=2322.5
+Episódio 18 | Mundo 1-2 | x=2311.3
+Episódio 15 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 18 | Mundo 1-2 | x=-208.0
+Episódio 21 | Mundo 1-2 | x=1932.5
+Episódio 22 | Mundo 1-2 | x=1431.1
+Episódio 15 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 191         |
+|    ep_rew_mean          | 99.2        |
+| time/                   |             |
+|    fps                  | 51          |
+|    iterations           | 6           |
+|    time_elapsed         | 712         |
+|    total_timesteps      | 17254512    |
+| train/                  |             |
+|    approx_kl            | 0.057490934 |
+|    clip_fraction        | 0.213       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.658      |
+|    explained_variance   | 0.898       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0133     |
+|    n_updates            | 34300       |
+|    policy_gradient_loss | -0.0278     |
+|    value_loss           | 0.39        |
+-----------------------------------------
+Episódio 22 | Mundo 1-2 | x=-208.0
+Episódio 23 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=1843.5
+Episódio 19 | Mundo 1-2 | x=814.1
+Episódio 18 | Mundo 1-2 | x=2322.1
+Episódio 15 | Mundo 1-2 | x=-208.0
+Episódio 19 | Mundo 1-2 | x=-208.0
+Episódio 22 | Mundo 1-2 | x=-208.0
+Episódio 15 | Mundo 1-2 | x=2082.8
+Episódio 18 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=1308.0
+Episódio 21 | Mundo 1-2 | x=1649.7
+Episódio 22 | Mundo 1-2 | x=510.1
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 16 | Mundo 1-2 | x=-208.0
+Episódio 21 | Mundo 1-2 | x=-208.0
+Episódio 19 | Mundo 1-2 | x=-208.0
+Episódio 23 | Mundo 1-2 | x=510.7
+Episódio 24 | Mundo 1-2 | x=2140.7
+Episódio 16 | Mundo 1-2 | x=1939.2
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 23 | Mundo 1-2 | x=1564.4
+Episódio 24 | Mundo 1-2 | x=1931.9
+Episódio 25 | Mundo 1-2 | x=1933.9
+Episódio 26 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=2152.1
+Episódio 25 | Mundo 1-2 | x=-208.0
+Episódio 16 | Mundo 1-2 | x=1100.4
+Episódio 19 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 202        |
+|    ep_rew_mean          | 107        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 7          |
+|    time_elapsed         | 810        |
+|    total_timesteps      | 17260656   |
+| train/                  |            |
+|    approx_kl            | 0.07653504 |
+|    clip_fraction        | 0.223      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.587     |
+|    explained_variance   | 0.843      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.22       |
+|    n_updates            | 34310      |
+|    policy_gradient_loss | -0.0319    |
+|    value_loss           | 0.624      |
+----------------------------------------
+Episódio 21 | Mundo 1-2 | x=2119.0
+Episódio 23 | Mundo 1-2 | x=2315.0
+Episódio 24 | Mundo 1-2 | x=1934.1
+Episódio 25 | Mundo 1-2 | x=662.3
+Episódio 26 | Mundo 1-2 | x=2074.1
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 18 | Mundo 1-2 | x=1840.6
+Episódio 19 | Mundo 1-2 | x=2076.3
+Episódio 24 | Mundo 1-2 | x=2334.9
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 22 | Mundo 1-2 | x=-208.0
+Episódio 17 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 22 | Mundo 1-2 | x=2148.9
+Episódio 25 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=737.9
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 21 | Mundo 1-2 | x=-208.0
+Episódio 23 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=1597.6
+Episódio 26 | Mundo 1-2 | x=-208.0
+Episódio 21 | Mundo 1-2 | x=1932.2
+Episódio 22 | Mundo 1-2 | x=647.7
+Episódio 23 | Mundo 1-2 | x=1911.1
+Episódio 24 | Mundo 1-2 | x=-208.0
+Episódio 18 | Mundo 1-2 | x=-208.0
+Episódio 22 | Mundo 1-2 | x=-208.0
+Episódio 23 | Mundo 1-2 | x=2178.5
+Episódio 18 | Mundo 1-2 | x=2323.1
+Episódio 24 | Mundo 1-2 | x=2073.3
+Episódio 28 | Mundo 1-2 | x=-208.0
+Episódio 18 | Mundo 1-2 | x=1461.6
+Episódio 28 | Mundo 1-2 | x=1529.4
+Episódio 19 | Mundo 1-2 | x=2072.8
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 200        |
+|    ep_rew_mean          | 106        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 8          |
+|    time_elapsed         | 926        |
+|    total_timesteps      | 17266800   |
+| train/                  |            |
+|    approx_kl            | 0.06639636 |
+|    clip_fraction        | 0.26       |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.626     |
+|    explained_variance   | 0.938      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0447    |
+|    n_updates            | 34320      |
+|    policy_gradient_loss | -0.0366    |
+|    value_loss           | 0.144      |
+----------------------------------------
+Episódio 25 | Mundo 1-2 | x=-208.0
+Episódio 26 | Mundo 1-2 | x=-208.0
+Episódio 24 | Mundo 1-2 | x=-208.0
+Episódio 21 | Mundo 1-2 | x=-208.0
+Episódio 29 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=2137.7
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 23 | Mundo 1-2 | x=-208.0
+Episódio 19 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 26 | Mundo 1-2 | x=-104.1
+Episódio 19 | Mundo 1-2 | x=1096.9
+Episódio 21 | Mundo 1-2 | x=417.0
+Episódio 29 | Mundo 1-2 | x=2074.3
+Episódio 22 | Mundo 1-2 | x=1940.2
+Episódio 23 | Mundo 1-2 | x=-208.0
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=910.6
+Episódio 28 | Mundo 1-2 | x=2184.6
+Episódio 26 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=1106.7
+Episódio 29 | Mundo 1-2 | x=2320.7
+Episódio 30 | Mundo 1-2 | x=2324.9
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 20 | Mundo 1-2 | x=-208.0
+Episódio 21 | Mundo 1-2 | x=1862.0
+Episódio 22 | Mundo 1-2 | x=1412.9
+Episódio 30 | Mundo 1-2 | x=1627.4
+Episódio 24 | Mundo 1-2 | x=830.1
+Episódio 31 | Mundo 1-2 | x=2170.8
+Episódio 23 | Mundo 1-2 | x=2148.6
+Episódio 28 | Mundo 1-2 | x=1443.4
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 22 | Mundo 1-2 | x=1105.9
+Episódio 24 | Mundo 1-2 | x=2184.1
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 210        |
+|    ep_rew_mean          | 111        |
+| time/                   |            |
+|    fps                  | 52         |
+|    iterations           | 9          |
+|    time_elapsed         | 1045       |
+|    total_timesteps      | 17272944   |
+| train/                  |            |
+|    approx_kl            | 0.05409688 |
+|    clip_fraction        | 0.228      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.658     |
+|    explained_variance   | 0.92       |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.102      |
+|    n_updates            | 34330      |
+|    policy_gradient_loss | -0.0306    |
+|    value_loss           | 0.292      |
+----------------------------------------
+Episódio 29 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=-208.0
+Episódio 26 | Mundo 1-2 | x=1844.6
+Episódio 24 | Mundo 1-2 | x=-208.0
+Episódio 31 | Mundo 1-2 | x=2185.2
+Episódio 33 | Mundo 1-2 | x=1937.1
+Episódio 34 | Mundo 1-2 | x=1896.5
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=473.9
+Episódio 32 | Mundo 1-2 | x=1557.8
+Episódio 33 | Mundo 1-2 | x=1567.0
+Episódio 34 | Mundo 1-2 | x=2074.7
+Episódio 23 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 31 | Mundo 1-2 | x=2090.1
+Episódio 27 | Mundo 1-2 | x=1933.5
+Episódio 28 | Mundo 1-2 | x=2081.0
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 28 | Mundo 1-2 | x=2071.2
+Episódio 21 | Mundo 1-2 | x=-208.0
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 24 | Mundo 1-2 | x=1403.8
+Episódio 26 | Mundo 1-2 | x=1844.8
+Episódio 29 | Mundo 1-2 | x=-208.0
+Episódio 36 | Mundo 1-2 | x=2081.5
+Episódio 29 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=1862.7
+Episódio 26 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 36 | Mundo 1-2 | x=2108.8
+Episódio 26 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=910.8
+Episódio 38 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 195        |
+|    ep_rew_mean          | 96.7       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 10         |
+|    time_elapsed         | 1155       |
+|    total_timesteps      | 17279088   |
+| train/                  |            |
+|    approx_kl            | 0.07110014 |
+|    clip_fraction        | 0.239      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.652     |
+|    explained_variance   | 0.889      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.135      |
+|    n_updates            | 34340      |
+|    policy_gradient_loss | -0.0355    |
+|    value_loss           | 0.439      |
+----------------------------------------
+Episódio 33 | Mundo 1-2 | x=516.4
+Episódio 28 | Mundo 1-2 | x=2317.0
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 22 | Mundo 1-2 | x=1910.3
+Episódio 23 | Mundo 1-2 | x=2316.5
+Episódio 31 | Mundo 1-2 | x=1935.4
+Episódio 32 | Mundo 1-2 | x=590.5
+Episódio 29 | Mundo 1-2 | x=-208.0
+Episódio 24 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 26 | Mundo 1-2 | x=1930.5
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 28 | Mundo 1-2 | x=-208.0
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=2311.0
+Episódio 38 | Mundo 1-2 | x=-208.0
+Episódio 33 | Mundo 1-2 | x=-208.0
+Episódio 25 | Mundo 1-2 | x=1260.4
+Episódio 39 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=-208.0
+Episódio 28 | Mundo 1-2 | x=1937.8
+Episódio 29 | Mundo 1-2 | x=2325.1
+Episódio 31 | Mundo 1-2 | x=1945.3
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 31 | Mundo 1-2 | x=589.2
+Episódio 40 | Mundo 1-2 | x=1861.5
+Episódio 41 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 26 | Mundo 1-2 | x=2077.2
+Episódio 39 | Mundo 1-2 | x=1161.8
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 27 | Mundo 1-2 | x=-208.0
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 28 | Mundo 1-2 | x=2311.7
+Episódio 29 | Mundo 1-2 | x=2411.3
+Episódio 30 | Mundo 1-2 | x=2311.9
+Episódio 28 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 193        |
+|    ep_rew_mean          | 93.9       |
+| time/                   |            |
+|    fps                  | 52         |
+|    iterations           | 11         |
+|    time_elapsed         | 1277       |
+|    total_timesteps      | 17285232   |
+| train/                  |            |
+|    approx_kl            | 0.08508516 |
+|    clip_fraction        | 0.227      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.597     |
+|    explained_variance   | 0.837      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.115      |
+|    n_updates            | 34350      |
+|    policy_gradient_loss | -0.0273    |
+|    value_loss           | 0.624      |
+----------------------------------------
+Episódio 33 | Mundo 1-2 | x=2079.7
+Episódio 31 | Mundo 1-2 | x=-208.0
+Episódio 31 | Mundo 1-2 | x=-208.0
+Episódio 29 | Mundo 1-2 | x=-208.0
+Episódio 40 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=-37.6
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 31 | Mundo 1-2 | x=303.2
+Episódio 28 | Mundo 1-2 | x=880.3
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=2083.6
+Episódio 42 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=1280.4
+Episódio 29 | Mundo 1-2 | x=1597.8
+Episódio 33 | Mundo 1-2 | x=470.3
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 29 | Mundo 1-2 | x=2315.7
+Episódio 34 | Mundo 1-2 | x=2125.8
+Episódio 37 | Mundo 1-2 | x=2378.2
+Episódio 32 | Mundo 1-2 | x=2317.4
+Episódio 30 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=830.1
+Episódio 38 | Mundo 1-2 | x=2082.4
+Episódio 33 | Mundo 1-2 | x=-208.0
+Episódio 31 | Mundo 1-2 | x=-208.0
+Episódio 30 | Mundo 1-2 | x=1937.2
+Episódio 31 | Mundo 1-2 | x=-208.0
+Episódio 41 | Mundo 1-2 | x=1933.6
+Episódio 42 | Mundo 1-2 | x=1928.9
+Episódio 43 | Mundo 1-2 | x=-208.0
+Episódio 36 | Mundo 1-2 | x=1609.5
+Episódio 32 | Mundo 1-2 | x=2078.2
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 39 | Mundo 1-2 | x=534.1
+Episódio 40 | Mundo 1-2 | x=-208.0
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=-208.0
+Episódio 33 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 182         |
+|    ep_rew_mean          | 85.9        |
+| time/                   |             |
+|    fps                  | 52          |
+|    iterations           | 12          |
+|    time_elapsed         | 1397        |
+|    total_timesteps      | 17291376    |
+| train/                  |             |
+|    approx_kl            | 0.072419725 |
+|    clip_fraction        | 0.24        |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.656      |
+|    explained_variance   | 0.884       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0683      |
+|    n_updates            | 34360       |
+|    policy_gradient_loss | -0.0289     |
+|    value_loss           | 0.469       |
+-----------------------------------------
+Episódio 31 | Mundo 1-2 | x=507.1
+Episódio 37 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=-208.0
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=2072.7
+Episódio 41 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=2078.2
+Episódio 33 | Mundo 1-2 | x=-208.0
+Episódio 38 | Mundo 1-2 | x=1940.2
+Episódio 39 | Mundo 1-2 | x=874.4
+Episódio 40 | Mundo 1-2 | x=-208.0
+Episódio 38 | Mundo 1-2 | x=1498.4
+Episódio 32 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 38 | Mundo 1-2 | x=1931.6
+Episódio 39 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=2080.9
+Episódio 39 | Mundo 1-2 | x=-208.0
+Episódio 33 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 33 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 193        |
+|    ep_rew_mean          | 95.2       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 13         |
+|    time_elapsed         | 1490       |
+|    total_timesteps      | 17297520   |
+| train/                  |            |
+|    approx_kl            | 0.06810259 |
+|    clip_fraction        | 0.238      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.621     |
+|    explained_variance   | 0.901      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.196      |
+|    n_updates            | 34370      |
+|    policy_gradient_loss | -0.0353    |
+|    value_loss           | 0.388      |
+----------------------------------------
+Episódio 41 | Mundo 1-2 | x=653.9
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=2325.2
+Episódio 42 | Mundo 1-2 | x=-84.3
+Episódio 33 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 42 | Mundo 1-2 | x=2077.2
+Episódio 40 | Mundo 1-2 | x=2176.3
+Episódio 34 | Mundo 1-2 | x=-208.0
+Episódio 41 | Mundo 1-2 | x=2179.5
+Episódio 40 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=879.6
+Episódio 48 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=1326.1
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=2319.2
+Episódio 36 | Mundo 1-2 | x=2118.5
+Episódio 42 | Mundo 1-2 | x=2075.4
+Episódio 37 | Mundo 1-2 | x=1844.3
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=2315.3
+Episódio 44 | Mundo 1-2 | x=550.1
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 34 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=-208.0
+Episódio 36 | Mundo 1-2 | x=2151.4
+Episódio 38 | Mundo 1-2 | x=2095.3
+Episódio 43 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=702.1
+Episódio 41 | Mundo 1-2 | x=2321.5
+Episódio 39 | Mundo 1-2 | x=974.1
+Episódio 49 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 197         |
+|    ep_rew_mean          | 100         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 14          |
+|    time_elapsed         | 1607        |
+|    total_timesteps      | 17303664    |
+| train/                  |             |
+|    approx_kl            | 0.079520874 |
+|    clip_fraction        | 0.234       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.575      |
+|    explained_variance   | 0.856       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0839      |
+|    n_updates            | 34380       |
+|    policy_gradient_loss | -0.0334     |
+|    value_loss           | 0.363       |
+-----------------------------------------
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=1937.6
+Episódio 48 | Mundo 1-2 | x=2113.4
+Episódio 38 | Mundo 1-2 | x=652.5
+Episódio 39 | Mundo 1-2 | x=-208.0
+Episódio 42 | Mundo 1-2 | x=2080.9
+Episódio 49 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=2368.1
+Episódio 37 | Mundo 1-2 | x=-208.0
+Episódio 40 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=-208.0
+Episódio 35 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=2077.6
+Episódio 46 | Mundo 1-2 | x=2325.2
+Episódio 40 | Mundo 1-2 | x=1463.2
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=2085.3
+Episódio 46 | Mundo 1-2 | x=-208.0
+Episódio 41 | Mundo 1-2 | x=2099.8
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 48 | Mundo 1-2 | x=-208.0
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 42 | Mundo 1-2 | x=317.3
+Episódio 41 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=308.8
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 38 | Mundo 1-2 | x=1934.8
+Episódio 39 | Mundo 1-2 | x=1934.9
+Episódio 40 | Mundo 1-2 | x=2323.9
+Episódio 38 | Mundo 1-2 | x=1937.8
+Episódio 39 | Mundo 1-2 | x=1838.8
+Episódio 49 | Mundo 1-2 | x=-208.0
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 212       |
+|    ep_rew_mean          | 109       |
+| time/                   |           |
+|    fps                  | 53        |
+|    iterations           | 15        |
+|    time_elapsed         | 1729      |
+|    total_timesteps      | 17309808  |
+| train/                  |           |
+|    approx_kl            | 0.0619195 |
+|    clip_fraction        | 0.227     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.613    |
+|    explained_variance   | 0.908     |
+|    learning_rate        | 0.0001    |
+|    loss                 | -0.00741  |
+|    n_updates            | 34390     |
+|    policy_gradient_loss | -0.0364   |
+|    value_loss           | 0.272     |
+---------------------------------------
+Episódio 36 | Mundo 1-2 | x=-208.0
+Episódio 37 | Mundo 1-2 | x=1307.8
+Episódio 38 | Mundo 1-2 | x=702.1
+Episódio 41 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=2086.4
+Episódio 51 | Mundo 1-2 | x=1859.2
+Episódio 52 | Mundo 1-2 | x=-208.0
+Episódio 40 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=1936.1
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 39 | Mundo 1-2 | x=-208.0
+Episódio 51 | Mundo 1-2 | x=-208.0
+Episódio 50 | Mundo 1-2 | x=2169.2
+Episódio 37 | Mundo 1-2 | x=-141.8
+Episódio 51 | Mundo 1-2 | x=-208.0
+Episódio 38 | Mundo 1-2 | x=2173.0
+Episódio 48 | Mundo 1-2 | x=2075.1
+Episódio 39 | Mundo 1-2 | x=2323.2
+Episódio 48 | Mundo 1-2 | x=-208.0
+Episódio 42 | Mundo 1-2 | x=-208.0
+Episódio 40 | Mundo 1-2 | x=2083.4
+Episódio 49 | Mundo 1-2 | x=-208.0
+Episódio 48 | Mundo 1-2 | x=-80.7
+Episódio 42 | Mundo 1-2 | x=520.6
+Episódio 41 | Mundo 1-2 | x=1939.2
+Episódio 42 | Mundo 1-2 | x=-208.0
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 41 | Mundo 1-2 | x=1942.0
+Episódio 42 | Mundo 1-2 | x=1471.0
+Episódio 45 | Mundo 1-2 | x=-208.0
+Episódio 40 | Mundo 1-2 | x=2134.6
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 203       |
+|    ep_rew_mean          | 105       |
+| time/                   |           |
+|    fps                  | 53        |
+|    iterations           | 16        |
+|    time_elapsed         | 1826      |
+|    total_timesteps      | 17315952  |
+| train/                  |           |
+|    approx_kl            | 0.0708502 |
+|    clip_fraction        | 0.232     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.64     |
+|    explained_variance   | 0.902     |
+|    learning_rate        | 0.0001    |
+|    loss                 | -0.0328   |
+|    n_updates            | 34400     |
+|    policy_gradient_loss | -0.0341   |
+|    value_loss           | 0.422     |
+---------------------------------------
+Episódio 49 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=2083.2
+Episódio 54 | Mundo 1-2 | x=2116.3
+Episódio 41 | Mundo 1-2 | x=2148.7
+Episódio 52 | Mundo 1-2 | x=-208.0
+Episódio 52 | Mundo 1-2 | x=2087.5
+Episódio 53 | Mundo 1-2 | x=2317.5
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=2317.0
+Episódio 43 | Mundo 1-2 | x=737.9
+Episódio 43 | Mundo 1-2 | x=1309.9
+Episódio 44 | Mundo 1-2 | x=2085.0
+Episódio 55 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 42 | Mundo 1-2 | x=-208.0
+Episódio 43 | Mundo 1-2 | x=2074.6
+Episódio 50 | Mundo 1-2 | x=102.6
+Episódio 54 | Mundo 1-2 | x=1454.8
+Episódio 49 | Mundo 1-2 | x=-148.0
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=167.3
+Episódio 53 | Mundo 1-2 | x=2318.0
+Episódio 45 | Mundo 1-2 | x=-208.0
+Episódio 44 | Mundo 1-2 | x=-208.0
+Episódio 54 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=1932.1
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 51 | Mundo 1-2 | x=-208.0
+Episódio 51 | Mundo 1-2 | x=1526.7
+Episódio 52 | Mundo 1-2 | x=2323.2
+Episódio 56 | Mundo 1-2 | x=1930.5
+Episódio 57 | Mundo 1-2 | x=2373.1
+Episódio 55 | Mundo 1-2 | x=-208.0
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=814.1
+Episódio 53 | Mundo 1-2 | x=2082.0
+Episódio 58 | Mundo 1-2 | x=2074.6
+Episódio 55 | Mundo 1-2 | x=913.0
+Episódio 56 | Mundo 1-2 | x=-208.0
+Episódio 45 | Mundo 1-2 | x=2074.2
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 193        |
+|    ep_rew_mean          | 98.6       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 17         |
+|    time_elapsed         | 1952       |
+|    total_timesteps      | 17322096   |
+| train/                  |            |
+|    approx_kl            | 0.06338076 |
+|    clip_fraction        | 0.227      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.622     |
+|    explained_variance   | 0.883      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.00506    |
+|    n_updates            | 34410      |
+|    policy_gradient_loss | -0.033     |
+|    value_loss           | 0.309      |
+----------------------------------------
+Episódio 45 | Mundo 1-2 | x=-166.5
+Episódio 54 | Mundo 1-2 | x=2072.5
+Episódio 48 | Mundo 1-2 | x=1438.3
+Episódio 45 | Mundo 1-2 | x=2314.0
+Episódio 45 | Mundo 1-2 | x=2109.5
+Episódio 59 | Mundo 1-2 | x=2314.5
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=-208.0
+Episódio 56 | Mundo 1-2 | x=-208.0
+Episódio 51 | Mundo 1-2 | x=-208.0
+Episódio 52 | Mundo 1-2 | x=304.1
+Episódio 49 | Mundo 1-2 | x=1862.3
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 53 | Mundo 1-2 | x=2083.0
+Episódio 52 | Mundo 1-2 | x=2172.7
+Episódio 46 | Mundo 1-2 | x=-176.0
+Episódio 55 | Mundo 1-2 | x=2109.3
+Episódio 46 | Mundo 1-2 | x=-208.0
+Episódio 60 | Mundo 1-2 | x=2177.7
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 54 | Mundo 1-2 | x=-208.0
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 56 | Mundo 1-2 | x=-208.0
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 57 | Mundo 1-2 | x=-34.5
+Episódio 51 | Mundo 1-2 | x=1939.5
+Episódio 52 | Mundo 1-2 | x=-208.0
+Episódio 46 | Mundo 1-2 | x=-208.0
+Episódio 48 | Mundo 1-2 | x=1228.8
+Episódio 58 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=2168.1
+Episódio 48 | Mundo 1-2 | x=-208.0
+Episódio 47 | Mundo 1-2 | x=-208.0
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 55 | Mundo 1-2 | x=-208.0
+Episódio 48 | Mundo 1-2 | x=309.8
+Episódio 54 | Mundo 1-2 | x=1129.2
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 176         |
+|    ep_rew_mean          | 88.6        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 18          |
+|    time_elapsed         | 2076        |
+|    total_timesteps      | 17328240    |
+| train/                  |             |
+|    approx_kl            | 0.053882185 |
+|    clip_fraction        | 0.238       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.677      |
+|    explained_variance   | 0.881       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0607      |
+|    n_updates            | 34420       |
+|    policy_gradient_loss | -0.0325     |
+|    value_loss           | 0.579       |
+-----------------------------------------
+Episódio 58 | Mundo 1-2 | x=-208.0
+Episódio 48 | Mundo 1-2 | x=-208.0
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 49 | Mundo 1-2 | x=-208.0
+Episódio 49 | Mundo 1-2 | x=-208.0
+Episódio 49 | Mundo 1-2 | x=-208.0
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 58 | Mundo 1-2 | x=2100.8
+Episódio 47 | Mundo 1-2 | x=2085.1
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 55 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=2085.3
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 48 | Mundo 1-2 | x=2079.7
+Episódio 56 | Mundo 1-2 | x=2078.2
+Episódio 50 | Mundo 1-2 | x=2083.9
+Episódio 64 | Mundo 1-2 | x=1858.2
+Episódio 49 | Mundo 1-2 | x=471.9
+Episódio 65 | Mundo 1-2 | x=1623.5
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 60 | Mundo 1-2 | x=2077.9
+Episódio 49 | Mundo 1-2 | x=1939.1
+Episódio 50 | Mundo 1-2 | x=2179.8
+Episódio 50 | Mundo 1-2 | x=-208.0
+Episódio 57 | Mundo 1-2 | x=511.9
+Episódio 66 | Mundo 1-2 | x=2073.1
+Episódio 51 | Mundo 1-2 | x=-208.0
+Episódio 54 | Mundo 1-2 | x=2116.6
+Episódio 51 | Mundo 1-2 | x=-9.5
+Episódio 52 | Mundo 1-2 | x=1109.6
+Episódio 51 | Mundo 1-2 | x=2083.3
+Episódio 60 | Mundo 1-2 | x=2321.5
+Episódio 61 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 181        |
+|    ep_rew_mean          | 92.5       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 19         |
+|    time_elapsed         | 2183       |
+|    total_timesteps      | 17334384   |
+| train/                  |            |
+|    approx_kl            | 0.07250406 |
+|    clip_fraction        | 0.238      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.622     |
+|    explained_variance   | 0.888      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0673     |
+|    n_updates            | 34430      |
+|    policy_gradient_loss | -0.0342    |
+|    value_loss           | 0.431      |
+----------------------------------------
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 55 | Mundo 1-2 | x=1858.2
+Episódio 52 | Mundo 1-2 | x=737.9
+Episódio 58 | Mundo 1-2 | x=-208.0
+Episódio 56 | Mundo 1-2 | x=1157.8
+Episódio 56 | Mundo 1-2 | x=2079.5
+Episódio 61 | Mundo 1-2 | x=2079.6
+Episódio 50 | Mundo 1-2 | x=2083.1
+Episódio 60 | Mundo 1-2 | x=-208.0
+Episódio 57 | Mundo 1-2 | x=1935.7
+Episódio 58 | Mundo 1-2 | x=2316.8
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 53 | Mundo 1-2 | x=1776.8
+Episódio 62 | Mundo 1-2 | x=2078.5
+Episódio 51 | Mundo 1-2 | x=455.2
+Episódio 54 | Mundo 1-2 | x=-208.0
+Episódio 52 | Mundo 1-2 | x=-208.0
+Episódio 59 | Mundo 1-2 | x=1937.0
+Episódio 60 | Mundo 1-2 | x=1721.7
+Episódio 51 | Mundo 1-2 | x=-208.0
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 61 | Mundo 1-2 | x=2080.6
+Episódio 63 | Mundo 1-2 | x=301.0
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 62 | Mundo 1-2 | x=2092.2
+Episódio 52 | Mundo 1-2 | x=2077.8
+Episódio 54 | Mundo 1-2 | x=-208.0
+Episódio 55 | Mundo 1-2 | x=-208.0
+Episódio 52 | Mundo 1-2 | x=-208.0
+Episódio 61 | Mundo 1-2 | x=2072.3
+Episódio 63 | Mundo 1-2 | x=2311.6
+Episódio 55 | Mundo 1-2 | x=-208.0
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 58 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 178         |
+|    ep_rew_mean          | 91.1        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 20          |
+|    time_elapsed         | 2302        |
+|    total_timesteps      | 17340528    |
+| train/                  |             |
+|    approx_kl            | 0.066343755 |
+|    clip_fraction        | 0.217       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.614      |
+|    explained_variance   | 0.906       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.00313    |
+|    n_updates            | 34440       |
+|    policy_gradient_loss | -0.0362     |
+|    value_loss           | 0.293       |
+-----------------------------------------
+Episódio 69 | Mundo 1-2 | x=303.1
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 64 | Mundo 1-2 | x=1772.2
+Episódio 64 | Mundo 1-2 | x=1100.7
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 60 | Mundo 1-2 | x=1936.0
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=-208.0
+Episódio 56 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=1202.7
+Episódio 64 | Mundo 1-2 | x=-176.0
+Episódio 56 | Mundo 1-2 | x=-208.0
+Episódio 53 | Mundo 1-2 | x=-208.0
+Episódio 65 | Mundo 1-2 | x=2075.0
+Episódio 70 | Mundo 1-2 | x=2076.6
+Episódio 54 | Mundo 1-2 | x=2083.4
+Episódio 64 | Mundo 1-2 | x=2123.6
+Episódio 66 | Mundo 1-2 | x=-208.0
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 54 | Mundo 1-2 | x=-208.0
+Episódio 66 | Mundo 1-2 | x=-208.0
+Episódio 55 | Mundo 1-2 | x=1926.6
+Episódio 56 | Mundo 1-2 | x=2085.8
+Episódio 71 | Mundo 1-2 | x=1112.8
+Episódio 65 | Mundo 1-2 | x=2108.1
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 55 | Mundo 1-2 | x=1776.2
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 56 | Mundo 1-2 | x=2075.6
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 66 | Mundo 1-2 | x=2319.1
+Episódio 72 | Mundo 1-2 | x=2181.2
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 54 | Mundo 1-2 | x=1895.1
+Episódio 55 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 191         |
+|    ep_rew_mean          | 100         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 21          |
+|    time_elapsed         | 2424        |
+|    total_timesteps      | 17346672    |
+| train/                  |             |
+|    approx_kl            | 0.064836405 |
+|    clip_fraction        | 0.244       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.631      |
+|    explained_variance   | 0.894       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0336     |
+|    n_updates            | 34450       |
+|    policy_gradient_loss | -0.0335     |
+|    value_loss           | 0.399       |
+-----------------------------------------
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=1866.0
+Episódio 56 | Mundo 1-2 | x=301.7
+Episódio 60 | Mundo 1-2 | x=-208.0
+Episódio 74 | Mundo 1-2 | x=2074.6
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=1930.8
+Episódio 68 | Mundo 1-2 | x=302.3
+Episódio 75 | Mundo 1-2 | x=1936.4
+Episódio 76 | Mundo 1-2 | x=2318.3
+Episódio 58 | Mundo 1-2 | x=830.1
+Episódio 66 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 58 | Mundo 1-2 | x=2076.2
+Episódio 77 | Mundo 1-2 | x=2178.4
+Episódio 57 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=2077.6
+Episódio 78 | Mundo 1-2 | x=520.5
+Episódio 69 | Mundo 1-2 | x=2078.4
+Episódio 58 | Mundo 1-2 | x=1776.2
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 58 | Mundo 1-2 | x=2070.6
+Episódio 64 | Mundo 1-2 | x=1539.6
+Episódio 70 | Mundo 1-2 | x=603.9
+Episódio 59 | Mundo 1-2 | x=702.1
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 60 | Mundo 1-2 | x=-208.0
+Episódio 68 | Mundo 1-2 | x=2149.6
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=2311.0
+Episódio 59 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=1820.3
+Episódio 60 | Mundo 1-2 | x=-208.0
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 71 | Mundo 1-2 | x=830.1
+Episódio 69 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 179        |
+|    ep_rew_mean          | 90.8       |
+| time/                   |            |
+|    fps                  | 52         |
+|    iterations           | 22         |
+|    time_elapsed         | 2550       |
+|    total_timesteps      | 17352816   |
+| train/                  |            |
+|    approx_kl            | 0.07804508 |
+|    clip_fraction        | 0.228      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.626     |
+|    explained_variance   | 0.884      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.011     |
+|    n_updates            | 34460      |
+|    policy_gradient_loss | -0.0346    |
+|    value_loss           | 0.329      |
+----------------------------------------
+Episódio 58 | Mundo 1-2 | x=1719.1
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 60 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=2079.3
+Episódio 62 | Mundo 1-2 | x=2313.2
+Episódio 59 | Mundo 1-2 | x=2178.5
+Episódio 60 | Mundo 1-2 | x=1706.8
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=-208.0
+Episódio 70 | Mundo 1-2 | x=-208.0
+Episódio 70 | Mundo 1-2 | x=-208.0
+Episódio 60 | Mundo 1-2 | x=2314.9
+Episódio 66 | Mundo 1-2 | x=1504.1
+Episódio 73 | Mundo 1-2 | x=2081.1
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 82 | Mundo 1-2 | x=2076.1
+Episódio 61 | Mundo 1-2 | x=2314.4
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 83 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=2110.0
+Episódio 61 | Mundo 1-2 | x=-208.0
+Episódio 74 | Mundo 1-2 | x=1862.6
+Episódio 75 | Mundo 1-2 | x=-208.0
+Episódio 62 | Mundo 1-2 | x=784.0
+Episódio 63 | Mundo 1-2 | x=2075.5
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=1811.0
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 70 | Mundo 1-2 | x=2318.1
+Episódio 64 | Mundo 1-2 | x=-208.0
+Episódio 62 | Mundo 1-2 | x=-208.0
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=-176.0
+Episódio 64 | Mundo 1-2 | x=2310.6
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 176        |
+|    ep_rew_mean          | 88.5       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 23         |
+|    time_elapsed         | 2663       |
+|    total_timesteps      | 17358960   |
+| train/                  |            |
+|    approx_kl            | 0.06865335 |
+|    clip_fraction        | 0.241      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.672     |
+|    explained_variance   | 0.91       |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0213    |
+|    n_updates            | 34470      |
+|    policy_gradient_loss | -0.0302    |
+|    value_loss           | 0.325      |
+----------------------------------------
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=-208.0
+Episódio 85 | Mundo 1-2 | x=2084.7
+Episódio 62 | Mundo 1-2 | x=2124.0
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=2118.0
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 63 | Mundo 1-2 | x=2082.7
+Episódio 70 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 77 | Mundo 1-2 | x=884.4
+Episódio 72 | Mundo 1-2 | x=301.3
+Episódio 63 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 64 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 64 | Mundo 1-2 | x=1532.0
+Episódio 66 | Mundo 1-2 | x=-208.0
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 64 | Mundo 1-2 | x=1862.3
+Episódio 65 | Mundo 1-2 | x=299.9
+Episódio 74 | Mundo 1-2 | x=1414.0
+Episódio 66 | Mundo 1-2 | x=2316.0
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=1799.5
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 171        |
+|    ep_rew_mean          | 86.9       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 24         |
+|    time_elapsed         | 2775       |
+|    total_timesteps      | 17365104   |
+| train/                  |            |
+|    approx_kl            | 0.07029815 |
+|    clip_fraction        | 0.24       |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.649     |
+|    explained_variance   | 0.867      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0813     |
+|    n_updates            | 34480      |
+|    policy_gradient_loss | -0.033     |
+|    value_loss           | 0.524      |
+----------------------------------------
+Episódio 74 | Mundo 1-2 | x=1937.1
+Episódio 75 | Mundo 1-2 | x=2072.8
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 66 | Mundo 1-2 | x=658.3
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 64 | Mundo 1-2 | x=-208.0
+Episódio 65 | Mundo 1-2 | x=-208.0
+Episódio 75 | Mundo 1-2 | x=2111.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=2076.9
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 68 | Mundo 1-2 | x=308.4
+Episódio 66 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=2097.2
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=2070.3
+Episódio 70 | Mundo 1-2 | x=137.4
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=-208.0
+Episódio 74 | Mundo 1-2 | x=1100.4
+Episódio 65 | Mundo 1-2 | x=299.0
+Episódio 66 | Mundo 1-2 | x=2078.2
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 66 | Mundo 1-2 | x=-208.0
+Episódio 71 | Mundo 1-2 | x=2084.4
+Episódio 68 | Mundo 1-2 | x=1130.5
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 187        |
+|    ep_rew_mean          | 96.2       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 25         |
+|    time_elapsed         | 2890       |
+|    total_timesteps      | 17371248   |
+| train/                  |            |
+|    approx_kl            | 0.07804261 |
+|    clip_fraction        | 0.228      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.598     |
+|    explained_variance   | 0.86       |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0515     |
+|    n_updates            | 34490      |
+|    policy_gradient_loss | -0.0314    |
+|    value_loss           | 0.401      |
+----------------------------------------
+Episódio 67 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=1935.1
+Episódio 74 | Mundo 1-2 | x=2182.8
+Episódio 75 | Mundo 1-2 | x=1934.0
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 89 | Mundo 1-2 | x=-208.0
+Episódio 75 | Mundo 1-2 | x=-208.0
+Episódio 70 | Mundo 1-2 | x=-208.0
+Episódio 67 | Mundo 1-2 | x=2177.4
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 68 | Mundo 1-2 | x=2080.8
+Episódio 68 | Mundo 1-2 | x=-208.0
+Episódio 69 | Mundo 1-2 | x=-208.0
+Episódio 78 | Mundo 1-2 | x=2088.0
+Episódio 69 | Mundo 1-2 | x=1403.0
+Episódio 69 | Mundo 1-2 | x=702.1
+Episódio 70 | Mundo 1-2 | x=2147.6
+Episódio 79 | Mundo 1-2 | x=-208.0
+Episódio 78 | Mundo 1-2 | x=2139.6
+Episódio 70 | Mundo 1-2 | x=1857.0
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 70 | Mundo 1-2 | x=1941.1
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=1931.2
+Episódio 77 | Mundo 1-2 | x=1940.6
+Episódio 80 | Mundo 1-2 | x=2319.4
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 76 | Mundo 1-2 | x=587.0
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=2324.7
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 198         |
+|    ep_rew_mean          | 103         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 26          |
+|    time_elapsed         | 2994        |
+|    total_timesteps      | 17377392    |
+| train/                  |             |
+|    approx_kl            | 0.077277325 |
+|    clip_fraction        | 0.236       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.65       |
+|    explained_variance   | 0.85        |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0388      |
+|    n_updates            | 34500       |
+|    policy_gradient_loss | -0.0298     |
+|    value_loss           | 0.465       |
+-----------------------------------------
+Episódio 71 | Mundo 1-2 | x=2070.7
+Episódio 70 | Mundo 1-2 | x=2075.0
+Episódio 82 | Mundo 1-2 | x=2310.4
+Episódio 81 | Mundo 1-2 | x=2314.4
+Episódio 72 | Mundo 1-2 | x=2082.8
+Episódio 91 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=2311.6
+Episódio 83 | Mundo 1-2 | x=506.7
+Episódio 82 | Mundo 1-2 | x=2317.5
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 71 | Mundo 1-2 | x=-208.0
+Episódio 74 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=2122.1
+Episódio 81 | Mundo 1-2 | x=2105.8
+Episódio 75 | Mundo 1-2 | x=2121.9
+Episódio 83 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=737.9
+Episódio 79 | Mundo 1-2 | x=-208.0
+Episódio 78 | Mundo 1-2 | x=2073.9
+Episódio 74 | Mundo 1-2 | x=-208.0
+Episódio 72 | Mundo 1-2 | x=2182.0
+Episódio 76 | Mundo 1-2 | x=596.4
+Episódio 82 | Mundo 1-2 | x=2106.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=776.1
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 83 | Mundo 1-2 | x=1404.0
+Episódio 84 | Mundo 1-2 | x=1931.2
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=-208.0
+Episódio 74 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=1814.1
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 199        |
+|    ep_rew_mean          | 98.5       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 27         |
+|    time_elapsed         | 3117       |
+|    total_timesteps      | 17383536   |
+| train/                  |            |
+|    approx_kl            | 0.06760692 |
+|    clip_fraction        | 0.257      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.692     |
+|    explained_variance   | 0.905      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0514     |
+|    n_updates            | 34510      |
+|    policy_gradient_loss | -0.0365    |
+|    value_loss           | 0.338      |
+----------------------------------------
+Episódio 75 | Mundo 1-2 | x=1827.6
+Episódio 72 | Mundo 1-2 | x=-208.0
+Episódio 85 | Mundo 1-2 | x=2323.5
+Episódio 74 | Mundo 1-2 | x=1850.1
+Episódio 75 | Mundo 1-2 | x=1933.0
+Episódio 76 | Mundo 1-2 | x=-176.0
+Episódio 93 | Mundo 1-2 | x=2079.7
+Episódio 80 | Mundo 1-2 | x=-208.0
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=1398.1
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=55.4
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=1461.4
+Episódio 87 | Mundo 1-2 | x=358.4
+Episódio 74 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=1107.9
+Episódio 82 | Mundo 1-2 | x=990.1
+Episódio 73 | Mundo 1-2 | x=-208.0
+Episódio 89 | Mundo 1-2 | x=-208.0
+Episódio 95 | Mundo 1-2 | x=-208.0
+Episódio 75 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=554.9
+Episódio 83 | Mundo 1-2 | x=1789.2
+Episódio 89 | Mundo 1-2 | x=-208.0
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 77 | Mundo 1-2 | x=2085.6
+Episódio 75 | Mundo 1-2 | x=2314.7
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=2138.5
+Episódio 74 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=-208.0
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 82 | Mundo 1-2 | x=2127.7
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 183         |
+|    ep_rew_mean          | 89.2        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 28          |
+|    time_elapsed         | 3234        |
+|    total_timesteps      | 17389680    |
+| train/                  |             |
+|    approx_kl            | 0.081284635 |
+|    clip_fraction        | 0.239       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.686      |
+|    explained_variance   | 0.881       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.224       |
+|    n_updates            | 34520       |
+|    policy_gradient_loss | -0.0318     |
+|    value_loss           | 0.546       |
+-----------------------------------------
+Episódio 96 | Mundo 1-2 | x=-208.0
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=1716.9
+Episódio 83 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=2323.0
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=1572.1
+Episódio 91 | Mundo 1-2 | x=-208.0
+Episódio 89 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=1846.9
+Episódio 80 | Mundo 1-2 | x=2088.2
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 93 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=539.2
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=2081.2
+Episódio 97 | Mundo 1-2 | x=1856.0
+Episódio 98 | Mundo 1-2 | x=2177.4
+Episódio 99 | Mundo 1-2 | x=2323.2
+Episódio 75 | Mundo 1-2 | x=-208.0
+Episódio 82 | Mundo 1-2 | x=-208.0
+Episódio 100 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=299.6
+Episódio 92 | Mundo 1-2 | x=-208.0
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=990.1
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 77 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=247.1
+Episódio 90 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 168        |
+|    ep_rew_mean          | 83         |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 29         |
+|    time_elapsed         | 3335       |
+|    total_timesteps      | 17395824   |
+| train/                  |            |
+|    approx_kl            | 0.06333756 |
+|    clip_fraction        | 0.237      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.608     |
+|    explained_variance   | 0.839      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.378      |
+|    n_updates            | 34530      |
+|    policy_gradient_loss | -0.0273    |
+|    value_loss           | 0.574      |
+----------------------------------------
+Episódio 82 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=1937.3
+Episódio 95 | Mundo 1-2 | x=-176.0
+Episódio 85 | Mundo 1-2 | x=308.4
+Episódio 96 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=1931.6
+Episódio 89 | Mundo 1-2 | x=2072.4
+Episódio 79 | Mundo 1-2 | x=1713.4
+Episódio 78 | Mundo 1-2 | x=2320.2
+Episódio 76 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=-208.0
+Episódio 80 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=1896.1
+Episódio 87 | Mundo 1-2 | x=-82.1
+Episódio 83 | Mundo 1-2 | x=-208.0
+Episódio 101 | Mundo 1-2 | x=2325.1
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 79 | Mundo 1-2 | x=-208.0
+Episódio 93 | Mundo 1-2 | x=2319.6
+Episódio 90 | Mundo 1-2 | x=-208.0
+Episódio 102 | Mundo 1-2 | x=1445.2
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=2321.0
+Episódio 80 | Mundo 1-2 | x=-208.0
+Episódio 83 | Mundo 1-2 | x=1936.5
+Episódio 97 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=1098.2
+Episódio 95 | Mundo 1-2 | x=2084.5
+Episódio 82 | Mundo 1-2 | x=2180.5
+Episódio 84 | Mundo 1-2 | x=-208.0
+Episódio 83 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=1933.3
+Episódio 85 | Mundo 1-2 | x=2083.2
+Episódio 103 | Mundo 1-2 | x=1413.4
+Episódio 96 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=2077.5
+Episódio 77 | Mundo 1-2 | x=1932.3
+Episódio 78 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 176        |
+|    ep_rew_mean          | 91.3       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 30         |
+|    time_elapsed         | 3460       |
+|    total_timesteps      | 17401968   |
+| train/                  |            |
+|    approx_kl            | 0.06553522 |
+|    clip_fraction        | 0.24       |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.636     |
+|    explained_variance   | 0.92       |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0233    |
+|    n_updates            | 34540      |
+|    policy_gradient_loss | -0.037     |
+|    value_loss           | 0.289      |
+----------------------------------------
+Episódio 88 | Mundo 1-2 | x=2319.9
+Episódio 82 | Mundo 1-2 | x=2084.4
+Episódio 85 | Mundo 1-2 | x=1249.8
+Episódio 104 | Mundo 1-2 | x=1131.0
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=331.8
+Episódio 92 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=2080.1
+Episódio 89 | Mundo 1-2 | x=909.0
+Episódio 90 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=-208.0
+Episódio 87 | Mundo 1-2 | x=2318.5
+Episódio 93 | Mundo 1-2 | x=2085.6
+Episódio 106 | Mundo 1-2 | x=-176.0
+Episódio 83 | Mundo 1-2 | x=2072.8
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=1939.5
+Episódio 87 | Mundo 1-2 | x=2076.9
+Episódio 88 | Mundo 1-2 | x=-208.0
+Episódio 93 | Mundo 1-2 | x=2316.8
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=1771.1
+Episódio 84 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=2073.0
+Episódio 95 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=1935.2
+Episódio 92 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=2070.2
+Episódio 79 | Mundo 1-2 | x=2311.3
+Episódio 94 | Mundo 1-2 | x=-208.0
+Episódio 82 | Mundo 1-2 | x=2389.1
+Episódio 83 | Mundo 1-2 | x=-208.0
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=1842.1
+Episódio 80 | Mundo 1-2 | x=2085.4
+Episódio 89 | Mundo 1-2 | x=-208.0
+Episódio 89 | Mundo 1-2 | x=299.2
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 81 | Mundo 1-2 | x=510.2
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 171         |
+|    ep_rew_mean          | 88.7        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 31          |
+|    time_elapsed         | 3586        |
+|    total_timesteps      | 17408112    |
+| train/                  |             |
+|    approx_kl            | 0.058730766 |
+|    clip_fraction        | 0.223       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.633      |
+|    explained_variance   | 0.847       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0891      |
+|    n_updates            | 34550       |
+|    policy_gradient_loss | -0.0268     |
+|    value_loss           | 0.551       |
+-----------------------------------------
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 93 | Mundo 1-2 | x=2315.0
+Episódio 100 | Mundo 1-2 | x=-208.0
+Episódio 96 | Mundo 1-2 | x=2324.3
+Episódio 109 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=2132.5
+Episódio 95 | Mundo 1-2 | x=2313.7
+Episódio 94 | Mundo 1-2 | x=-208.0
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=1363.8
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=1940.1
+Episódio 98 | Mundo 1-2 | x=2070.4
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 96 | Mundo 1-2 | x=2084.9
+Episódio 90 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=2087.4
+Episódio 110 | Mundo 1-2 | x=-208.0
+Episódio 82 | Mundo 1-2 | x=2080.0
+Episódio 89 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=2077.9
+Episódio 93 | Mundo 1-2 | x=-208.0
+Episódio 100 | Mundo 1-2 | x=2443.8
+Episódio 101 | Mundo 1-2 | x=-208.0
+Episódio 83 | Mundo 1-2 | x=2177.6
+Episódio 101 | Mundo 1-2 | x=2079.8
+Episódio 98 | Mundo 1-2 | x=-208.0
+Episódio 84 | Mundo 1-2 | x=-208.0
+Episódio 102 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=2081.2
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 95 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 176        |
+|    ep_rew_mean          | 94.5       |
+| time/                   |            |
+|    fps                  | 52         |
+|    iterations           | 32         |
+|    time_elapsed         | 3710       |
+|    total_timesteps      | 17414256   |
+| train/                  |            |
+|    approx_kl            | 0.04787533 |
+|    clip_fraction        | 0.227      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.676     |
+|    explained_variance   | 0.74       |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.942      |
+|    n_updates            | 34560      |
+|    policy_gradient_loss | -0.0223    |
+|    value_loss           | 0.857      |
+----------------------------------------
+Episódio 86 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=2070.4
+Episódio 100 | Mundo 1-2 | x=-208.0
+Episódio 95 | Mundo 1-2 | x=-208.0
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 85 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=300.1
+Episódio 91 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=1101.6
+Episódio 102 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=2082.1
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 89 | Mundo 1-2 | x=2080.0
+Episódio 96 | Mundo 1-2 | x=2070.7
+Episódio 92 | Mundo 1-2 | x=-208.0
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 101 | Mundo 1-2 | x=2074.1
+Episódio 96 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=1442.4
+Episódio 97 | Mundo 1-2 | x=-208.0
+Episódio 100 | Mundo 1-2 | x=657.9
+Episódio 104 | Mundo 1-2 | x=1816.6
+Episódio 93 | Mundo 1-2 | x=1258.7
+Episódio 102 | Mundo 1-2 | x=-208.0
+Episódio 91 | Mundo 1-2 | x=543.5
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=2071.9
+Episódio 94 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 191        |
+|    ep_rew_mean          | 102        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 33         |
+|    time_elapsed         | 3803       |
+|    total_timesteps      | 17420400   |
+| train/                  |            |
+|    approx_kl            | 0.06282994 |
+|    clip_fraction        | 0.241      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.636     |
+|    explained_variance   | 0.829      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0909     |
+|    n_updates            | 34570      |
+|    policy_gradient_loss | -0.0328    |
+|    value_loss           | 0.496      |
+----------------------------------------
+Episódio 86 | Mundo 1-2 | x=531.7
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 87 | Mundo 1-2 | x=-208.0
+Episódio 88 | Mundo 1-2 | x=2312.3
+Episódio 105 | Mundo 1-2 | x=1216.6
+Episódio 97 | Mundo 1-2 | x=-208.0
+Episódio 93 | Mundo 1-2 | x=2085.0
+Episódio 92 | Mundo 1-2 | x=-208.0
+Episódio 89 | Mundo 1-2 | x=2092.2
+Episódio 88 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=2323.3
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 101 | Mundo 1-2 | x=1862.2
+Episódio 102 | Mundo 1-2 | x=1712.0
+Episódio 98 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=1496.7
+Episódio 89 | Mundo 1-2 | x=2081.0
+Episódio 95 | Mundo 1-2 | x=1933.1
+Episódio 96 | Mundo 1-2 | x=2324.5
+Episódio 95 | Mundo 1-2 | x=2076.7
+Episódio 113 | Mundo 1-2 | x=-208.0
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=2078.6
+Episódio 91 | Mundo 1-2 | x=-208.0
+Episódio 90 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=1936.0
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 96 | Mundo 1-2 | x=1835.1
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=2100.3
+Episódio 98 | Mundo 1-2 | x=1878.8
+Episódio 99 | Mundo 1-2 | x=-208.0
+Episódio 100 | Mundo 1-2 | x=2314.3
+Episódio 93 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 189        |
+|    ep_rew_mean          | 99.9       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 34         |
+|    time_elapsed         | 3923       |
+|    total_timesteps      | 17426544   |
+| train/                  |            |
+|    approx_kl            | 0.08330693 |
+|    clip_fraction        | 0.236      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.623     |
+|    explained_variance   | 0.88       |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.00889   |
+|    n_updates            | 34580      |
+|    policy_gradient_loss | -0.0351    |
+|    value_loss           | 0.319      |
+----------------------------------------
+Episódio 99 | Mundo 1-2 | x=2135.2
+Episódio 105 | Mundo 1-2 | x=-208.0
+Episódio 101 | Mundo 1-2 | x=-208.0
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=2168.5
+Episódio 91 | Mundo 1-2 | x=-208.0
+Episódio 93 | Mundo 1-2 | x=2320.1
+Episódio 100 | Mundo 1-2 | x=-208.0
+Episódio 100 | Mundo 1-2 | x=1864.6
+Episódio 101 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=2317.1
+Episódio 100 | Mundo 1-2 | x=-208.0
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=1934.7
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 94 | Mundo 1-2 | x=2102.3
+Episódio 105 | Mundo 1-2 | x=-208.0
+Episódio 95 | Mundo 1-2 | x=830.1
+Episódio 102 | Mundo 1-2 | x=1932.2
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=-208.0
+Episódio 101 | Mundo 1-2 | x=1937.9
+Episódio 102 | Mundo 1-2 | x=1941.3
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=2319.4
+Episódio 101 | Mundo 1-2 | x=-208.0
+Episódio 92 | Mundo 1-2 | x=1896.4
+Episódio 93 | Mundo 1-2 | x=1941.2
+Episódio 94 | Mundo 1-2 | x=622.1
+Episódio 102 | Mundo 1-2 | x=-208.0
+Episódio 109 | Mundo 1-2 | x=441.5
+Episódio 106 | Mundo 1-2 | x=1933.3
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 95 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 110 | Mundo 1-2 | x=2074.6
+Episódio 96 | Mundo 1-2 | x=1826.7
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 199        |
+|    ep_rew_mean          | 105        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 35         |
+|    time_elapsed         | 4036       |
+|    total_timesteps      | 17432688   |
+| train/                  |            |
+|    approx_kl            | 0.06257579 |
+|    clip_fraction        | 0.229      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.662     |
+|    explained_variance   | 0.89       |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.405      |
+|    n_updates            | 34590      |
+|    policy_gradient_loss | -0.0323    |
+|    value_loss           | 0.477      |
+----------------------------------------
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 106 | Mundo 1-2 | x=1534.6
+Episódio 107 | Mundo 1-2 | x=2169.0
+Episódio 117 | Mundo 1-2 | x=1944.5
+Episódio 118 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=1538.4
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 103 | Mundo 1-2 | x=2317.2
+Episódio 96 | Mundo 1-2 | x=-208.0
+Episódio 95 | Mundo 1-2 | x=782.7
+Episódio 96 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 104 | Mundo 1-2 | x=2078.5
+Episódio 105 | Mundo 1-2 | x=2322.6
+Episódio 102 | Mundo 1-2 | x=-208.0
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=-208.0
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 109 | Mundo 1-2 | x=563.2
+Episódio 109 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=2313.2
+Episódio 109 | Mundo 1-2 | x=2173.5
+Episódio 113 | Mundo 1-2 | x=-208.0
+Episódio 110 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=-208.0
+Episódio 97 | Mundo 1-2 | x=2070.5
+Episódio 97 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=-208.0
+Episódio 110 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 192        |
+|    ep_rew_mean          | 99.5       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 36         |
+|    time_elapsed         | 4146       |
+|    total_timesteps      | 17438832   |
+| train/                  |            |
+|    approx_kl            | 0.06642843 |
+|    clip_fraction        | 0.232      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.62      |
+|    explained_variance   | 0.907      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0408    |
+|    n_updates            | 34600      |
+|    policy_gradient_loss | -0.0351    |
+|    value_loss           | 0.305      |
+----------------------------------------
+Episódio 99 | Mundo 1-2 | x=654.5
+Episódio 111 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=-208.0
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=2072.3
+Episódio 110 | Mundo 1-2 | x=2080.5
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=2113.1
+Episódio 111 | Mundo 1-2 | x=2113.1
+Episódio 120 | Mundo 1-2 | x=2077.6
+Episódio 111 | Mundo 1-2 | x=2076.5
+Episódio 99 | Mundo 1-2 | x=1937.5
+Episódio 100 | Mundo 1-2 | x=-208.0
+Episódio 98 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 113 | Mundo 1-2 | x=1855.6
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 106 | Mundo 1-2 | x=-172.1
+Episódio 100 | Mundo 1-2 | x=2143.1
+Episódio 101 | Mundo 1-2 | x=-208.0
+Episódio 102 | Mundo 1-2 | x=1878.1
+Episódio 103 | Mundo 1-2 | x=1772.6
+Episódio 104 | Mundo 1-2 | x=2080.2
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 99 | Mundo 1-2 | x=1913.7
+Episódio 100 | Mundo 1-2 | x=1460.8
+Episódio 114 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 101 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=2323.6
+Episódio 105 | Mundo 1-2 | x=2177.7
+Episódio 101 | Mundo 1-2 | x=522.8
+Episódio 113 | Mundo 1-2 | x=2170.8
+Episódio 109 | Mundo 1-2 | x=-208.0
+Episódio 106 | Mundo 1-2 | x=247.0
+Episódio 114 | Mundo 1-2 | x=2108.6
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 102 | Mundo 1-2 | x=1536.2
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 193        |
+|    ep_rew_mean          | 100        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 37         |
+|    time_elapsed         | 4278       |
+|    total_timesteps      | 17444976   |
+| train/                  |            |
+|    approx_kl            | 0.04572986 |
+|    clip_fraction        | 0.203      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.626     |
+|    explained_variance   | 0.912      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0475    |
+|    n_updates            | 34610      |
+|    policy_gradient_loss | -0.0264    |
+|    value_loss           | 0.383      |
+----------------------------------------
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 113 | Mundo 1-2 | x=-208.0
+Episódio 116 | Mundo 1-2 | x=2087.5
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=-208.0
+Episódio 109 | Mundo 1-2 | x=2071.3
+Episódio 110 | Mundo 1-2 | x=2082.2
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=2095.5
+Episódio 102 | Mundo 1-2 | x=1930.6
+Episódio 103 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 110 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=2316.8
+Episódio 107 | Mundo 1-2 | x=2075.4
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 116 | Mundo 1-2 | x=600.2
+Episódio 118 | Mundo 1-2 | x=1931.0
+Episódio 119 | Mundo 1-2 | x=2075.6
+Episódio 116 | Mundo 1-2 | x=-72.3
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=2081.5
+Episódio 113 | Mundo 1-2 | x=1926.6
+Episódio 114 | Mundo 1-2 | x=2079.9
+Episódio 120 | Mundo 1-2 | x=2316.1
+Episódio 109 | Mundo 1-2 | x=2071.4
+Episódio 109 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=2081.9
+Episódio 121 | Mundo 1-2 | x=1939.3
+Episódio 122 | Mundo 1-2 | x=622.1
+Episódio 124 | Mundo 1-2 | x=2318.5
+Episódio 115 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 181        |
+|    ep_rew_mean          | 93.6       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 38         |
+|    time_elapsed         | 4398       |
+|    total_timesteps      | 17451120   |
+| train/                  |            |
+|    approx_kl            | 0.08609303 |
+|    clip_fraction        | 0.206      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.64      |
+|    explained_variance   | 0.854      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0376     |
+|    n_updates            | 34620      |
+|    policy_gradient_loss | -0.0307    |
+|    value_loss           | 0.699      |
+----------------------------------------
+Episódio 118 | Mundo 1-2 | x=-208.0
+Episódio 110 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=2083.0
+Episódio 104 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=-113.9
+Episódio 108 | Mundo 1-2 | x=2114.0
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=2129.1
+Episódio 112 | Mundo 1-2 | x=2105.4
+Episódio 111 | Mundo 1-2 | x=1930.7
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 109 | Mundo 1-2 | x=1940.0
+Episódio 110 | Mundo 1-2 | x=-208.0
+Episódio 113 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 105 | Mundo 1-2 | x=-208.0
+Episódio 113 | Mundo 1-2 | x=2134.3
+Episódio 110 | Mundo 1-2 | x=2312.4
+Episódio 116 | Mundo 1-2 | x=2078.7
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 118 | Mundo 1-2 | x=510.3
+Episódio 111 | Mundo 1-2 | x=2177.8
+Episódio 112 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=509.8
+Episódio 124 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=1912.6
+Episódio 112 | Mundo 1-2 | x=2107.9
+Episódio 126 | Mundo 1-2 | x=2386.1
+Episódio 115 | Mundo 1-2 | x=1941.1
+Episódio 116 | Mundo 1-2 | x=814.1
+Episódio 117 | Mundo 1-2 | x=-208.0
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-163.0
+Episódio 127 | Mundo 1-2 | x=2075.2
+Episódio 108 | Mundo 1-2 | x=2311.4
+Episódio 106 | Mundo 1-2 | x=-208.0
+Episódio 113 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 174         |
+|    ep_rew_mean          | 89.8        |
+| time/                   |             |
+|    fps                  | 52          |
+|    iterations           | 39          |
+|    time_elapsed         | 4523        |
+|    total_timesteps      | 17457264    |
+| train/                  |             |
+|    approx_kl            | 0.067507684 |
+|    clip_fraction        | 0.224       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.64       |
+|    explained_variance   | 0.892       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.121       |
+|    n_updates            | 34630       |
+|    policy_gradient_loss | -0.0307     |
+|    value_loss           | 0.396       |
+-----------------------------------------
+Episódio 114 | Mundo 1-2 | x=-208.0
+Episódio 120 | Mundo 1-2 | x=-208.0
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 118 | Mundo 1-2 | x=2171.8
+Episódio 117 | Mundo 1-2 | x=1400.6
+Episódio 109 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=-208.0
+Episódio 118 | Mundo 1-2 | x=2079.7
+Episódio 113 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=1939.8
+Episódio 126 | Mundo 1-2 | x=-208.0
+Episódio 107 | Mundo 1-2 | x=-208.0
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=2138.6
+Episódio 110 | Mundo 1-2 | x=2083.4
+Episódio 120 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=-176.0
+Episódio 127 | Mundo 1-2 | x=935.8
+Episódio 128 | Mundo 1-2 | x=1932.9
+Episódio 129 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 120 | Mundo 1-2 | x=2080.6
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=2085.8
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=1934.2
+Episódio 112 | Mundo 1-2 | x=2076.3
+Episódio 118 | Mundo 1-2 | x=-208.0
+Episódio 124 | Mundo 1-2 | x=788.6
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 182       |
+|    ep_rew_mean          | 94.7      |
+| time/                   |           |
+|    fps                  | 53        |
+|    iterations           | 40        |
+|    time_elapsed         | 4630      |
+|    total_timesteps      | 17463408  |
+| train/                  |           |
+|    approx_kl            | 0.0679064 |
+|    clip_fraction        | 0.228     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.653    |
+|    explained_variance   | 0.909     |
+|    learning_rate        | 0.0001    |
+|    loss                 | 0.578     |
+|    n_updates            | 34640     |
+|    policy_gradient_loss | -0.0322   |
+|    value_loss           | 0.381     |
+---------------------------------------
+Episódio 113 | Mundo 1-2 | x=2167.5
+Episódio 121 | Mundo 1-2 | x=184.8
+Episódio 114 | Mundo 1-2 | x=2133.4
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 120 | Mundo 1-2 | x=-208.0
+Episódio 130 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 108 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=1936.8
+Episódio 118 | Mundo 1-2 | x=-208.0
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=1843.5
+Episódio 126 | Mundo 1-2 | x=-208.0
+Episódio 122 | Mundo 1-2 | x=2176.3
+Episódio 130 | Mundo 1-2 | x=2347.3
+Episódio 117 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=2079.4
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 124 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=2124.7
+Episódio 127 | Mundo 1-2 | x=2077.7
+Episódio 119 | Mundo 1-2 | x=2078.7
+Episódio 120 | Mundo 1-2 | x=2078.7
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 198         |
+|    ep_rew_mean          | 102         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 41          |
+|    time_elapsed         | 4746        |
+|    total_timesteps      | 17469552    |
+| train/                  |             |
+|    approx_kl            | 0.056904525 |
+|    clip_fraction        | 0.22        |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.651      |
+|    explained_variance   | 0.874       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.227       |
+|    n_updates            | 34650       |
+|    policy_gradient_loss | -0.0299     |
+|    value_loss           | 0.583       |
+-----------------------------------------
+Episódio 109 | Mundo 1-2 | x=-208.0
+Episódio 118 | Mundo 1-2 | x=2312.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 133 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=651.9
+Episódio 118 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 120 | Mundo 1-2 | x=-208.0
+Episódio 117 | Mundo 1-2 | x=1780.7
+Episódio 119 | Mundo 1-2 | x=2070.6
+Episódio 118 | Mundo 1-2 | x=1855.3
+Episódio 120 | Mundo 1-2 | x=-208.0
+Episódio 122 | Mundo 1-2 | x=2325.7
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=2071.6
+Episódio 132 | Mundo 1-2 | x=2130.1
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 124 | Mundo 1-2 | x=590.1
+Episódio 133 | Mundo 1-2 | x=2175.3
+Episódio 134 | Mundo 1-2 | x=2316.2
+Episódio 110 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=1937.6
+Episódio 130 | Mundo 1-2 | x=2082.6
+Episódio 123 | Mundo 1-2 | x=1368.5
+Episódio 124 | Mundo 1-2 | x=-208.0
+Episódio 120 | Mundo 1-2 | x=846.1
+Episódio 134 | Mundo 1-2 | x=-208.0
+Episódio 135 | Mundo 1-2 | x=2316.9
+Episódio 119 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=2146.0
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 136 | Mundo 1-2 | x=-208.0
+Episódio 126 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 195        |
+|    ep_rew_mean          | 99.7       |
+| time/                   |            |
+|    fps                  | 52         |
+|    iterations           | 42         |
+|    time_elapsed         | 4870       |
+|    total_timesteps      | 17475696   |
+| train/                  |            |
+|    approx_kl            | 0.06581858 |
+|    clip_fraction        | 0.229      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.61      |
+|    explained_variance   | 0.817      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0564     |
+|    n_updates            | 34660      |
+|    policy_gradient_loss | -0.0268    |
+|    value_loss           | 0.49       |
+----------------------------------------
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 124 | Mundo 1-2 | x=-208.0
+Episódio 111 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=1822.2
+Episódio 122 | Mundo 1-2 | x=2146.1
+Episódio 133 | Mundo 1-2 | x=2085.6
+Episódio 126 | Mundo 1-2 | x=-208.0
+Episódio 120 | Mundo 1-2 | x=301.0
+Episódio 135 | Mundo 1-2 | x=2084.5
+Episódio 134 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 135 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 127 | Mundo 1-2 | x=408.6
+Episódio 136 | Mundo 1-2 | x=431.2
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 112 | Mundo 1-2 | x=1936.1
+Episódio 113 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=1932.6
+Episódio 124 | Mundo 1-2 | x=1152.3
+Episódio 125 | Mundo 1-2 | x=1937.4
+Episódio 126 | Mundo 1-2 | x=1933.9
+Episódio 127 | Mundo 1-2 | x=1316.4
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=1838.6
+Episódio 126 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=737.9
+Episódio 122 | Mundo 1-2 | x=-208.0
+Episódio 126 | Mundo 1-2 | x=1442.4
+Episódio 127 | Mundo 1-2 | x=2315.5
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 196         |
+|    ep_rew_mean          | 101         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 43          |
+|    time_elapsed         | 4974        |
+|    total_timesteps      | 17481840    |
+| train/                  |             |
+|    approx_kl            | 0.055965777 |
+|    clip_fraction        | 0.212       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.649      |
+|    explained_variance   | 0.874       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0217      |
+|    n_updates            | 34670       |
+|    policy_gradient_loss | -0.0298     |
+|    value_loss           | 0.558       |
+-----------------------------------------
+Episódio 127 | Mundo 1-2 | x=2072.5
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=1939.3
+Episódio 124 | Mundo 1-2 | x=1591.0
+Episódio 136 | Mundo 1-2 | x=2082.4
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 124 | Mundo 1-2 | x=2130.7
+Episódio 129 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 124 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=-208.0
+Episódio 114 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=2127.5
+Episódio 127 | Mundo 1-2 | x=1937.4
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=1653.6
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 130 | Mundo 1-2 | x=1710.7
+Episódio 140 | Mundo 1-2 | x=2080.2
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 126 | Mundo 1-2 | x=1499.3
+Episódio 127 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=2081.3
+Episódio 126 | Mundo 1-2 | x=2083.1
+Episódio 130 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=2323.4
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=2083.6
+Episódio 129 | Mundo 1-2 | x=2082.2
+Episódio 127 | Mundo 1-2 | x=2075.4
+Episódio 130 | Mundo 1-2 | x=-208.0
+Episódio 130 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=1931.6
+Episódio 133 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 186        |
+|    ep_rew_mean          | 97.5       |
+| time/                   |            |
+|    fps                  | 52         |
+|    iterations           | 44         |
+|    time_elapsed         | 5100       |
+|    total_timesteps      | 17487984   |
+| train/                  |            |
+|    approx_kl            | 0.05509175 |
+|    clip_fraction        | 0.235      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.603     |
+|    explained_variance   | 0.855      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0589     |
+|    n_updates            | 34680      |
+|    policy_gradient_loss | -0.0311    |
+|    value_loss           | 0.49       |
+----------------------------------------
+Episódio 115 | Mundo 1-2 | x=-208.0
+Episódio 140 | Mundo 1-2 | x=1932.5
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 130 | Mundo 1-2 | x=-208.0
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 126 | Mundo 1-2 | x=2317.1
+Episódio 129 | Mundo 1-2 | x=1913.4
+Episódio 130 | Mundo 1-2 | x=1932.4
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 127 | Mundo 1-2 | x=2072.0
+Episódio 142 | Mundo 1-2 | x=1362.2
+Episódio 143 | Mundo 1-2 | x=1929.9
+Episódio 144 | Mundo 1-2 | x=2082.3
+Episódio 128 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=169.6
+Episódio 134 | Mundo 1-2 | x=622.1
+Episódio 140 | Mundo 1-2 | x=-208.0
+Episódio 116 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-176.0
+Episódio 143 | Mundo 1-2 | x=2071.0
+Episódio 145 | Mundo 1-2 | x=1935.4
+Episódio 146 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=-208.0
+Episódio 144 | Mundo 1-2 | x=1346.2
+Episódio 145 | Mundo 1-2 | x=2311.8
+Episódio 132 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 202         |
+|    ep_rew_mean          | 107         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 45          |
+|    time_elapsed         | 5209        |
+|    total_timesteps      | 17494128    |
+| train/                  |             |
+|    approx_kl            | 0.064905204 |
+|    clip_fraction        | 0.217       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.621      |
+|    explained_variance   | 0.9         |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.046       |
+|    n_updates            | 34690       |
+|    policy_gradient_loss | -0.0286     |
+|    value_loss           | 0.355       |
+-----------------------------------------
+Episódio 132 | Mundo 1-2 | x=654.1
+Episódio 133 | Mundo 1-2 | x=-208.0
+Episódio 146 | Mundo 1-2 | x=2070.9
+Episódio 135 | Mundo 1-2 | x=1461.8
+Episódio 147 | Mundo 1-2 | x=1443.7
+Episódio 130 | Mundo 1-2 | x=2084.1
+Episódio 133 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=2094.9
+Episódio 129 | Mundo 1-2 | x=2318.3
+Episódio 132 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 141 | Mundo 1-2 | x=2318.1
+Episódio 117 | Mundo 1-2 | x=-208.0
+Episódio 136 | Mundo 1-2 | x=2311.6
+Episódio 130 | Mundo 1-2 | x=2079.5
+Episódio 133 | Mundo 1-2 | x=2093.8
+Episódio 142 | Mundo 1-2 | x=1198.4
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=1706.8
+Episódio 137 | Mundo 1-2 | x=-208.0
+Episódio 133 | Mundo 1-2 | x=1821.2
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 134 | Mundo 1-2 | x=2324.3
+Episódio 144 | Mundo 1-2 | x=-208.0
+Episódio 134 | Mundo 1-2 | x=-208.0
+Episódio 134 | Mundo 1-2 | x=-208.0
+Episódio 133 | Mundo 1-2 | x=2071.8
+Episódio 135 | Mundo 1-2 | x=-208.0
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 134 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=1362.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 134 | Mundo 1-2 | x=309.6
+Episódio 149 | Mundo 1-2 | x=1769.6
+Episódio 150 | Mundo 1-2 | x=2317.9
+Episódio 118 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 196         |
+|    ep_rew_mean          | 104         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 46          |
+|    time_elapsed         | 5318        |
+|    total_timesteps      | 17500272    |
+| train/                  |             |
+|    approx_kl            | 0.061962113 |
+|    clip_fraction        | 0.228       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.64       |
+|    explained_variance   | 0.902       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.159       |
+|    n_updates            | 34700       |
+|    policy_gradient_loss | -0.0306     |
+|    value_loss           | 0.338       |
+-----------------------------------------
+Episódio 119 | Mundo 1-2 | x=517.4
+Episódio 135 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=2320.1
+Episódio 151 | Mundo 1-2 | x=2080.5
+Episódio 152 | Mundo 1-2 | x=-208.0
+Episódio 132 | Mundo 1-2 | x=1100.0
+Episódio 140 | Mundo 1-2 | x=1400.5
+Episódio 133 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=1878.5
+Episódio 146 | Mundo 1-2 | x=-208.0
+Episódio 135 | Mundo 1-2 | x=-208.0
+Episódio 135 | Mundo 1-2 | x=1468.9
+Episódio 134 | Mundo 1-2 | x=1932.9
+Episódio 135 | Mundo 1-2 | x=878.2
+Episódio 136 | Mundo 1-2 | x=2453.6
+Episódio 137 | Mundo 1-2 | x=2087.6
+Episódio 136 | Mundo 1-2 | x=2128.4
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 133 | Mundo 1-2 | x=1846.0
+Episódio 134 | Mundo 1-2 | x=1547.7
+Episódio 135 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 136 | Mundo 1-2 | x=-208.0
+Episódio 136 | Mundo 1-2 | x=2109.9
+Episódio 120 | Mundo 1-2 | x=375.5
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=2170.7
+Episódio 153 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=2080.6
+Episódio 135 | Mundo 1-2 | x=-208.0
+Episódio 121 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=568.4
+Episódio 136 | Mundo 1-2 | x=1912.6
+Episódio 137 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 196         |
+|    ep_rew_mean          | 99.5        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 47          |
+|    time_elapsed         | 5439        |
+|    total_timesteps      | 17506416    |
+| train/                  |             |
+|    approx_kl            | 0.060559064 |
+|    clip_fraction        | 0.215       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.661      |
+|    explained_variance   | 0.925       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0347     |
+|    n_updates            | 34710       |
+|    policy_gradient_loss | -0.0321     |
+|    value_loss           | 0.302       |
+-----------------------------------------
+Episódio 139 | Mundo 1-2 | x=1789.6
+Episódio 148 | Mundo 1-2 | x=-29.3
+Episódio 140 | Mundo 1-2 | x=2084.6
+Episódio 137 | Mundo 1-2 | x=655.8
+Episódio 154 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=1849.2
+Episódio 136 | Mundo 1-2 | x=299.5
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=2324.7
+Episódio 150 | Mundo 1-2 | x=906.3
+Episódio 151 | Mundo 1-2 | x=-176.0
+Episódio 136 | Mundo 1-2 | x=-208.0
+Episódio 140 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 122 | Mundo 1-2 | x=2078.1
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=-208.0
+Episódio 123 | Mundo 1-2 | x=-208.0
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 155 | Mundo 1-2 | x=1650.4
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=2312.5
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 152 | Mundo 1-2 | x=1930.7
+Episódio 153 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=786.7
+Episódio 138 | Mundo 1-2 | x=2180.1
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 197        |
+|    ep_rew_mean          | 98.3       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 48         |
+|    time_elapsed         | 5556       |
+|    total_timesteps      | 17512560   |
+| train/                  |            |
+|    approx_kl            | 0.08421064 |
+|    clip_fraction        | 0.232      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.687     |
+|    explained_variance   | 0.832      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.245      |
+|    n_updates            | 34720      |
+|    policy_gradient_loss | -0.0304    |
+|    value_loss           | 0.656      |
+----------------------------------------
+Episódio 140 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 144 | Mundo 1-2 | x=2080.5
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 138 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=-208.0
+Episódio 140 | Mundo 1-2 | x=-208.0
+Episódio 140 | Mundo 1-2 | x=-208.0
+Episódio 154 | Mundo 1-2 | x=2138.5
+Episódio 140 | Mundo 1-2 | x=1938.2
+Episódio 141 | Mundo 1-2 | x=1930.3
+Episódio 142 | Mundo 1-2 | x=1836.9
+Episódio 150 | Mundo 1-2 | x=1848.8
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=2310.2
+Episódio 141 | Mundo 1-2 | x=2313.8
+Episódio 124 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=1911.3
+Episódio 144 | Mundo 1-2 | x=2311.7
+Episódio 142 | Mundo 1-2 | x=2079.9
+Episódio 142 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=-208.0
+Episódio 152 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 153 | Mundo 1-2 | x=2075.0
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 125 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=2080.9
+Episódio 143 | Mundo 1-2 | x=-208.0
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 154 | Mundo 1-2 | x=1865.5
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 146 | Mundo 1-2 | x=308.4
+Episódio 144 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 194        |
+|    ep_rew_mean          | 96.1       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 49         |
+|    time_elapsed         | 5663       |
+|    total_timesteps      | 17518704   |
+| train/                  |            |
+|    approx_kl            | 0.06747216 |
+|    clip_fraction        | 0.258      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.662     |
+|    explained_variance   | 0.905      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0716     |
+|    n_updates            | 34730      |
+|    policy_gradient_loss | -0.0345    |
+|    value_loss           | 0.254      |
+----------------------------------------
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 144 | Mundo 1-2 | x=601.9
+Episódio 144 | Mundo 1-2 | x=-208.0
+Episódio 140 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=-208.0
+Episódio 126 | Mundo 1-2 | x=-208.0
+Episódio 146 | Mundo 1-2 | x=1942.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=2141.5
+Episódio 143 | Mundo 1-2 | x=814.1
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=2081.9
+Episódio 145 | Mundo 1-2 | x=1721.4
+Episódio 146 | Mundo 1-2 | x=1935.6
+Episódio 147 | Mundo 1-2 | x=884.1
+Episódio 148 | Mundo 1-2 | x=2073.2
+Episódio 159 | Mundo 1-2 | x=138.0
+Episódio 144 | Mundo 1-2 | x=-208.0
+Episódio 146 | Mundo 1-2 | x=-208.0
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=1364.8
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 127 | Mundo 1-2 | x=781.4
+Episódio 128 | Mundo 1-2 | x=1268.7
+Episódio 146 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=1847.4
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 210         |
+|    ep_rew_mean          | 105         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 50          |
+|    time_elapsed         | 5779        |
+|    total_timesteps      | 17524848    |
+| train/                  |             |
+|    approx_kl            | 0.071272425 |
+|    clip_fraction        | 0.224       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.632      |
+|    explained_variance   | 0.874       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.118       |
+|    n_updates            | 34740       |
+|    policy_gradient_loss | -0.0329     |
+|    value_loss           | 0.459       |
+-----------------------------------------
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 129 | Mundo 1-2 | x=1853.3
+Episódio 145 | Mundo 1-2 | x=2070.8
+Episódio 146 | Mundo 1-2 | x=507.0
+Episódio 130 | Mundo 1-2 | x=-208.0
+Episódio 159 | Mundo 1-2 | x=1858.1
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 144 | Mundo 1-2 | x=-208.0
+Episódio 150 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=2082.6
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 131 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=1832.5
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 148 | Mundo 1-2 | x=2452.7
+Episódio 149 | Mundo 1-2 | x=1932.9
+Episódio 150 | Mundo 1-2 | x=1435.9
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 143 | Mundo 1-2 | x=1812.6
+Episódio 150 | Mundo 1-2 | x=1191.3
+Episódio 159 | Mundo 1-2 | x=2074.0
+Episódio 132 | Mundo 1-2 | x=-208.0
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=1796.3
+Episódio 161 | Mundo 1-2 | x=2184.8
+Episódio 162 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=-208.0
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 144 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=2176.5
+Episódio 146 | Mundo 1-2 | x=-208.0
+Episódio 152 | Mundo 1-2 | x=1006.1
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 202         |
+|    ep_rew_mean          | 101         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 51          |
+|    time_elapsed         | 5899        |
+|    total_timesteps      | 17530992    |
+| train/                  |             |
+|    approx_kl            | 0.080726005 |
+|    clip_fraction        | 0.229       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.624      |
+|    explained_variance   | 0.837       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.016      |
+|    n_updates            | 34750       |
+|    policy_gradient_loss | -0.0318     |
+|    value_loss           | 0.503       |
+-----------------------------------------
+Episódio 150 | Mundo 1-2 | x=2125.3
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=1363.3
+Episódio 152 | Mundo 1-2 | x=2315.3
+Episódio 153 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=-208.0
+Episódio 163 | Mundo 1-2 | x=2083.5
+Episódio 153 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=1932.9
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 164 | Mundo 1-2 | x=2073.6
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 133 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=622.1
+Episódio 152 | Mundo 1-2 | x=1849.4
+Episódio 145 | Mundo 1-2 | x=2324.7
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 150 | Mundo 1-2 | x=584.2
+Episódio 152 | Mundo 1-2 | x=2071.3
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 146 | Mundo 1-2 | x=2084.6
+Episódio 153 | Mundo 1-2 | x=1783.5
+Episódio 154 | Mundo 1-2 | x=1838.9
+Episódio 154 | Mundo 1-2 | x=2084.7
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 153 | Mundo 1-2 | x=2079.1
+Episódio 154 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=-208.0
+Episódio 134 | Mundo 1-2 | x=514.2
+Episódio 163 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 201        |
+|    ep_rew_mean          | 98.9       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 52         |
+|    time_elapsed         | 6003       |
+|    total_timesteps      | 17537136   |
+| train/                  |            |
+|    approx_kl            | 0.08738216 |
+|    clip_fraction        | 0.252      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.647     |
+|    explained_variance   | 0.862      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0597     |
+|    n_updates            | 34760      |
+|    policy_gradient_loss | -0.0392    |
+|    value_loss           | 0.513      |
+----------------------------------------
+Episódio 135 | Mundo 1-2 | x=2076.5
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 154 | Mundo 1-2 | x=-208.0
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 150 | Mundo 1-2 | x=-208.0
+Episódio 136 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=554.6
+Episódio 166 | Mundo 1-2 | x=949.6
+Episódio 167 | Mundo 1-2 | x=1843.4
+Episódio 168 | Mundo 1-2 | x=2075.0
+Episódio 164 | Mundo 1-2 | x=1325.9
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 150 | Mundo 1-2 | x=-208.0
+Episódio 169 | Mundo 1-2 | x=-208.0
+Episódio 152 | Mundo 1-2 | x=1385.5
+Episódio 153 | Mundo 1-2 | x=2128.3
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 163 | Mundo 1-2 | x=1437.0
+Episódio 151 | Mundo 1-2 | x=2144.6
+Episódio 164 | Mundo 1-2 | x=-208.0
+Episódio 154 | Mundo 1-2 | x=1939.6
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 170 | Mundo 1-2 | x=1835.2
+Episódio 152 | Mundo 1-2 | x=702.1
+Episódio 171 | Mundo 1-2 | x=2080.3
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=1326.7
+Episódio 152 | Mundo 1-2 | x=2086.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 199        |
+|    ep_rew_mean          | 99.6       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 53         |
+|    time_elapsed         | 6120       |
+|    total_timesteps      | 17543280   |
+| train/                  |            |
+|    approx_kl            | 0.08541838 |
+|    clip_fraction        | 0.234      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.688     |
+|    explained_variance   | 0.93       |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0433     |
+|    n_updates            | 34770      |
+|    policy_gradient_loss | -0.0334    |
+|    value_loss           | 0.216      |
+----------------------------------------
+Episódio 166 | Mundo 1-2 | x=-208.0
+Episódio 137 | Mundo 1-2 | x=2169.9
+Episódio 138 | Mundo 1-2 | x=2312.7
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 153 | Mundo 1-2 | x=2104.8
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 153 | Mundo 1-2 | x=506.4
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 139 | Mundo 1-2 | x=-208.0
+Episódio 149 | Mundo 1-2 | x=-208.0
+Episódio 154 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=2084.0
+Episódio 154 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=1896.9
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=2149.7
+Episódio 159 | Mundo 1-2 | x=1935.6
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 140 | Mundo 1-2 | x=1793.7
+Episódio 167 | Mundo 1-2 | x=1313.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=-176.0
+Episódio 174 | Mundo 1-2 | x=2325.5
+Episódio 166 | Mundo 1-2 | x=2319.2
+Episódio 141 | Mundo 1-2 | x=-208.0
+Episódio 150 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 175 | Mundo 1-2 | x=-208.0
+Episódio 167 | Mundo 1-2 | x=2365.9
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=2078.9
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 194         |
+|    ep_rew_mean          | 98.1        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 54          |
+|    time_elapsed         | 6238        |
+|    total_timesteps      | 17549424    |
+| train/                  |             |
+|    approx_kl            | 0.066971295 |
+|    clip_fraction        | 0.228       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.609      |
+|    explained_variance   | 0.903       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0427      |
+|    n_updates            | 34780       |
+|    policy_gradient_loss | -0.036      |
+|    value_loss           | 0.271       |
+-----------------------------------------
+Episódio 168 | Mundo 1-2 | x=2073.5
+Episódio 169 | Mundo 1-2 | x=-208.0
+Episódio 159 | Mundo 1-2 | x=1785.8
+Episódio 155 | Mundo 1-2 | x=1541.6
+Episódio 156 | Mundo 1-2 | x=2118.8
+Episódio 159 | Mundo 1-2 | x=974.1
+Episódio 169 | Mundo 1-2 | x=2318.8
+Episódio 159 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 170 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 142 | Mundo 1-2 | x=-208.0
+Episódio 151 | Mundo 1-2 | x=1938.6
+Episódio 152 | Mundo 1-2 | x=-208.0
+Episódio 156 | Mundo 1-2 | x=2080.0
+Episódio 160 | Mundo 1-2 | x=846.1
+Episódio 170 | Mundo 1-2 | x=-166.8
+Episódio 176 | Mundo 1-2 | x=2112.9
+Episódio 171 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=2323.6
+Episódio 143 | Mundo 1-2 | x=786.1
+Episódio 144 | Mundo 1-2 | x=2337.0
+Episódio 177 | Mundo 1-2 | x=2077.6
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 145 | Mundo 1-2 | x=1371.3
+Episódio 146 | Mundo 1-2 | x=1712.5
+Episódio 178 | Mundo 1-2 | x=2085.9
+Episódio 159 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=750.1
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 194       |
+|    ep_rew_mean          | 99        |
+| time/                   |           |
+|    fps                  | 53        |
+|    iterations           | 55        |
+|    time_elapsed         | 6343      |
+|    total_timesteps      | 17555568  |
+| train/                  |           |
+|    approx_kl            | 0.0718779 |
+|    clip_fraction        | 0.211     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.609    |
+|    explained_variance   | 0.884     |
+|    learning_rate        | 0.0001    |
+|    loss                 | 0.0255    |
+|    n_updates            | 34790     |
+|    policy_gradient_loss | -0.0294   |
+|    value_loss           | 0.474     |
+---------------------------------------
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 171 | Mundo 1-2 | x=718.1
+Episódio 163 | Mundo 1-2 | x=2310.0
+Episódio 153 | Mundo 1-2 | x=-208.0
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 147 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=2083.6
+Episódio 159 | Mundo 1-2 | x=1606.1
+Episódio 164 | Mundo 1-2 | x=-208.0
+Episódio 161 | Mundo 1-2 | x=2320.2
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=2112.6
+Episódio 180 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=2076.6
+Episódio 162 | Mundo 1-2 | x=527.9
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=-208.0
+Episódio 159 | Mundo 1-2 | x=-8.1
+Episódio 160 | Mundo 1-2 | x=1574.9
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 163 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=814.1
+Episódio 163 | Mundo 1-2 | x=-208.0
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=2076.9
+Episódio 154 | Mundo 1-2 | x=2073.9
+Episódio 148 | Mundo 1-2 | x=-208.0
+Episódio 181 | Mundo 1-2 | x=-208.0
+Episódio 174 | Mundo 1-2 | x=2130.1
+Episódio 174 | Mundo 1-2 | x=-208.0
+Episódio 163 | Mundo 1-2 | x=1502.6
+Episódio 155 | Mundo 1-2 | x=2082.3
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 198         |
+|    ep_rew_mean          | 102         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 56          |
+|    time_elapsed         | 6464        |
+|    total_timesteps      | 17561712    |
+| train/                  |             |
+|    approx_kl            | 0.053643342 |
+|    clip_fraction        | 0.222       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.681      |
+|    explained_variance   | 0.931       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0358      |
+|    n_updates            | 34800       |
+|    policy_gradient_loss | -0.03       |
+|    value_loss           | 0.309       |
+-----------------------------------------
+Episódio 175 | Mundo 1-2 | x=1503.3
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 164 | Mundo 1-2 | x=1932.3
+Episódio 165 | Mundo 1-2 | x=1930.4
+Episódio 166 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=-208.0
+Episódio 166 | Mundo 1-2 | x=1640.9
+Episódio 167 | Mundo 1-2 | x=2312.7
+Episódio 156 | Mundo 1-2 | x=1411.7
+Episódio 162 | Mundo 1-2 | x=2316.4
+Episódio 176 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=2085.7
+Episódio 164 | Mundo 1-2 | x=441.2
+Episódio 164 | Mundo 1-2 | x=2082.8
+Episódio 168 | Mundo 1-2 | x=2123.3
+Episódio 175 | Mundo 1-2 | x=2319.8
+Episódio 163 | Mundo 1-2 | x=1933.3
+Episódio 164 | Mundo 1-2 | x=1934.3
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 177 | Mundo 1-2 | x=2124.3
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 166 | Mundo 1-2 | x=514.6
+Episódio 169 | Mundo 1-2 | x=-208.0
+Episódio 176 | Mundo 1-2 | x=309.4
+Episódio 149 | Mundo 1-2 | x=702.1
+Episódio 165 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=2071.0
+Episódio 167 | Mundo 1-2 | x=-208.0
+Episódio 163 | Mundo 1-2 | x=-208.0
+Episódio 177 | Mundo 1-2 | x=-208.0
+Episódio 150 | Mundo 1-2 | x=1847.0
+Episódio 151 | Mundo 1-2 | x=-208.0
+Episódio 163 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=2314.4
+Episódio 166 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 194         |
+|    ep_rew_mean          | 97.9        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 57          |
+|    time_elapsed         | 6590        |
+|    total_timesteps      | 17567856    |
+| train/                  |             |
+|    approx_kl            | 0.065113455 |
+|    clip_fraction        | 0.234       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.656      |
+|    explained_variance   | 0.927       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0447      |
+|    n_updates            | 34810       |
+|    policy_gradient_loss | -0.0319     |
+|    value_loss           | 0.305       |
+-----------------------------------------
+Episódio 167 | Mundo 1-2 | x=2081.6
+Episódio 164 | Mundo 1-2 | x=-208.0
+Episódio 170 | Mundo 1-2 | x=1006.1
+Episódio 169 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=1936.0
+Episódio 180 | Mundo 1-2 | x=-208.0
+Episódio 166 | Mundo 1-2 | x=-208.0
+Episódio 152 | Mundo 1-2 | x=-208.0
+Episódio 167 | Mundo 1-2 | x=1933.7
+Episódio 168 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 167 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=2072.0
+Episódio 171 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=1434.8
+Episódio 159 | Mundo 1-2 | x=2074.6
+Episódio 186 | Mundo 1-2 | x=737.9
+Episódio 169 | Mundo 1-2 | x=1546.9
+Episódio 170 | Mundo 1-2 | x=-208.0
+Episódio 165 | Mundo 1-2 | x=2094.4
+Episódio 169 | Mundo 1-2 | x=1241.5
+Episódio 166 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=2084.1
+Episódio 164 | Mundo 1-2 | x=2314.1
+Episódio 179 | Mundo 1-2 | x=-208.0
+Episódio 170 | Mundo 1-2 | x=2072.6
+Episódio 187 | Mundo 1-2 | x=447.2
+Episódio 170 | Mundo 1-2 | x=1945.3
+Episódio 171 | Mundo 1-2 | x=1632.6
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 153 | Mundo 1-2 | x=-208.0
+Episódio 165 | Mundo 1-2 | x=2182.4
+Episódio 161 | Mundo 1-2 | x=-208.0
+Episódio 181 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=-208.0
+Episódio 166 | Mundo 1-2 | x=-76.5
+Episódio 189 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=-208.0
+Episódio 171 | Mundo 1-2 | x=1849.9
+Episódio 172 | Mundo 1-2 | x=-176.0
+Episódio 171 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 178         |
+|    ep_rew_mean          | 88.2        |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 58          |
+|    time_elapsed         | 6715        |
+|    total_timesteps      | 17574000    |
+| train/                  |             |
+|    approx_kl            | 0.082078665 |
+|    clip_fraction        | 0.238       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.659      |
+|    explained_variance   | 0.881       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0894      |
+|    n_updates            | 34820       |
+|    policy_gradient_loss | -0.0319     |
+|    value_loss           | 0.458       |
+-----------------------------------------
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 167 | Mundo 1-2 | x=-208.0
+Episódio 162 | Mundo 1-2 | x=814.1
+Episódio 167 | Mundo 1-2 | x=-208.0
+Episódio 154 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=2319.0
+Episódio 173 | Mundo 1-2 | x=-208.0
+Episódio 180 | Mundo 1-2 | x=2100.8
+Episódio 183 | Mundo 1-2 | x=309.4
+Episódio 163 | Mundo 1-2 | x=2319.6
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 181 | Mundo 1-2 | x=1136.1
+Episódio 169 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=1466.8
+Episódio 164 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=-208.0
+Episódio 174 | Mundo 1-2 | x=2320.8
+Episódio 173 | Mundo 1-2 | x=1373.2
+Episódio 174 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=2321.5
+Episódio 182 | Mundo 1-2 | x=1714.3
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 175 | Mundo 1-2 | x=-208.0
+Episódio 174 | Mundo 1-2 | x=-208.0
+Episódio 169 | Mundo 1-2 | x=1300.8
+Episódio 155 | Mundo 1-2 | x=-208.0
+Episódio 174 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 185        |
+|    ep_rew_mean          | 92.9       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 59         |
+|    time_elapsed         | 6815       |
+|    total_timesteps      | 17580144   |
+| train/                  |            |
+|    approx_kl            | 0.06809992 |
+|    clip_fraction        | 0.231      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.641     |
+|    explained_variance   | 0.859      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0923     |
+|    n_updates            | 34830      |
+|    policy_gradient_loss | -0.0265    |
+|    value_loss           | 0.621      |
+----------------------------------------
+Episódio 165 | Mundo 1-2 | x=1603.7
+Episódio 191 | Mundo 1-2 | x=1248.9
+Episódio 185 | Mundo 1-2 | x=2100.8
+Episódio 170 | Mundo 1-2 | x=2317.5
+Episódio 184 | Mundo 1-2 | x=2110.9
+Episódio 169 | Mundo 1-2 | x=-208.0
+Episódio 170 | Mundo 1-2 | x=-208.0
+Episódio 176 | Mundo 1-2 | x=1442.9
+Episódio 166 | Mundo 1-2 | x=2086.0
+Episódio 171 | Mundo 1-2 | x=-208.0
+Episódio 186 | Mundo 1-2 | x=2318.4
+Episódio 175 | Mundo 1-2 | x=2085.2
+Episódio 177 | Mundo 1-2 | x=2076.4
+Episódio 185 | Mundo 1-2 | x=-208.0
+Episódio 175 | Mundo 1-2 | x=2077.0
+Episódio 187 | Mundo 1-2 | x=2082.2
+Episódio 167 | Mundo 1-2 | x=2133.0
+Episódio 176 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=2078.4
+Episódio 175 | Mundo 1-2 | x=2313.2
+Episódio 176 | Mundo 1-2 | x=2105.3
+Episódio 192 | Mundo 1-2 | x=-208.0
+Episódio 176 | Mundo 1-2 | x=952.9
+Episódio 170 | Mundo 1-2 | x=2081.1
+Episódio 156 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=1706.4
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=2151.3
+Episódio 177 | Mundo 1-2 | x=2141.8
+Episódio 177 | Mundo 1-2 | x=-208.0
+Episódio 180 | Mundo 1-2 | x=2080.8
+Episódio 171 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=2140.4
+Episódio 171 | Mundo 1-2 | x=-208.0
+--------------------------------------
+| rollout/                |          |
+|    ep_len_mean          | 184      |
+|    ep_rew_mean          | 94.9     |
+| time/                   |          |
+|    fps                  | 53       |
+|    iterations           | 60       |
+|    time_elapsed         | 6937     |
+|    total_timesteps      | 17586288 |
+| train/                  |          |
+|    approx_kl            | 0.068124 |
+|    clip_fraction        | 0.23     |
+|    clip_range           | 0.2      |
+|    entropy_loss         | -0.609   |
+|    explained_variance   | 0.902    |
+|    learning_rate        | 0.0001   |
+|    loss                 | -0.0171  |
+|    n_updates            | 34840    |
+|    policy_gradient_loss | -0.0319  |
+|    value_loss           | 0.307    |
+--------------------------------------
+Episódio 189 | Mundo 1-2 | x=-208.0
+Episódio 181 | Mundo 1-2 | x=788.2
+Episódio 179 | Mundo 1-2 | x=2070.2
+Episódio 186 | Mundo 1-2 | x=-208.0
+Episódio 169 | Mundo 1-2 | x=2181.9
+Episódio 170 | Mundo 1-2 | x=-208.0
+Episódio 193 | Mundo 1-2 | x=1857.2
+Episódio 194 | Mundo 1-2 | x=304.0
+Episódio 182 | Mundo 1-2 | x=-208.0
+Episódio 195 | Mundo 1-2 | x=-208.0
+Episódio 177 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=-208.0
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 157 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=622.1
+Episódio 180 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=543.2
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 172 | Mundo 1-2 | x=-208.0
+Episódio 171 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=-208.0
+Episódio 158 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=-208.0
+Episódio 191 | Mundo 1-2 | x=-208.0
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 174 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=-208.0
+Episódio 172 | Mundo 1-2 | x=1933.7
+Episódio 173 | Mundo 1-2 | x=2147.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 196         |
+|    ep_rew_mean          | 102         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 61          |
+|    time_elapsed         | 7050        |
+|    total_timesteps      | 17592432    |
+| train/                  |             |
+|    approx_kl            | 0.062467024 |
+|    clip_fraction        | 0.234       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.673      |
+|    explained_variance   | 0.947       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0244     |
+|    n_updates            | 34850       |
+|    policy_gradient_loss | -0.0375     |
+|    value_loss           | 0.157       |
+-----------------------------------------
+Episódio 197 | Mundo 1-2 | x=-208.0
+Episódio 181 | Mundo 1-2 | x=2313.0
+Episódio 159 | Mundo 1-2 | x=2082.8
+Episódio 174 | Mundo 1-2 | x=-176.0
+Episódio 182 | Mundo 1-2 | x=2078.6
+Episódio 173 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=1931.1
+Episódio 189 | Mundo 1-2 | x=1105.6
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=2082.5
+Episódio 174 | Mundo 1-2 | x=1498.4
+Episódio 175 | Mundo 1-2 | x=-208.0
+Episódio 160 | Mundo 1-2 | x=-208.0
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=-208.0
+Episódio 180 | Mundo 1-2 | x=-208.0
+Episódio 190 | Mundo 1-2 | x=1856.3
+Episódio 191 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=-208.0
+Episódio 180 | Mundo 1-2 | x=1713.2
+Episódio 174 | Mundo 1-2 | x=1498.9
+Episódio 175 | Mundo 1-2 | x=2310.8
+Episódio 175 | Mundo 1-2 | x=-208.0
+Episódio 176 | Mundo 1-2 | x=1453.8
+Episódio 176 | Mundo 1-2 | x=184.8
+Episódio 181 | Mundo 1-2 | x=2081.8
+Episódio 161 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 203        |
+|    ep_rew_mean          | 108        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 62         |
+|    time_elapsed         | 7148       |
+|    total_timesteps      | 17598576   |
+| train/                  |            |
+|    approx_kl            | 0.06630323 |
+|    clip_fraction        | 0.245      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.645     |
+|    explained_variance   | 0.867      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.00356    |
+|    n_updates            | 34860      |
+|    policy_gradient_loss | -0.0319    |
+|    value_loss           | 0.464      |
+----------------------------------------
+Episódio 177 | Mundo 1-2 | x=2312.1
+Episódio 199 | Mundo 1-2 | x=1940.5
+Episódio 200 | Mundo 1-2 | x=1719.4
+Episódio 175 | Mundo 1-2 | x=718.1
+Episódio 193 | Mundo 1-2 | x=2179.8
+Episódio 184 | Mundo 1-2 | x=1779.3
+Episódio 194 | Mundo 1-2 | x=-208.0
+Episódio 181 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=1938.3
+Episódio 186 | Mundo 1-2 | x=2315.9
+Episódio 178 | Mundo 1-2 | x=-208.0
+Episódio 186 | Mundo 1-2 | x=1453.8
+Episódio 176 | Mundo 1-2 | x=-208.0
+Episódio 201 | Mundo 1-2 | x=2082.6
+Episódio 162 | Mundo 1-2 | x=-208.0
+Episódio 176 | Mundo 1-2 | x=1028.1
+Episódio 177 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=2172.3
+Episódio 179 | Mundo 1-2 | x=-208.0
+Episódio 193 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=-208.0
+Episódio 177 | Mundo 1-2 | x=-208.0
+Episódio 202 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=955.9
+Episódio 178 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=2319.1
+Episódio 177 | Mundo 1-2 | x=1896.9
+Episódio 178 | Mundo 1-2 | x=599.2
+Episódio 163 | Mundo 1-2 | x=303.4
+Episódio 180 | Mundo 1-2 | x=590.9
+Episódio 195 | Mundo 1-2 | x=-208.0
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 164 | Mundo 1-2 | x=-54.9
+Episódio 194 | Mundo 1-2 | x=2080.2
+Episódio 189 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=1628.1
+Episódio 188 | Mundo 1-2 | x=522.7
+Episódio 178 | Mundo 1-2 | x=1312.5
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 200        |
+|    ep_rew_mean          | 104        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 63         |
+|    time_elapsed         | 7272       |
+|    total_timesteps      | 17604720   |
+| train/                  |            |
+|    approx_kl            | 0.06619065 |
+|    clip_fraction        | 0.233      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.616     |
+|    explained_variance   | 0.914      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.119      |
+|    n_updates            | 34870      |
+|    policy_gradient_loss | -0.0373    |
+|    value_loss           | 0.238      |
+----------------------------------------
+Episódio 195 | Mundo 1-2 | x=2173.7
+Episódio 179 | Mundo 1-2 | x=622.1
+Episódio 179 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=2077.0
+Episódio 181 | Mundo 1-2 | x=-208.0
+Episódio 203 | Mundo 1-2 | x=2324.2
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 189 | Mundo 1-2 | x=1931.1
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 204 | Mundo 1-2 | x=2073.2
+Episódio 197 | Mundo 1-2 | x=1556.8
+Episódio 198 | Mundo 1-2 | x=2150.0
+Episódio 199 | Mundo 1-2 | x=-208.0
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=-208.0
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 165 | Mundo 1-2 | x=2322.3
+Episódio 205 | Mundo 1-2 | x=413.8
+Episódio 180 | Mundo 1-2 | x=1375.1
+Episódio 181 | Mundo 1-2 | x=-208.0
+Episódio 200 | Mundo 1-2 | x=2127.1
+Episódio 166 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=-208.0
+Episódio 201 | Mundo 1-2 | x=-208.0
+Episódio 180 | Mundo 1-2 | x=-208.0
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 191 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=-208.0
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 206 | Mundo 1-2 | x=1938.9
+Episódio 207 | Mundo 1-2 | x=-208.0
+Episódio 167 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 205         |
+|    ep_rew_mean          | 102         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 64          |
+|    time_elapsed         | 7387        |
+|    total_timesteps      | 17610864    |
+| train/                  |             |
+|    approx_kl            | 0.058654506 |
+|    clip_fraction        | 0.216       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.683      |
+|    explained_variance   | 0.893       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.027       |
+|    n_updates            | 34880       |
+|    policy_gradient_loss | -0.032      |
+|    value_loss           | 0.458       |
+-----------------------------------------
+Episódio 202 | Mundo 1-2 | x=2119.4
+Episódio 191 | Mundo 1-2 | x=-208.0
+Episódio 203 | Mundo 1-2 | x=1939.0
+Episódio 204 | Mundo 1-2 | x=-208.0
+Episódio 197 | Mundo 1-2 | x=-208.0
+Episódio 180 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=2315.4
+Episódio 181 | Mundo 1-2 | x=1103.4
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=1497.3
+Episódio 186 | Mundo 1-2 | x=-208.0
+Episódio 182 | Mundo 1-2 | x=2321.5
+Episódio 184 | Mundo 1-2 | x=1513.9
+Episódio 192 | Mundo 1-2 | x=-208.0
+Episódio 168 | Mundo 1-2 | x=-208.0
+Episódio 183 | Mundo 1-2 | x=880.3
+Episódio 205 | Mundo 1-2 | x=-208.0
+Episódio 186 | Mundo 1-2 | x=-208.0
+Episódio 184 | Mundo 1-2 | x=2098.6
+Episódio 208 | Mundo 1-2 | x=1708.3
+Episódio 181 | Mundo 1-2 | x=2071.1
+Episódio 185 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=-208.0
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=2082.7
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 210        |
+|    ep_rew_mean          | 106        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 65         |
+|    time_elapsed         | 7484       |
+|    total_timesteps      | 17617008   |
+| train/                  |            |
+|    approx_kl            | 0.07123383 |
+|    clip_fraction        | 0.231      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.67      |
+|    explained_variance   | 0.911      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.105      |
+|    n_updates            | 34890      |
+|    policy_gradient_loss | -0.0303    |
+|    value_loss           | 0.348      |
+----------------------------------------
+Episódio 182 | Mundo 1-2 | x=1566.9
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 193 | Mundo 1-2 | x=2317.3
+Episódio 186 | Mundo 1-2 | x=2111.3
+Episódio 209 | Mundo 1-2 | x=2090.7
+Episódio 186 | Mundo 1-2 | x=2079.4
+Episódio 194 | Mundo 1-2 | x=1779.1
+Episódio 199 | Mundo 1-2 | x=-208.0
+Episódio 169 | Mundo 1-2 | x=2320.4
+Episódio 195 | Mundo 1-2 | x=1934.4
+Episódio 196 | Mundo 1-2 | x=1942.0
+Episódio 197 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=-208.0
+Episódio 210 | Mundo 1-2 | x=1813.9
+Episódio 193 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=1940.4
+Episódio 189 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=-208.0
+Episódio 206 | Mundo 1-2 | x=914.9
+Episódio 207 | Mundo 1-2 | x=1340.0
+Episódio 208 | Mundo 1-2 | x=2074.2
+Episódio 170 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=1912.2
+Episódio 186 | Mundo 1-2 | x=2108.7
+Episódio 209 | Mundo 1-2 | x=2070.9
+Episódio 187 | Mundo 1-2 | x=525.2
+Episódio 188 | Mundo 1-2 | x=-208.0
+Episódio 211 | Mundo 1-2 | x=-208.0
+Episódio 210 | Mundo 1-2 | x=2083.9
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 200 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=-208.0
+Episódio 211 | Mundo 1-2 | x=1940.5
+Episódio 212 | Mundo 1-2 | x=-208.0
+Episódio 185 | Mundo 1-2 | x=2323.8
+Episódio 198 | Mundo 1-2 | x=1153.7
+Episódio 190 | Mundo 1-2 | x=2185.8
+Episódio 191 | Mundo 1-2 | x=2085.6
+Episódio 194 | Mundo 1-2 | x=431.8
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 209         |
+|    ep_rew_mean          | 107         |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 66          |
+|    time_elapsed         | 7614        |
+|    total_timesteps      | 17623152    |
+| train/                  |             |
+|    approx_kl            | 0.062513016 |
+|    clip_fraction        | 0.237       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.666      |
+|    explained_variance   | 0.903       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0979      |
+|    n_updates            | 34900       |
+|    policy_gradient_loss | -0.0333     |
+|    value_loss           | 0.316       |
+-----------------------------------------
+Episódio 188 | Mundo 1-2 | x=-208.0
+Episódio 186 | Mundo 1-2 | x=1498.8
+Episódio 171 | Mundo 1-2 | x=2324.1
+Episódio 172 | Mundo 1-2 | x=2077.9
+Episódio 188 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=-208.0
+Episódio 199 | Mundo 1-2 | x=2312.0
+Episódio 213 | Mundo 1-2 | x=2470.1
+Episódio 214 | Mundo 1-2 | x=-208.0
+Episódio 187 | Mundo 1-2 | x=2074.1
+Episódio 212 | Mundo 1-2 | x=-208.0
+Episódio 173 | Mundo 1-2 | x=-208.0
+Episódio 189 | Mundo 1-2 | x=2078.6
+Episódio 200 | Mundo 1-2 | x=872.5
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 201 | Mundo 1-2 | x=790.0
+Episódio 202 | Mundo 1-2 | x=1932.5
+Episódio 203 | Mundo 1-2 | x=-208.0
+Episódio 188 | Mundo 1-2 | x=-208.0
+Episódio 213 | Mundo 1-2 | x=-208.0
+Episódio 189 | Mundo 1-2 | x=1714.5
+Episódio 195 | Mundo 1-2 | x=2071.8
+Episódio 201 | Mundo 1-2 | x=-208.0
+Episódio 189 | Mundo 1-2 | x=2072.4
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 190 | Mundo 1-2 | x=-208.0
+Episódio 189 | Mundo 1-2 | x=2170.7
+Episódio 190 | Mundo 1-2 | x=2075.0
+Episódio 196 | Mundo 1-2 | x=2079.6
+Episódio 191 | Mundo 1-2 | x=2085.3
+Episódio 191 | Mundo 1-2 | x=2183.9
+Episódio 193 | Mundo 1-2 | x=2136.5
+Episódio 214 | Mundo 1-2 | x=1936.6
+Episódio 215 | Mundo 1-2 | x=304.0
+Episódio 174 | Mundo 1-2 | x=1508.3
+Episódio 215 | Mundo 1-2 | x=-208.0
+Episódio 197 | Mundo 1-2 | x=-208.0
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 203        |
+|    ep_rew_mean          | 106        |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 67         |
+|    time_elapsed         | 7737       |
+|    total_timesteps      | 17629296   |
+| train/                  |            |
+|    approx_kl            | 0.06662111 |
+|    clip_fraction        | 0.223      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.664     |
+|    explained_variance   | 0.915      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0115     |
+|    n_updates            | 34910      |
+|    policy_gradient_loss | -0.0357    |
+|    value_loss           | 0.306      |
+----------------------------------------
+Episódio 192 | Mundo 1-2 | x=2089.7
+Episódio 192 | Mundo 1-2 | x=2086.3
+Episódio 204 | Mundo 1-2 | x=-208.0
+Episódio 191 | Mundo 1-2 | x=-208.0
+Episódio 189 | Mundo 1-2 | x=1447.9
+Episódio 194 | Mundo 1-2 | x=-208.0
+Episódio 191 | Mundo 1-2 | x=2071.2
+Episódio 193 | Mundo 1-2 | x=-208.0
+Episódio 175 | Mundo 1-2 | x=-208.0
+Episódio 193 | Mundo 1-2 | x=-208.0
+Episódio 202 | Mundo 1-2 | x=1531.8
+Episódio 203 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=1930.7
+Episódio 199 | Mundo 1-2 | x=-208.0
+Episódio 205 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=1932.0
+Episódio 193 | Mundo 1-2 | x=1286.5
+Episódio 216 | Mundo 1-2 | x=-208.0
+Episódio 204 | Mundo 1-2 | x=-208.0
+Episódio 216 | Mundo 1-2 | x=814.1
+Episódio 190 | Mundo 1-2 | x=2124.6
+Episódio 194 | Mundo 1-2 | x=1939.0
+Episódio 195 | Mundo 1-2 | x=2319.8
+Episódio 194 | Mundo 1-2 | x=2077.6
+Episódio 200 | Mundo 1-2 | x=2078.9
+Episódio 201 | Mundo 1-2 | x=-208.0
+Episódio 191 | Mundo 1-2 | x=1006.1
+Episódio 196 | Mundo 1-2 | x=2314.8
+Episódio 206 | Mundo 1-2 | x=2083.3
+Episódio 217 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=-208.0
+Episódio 195 | Mundo 1-2 | x=1940.0
+Episódio 196 | Mundo 1-2 | x=-208.0
+Episódio 195 | Mundo 1-2 | x=2324.6
+Episódio 194 | Mundo 1-2 | x=-208.0
+Episódio 197 | Mundo 1-2 | x=-208.0
+Episódio 176 | Mundo 1-2 | x=-208.0
+Episódio 207 | Mundo 1-2 | x=-208.0
+Episódio 192 | Mundo 1-2 | x=547.9
+Episódio 197 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=2317.4
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 181        |
+|    ep_rew_mean          | 93.5       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 68         |
+|    time_elapsed         | 7866       |
+|    total_timesteps      | 17635440   |
+| train/                  |            |
+|    approx_kl            | 0.07010422 |
+|    clip_fraction        | 0.233      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.635     |
+|    explained_variance   | 0.892      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0151     |
+|    n_updates            | 34920      |
+|    policy_gradient_loss | -0.0344    |
+|    value_loss           | 0.388      |
+----------------------------------------
+Episódio 217 | Mundo 1-2 | x=-208.0
+Episódio 208 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=-208.0
+Episódio 195 | Mundo 1-2 | x=-208.0
+Episódio 197 | Mundo 1-2 | x=2383.7
+Episódio 205 | Mundo 1-2 | x=1802.8
+Episódio 218 | Mundo 1-2 | x=-208.0
+Episódio 193 | Mundo 1-2 | x=-208.0
+Episódio 193 | Mundo 1-2 | x=-208.0
+Episódio 202 | Mundo 1-2 | x=-208.0
+Episódio 194 | Mundo 1-2 | x=414.1
+Episódio 198 | Mundo 1-2 | x=-208.0
+Episódio 206 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=-208.0
+Episódio 177 | Mundo 1-2 | x=-208.0
+Episódio 195 | Mundo 1-2 | x=-208.0
+Episódio 194 | Mundo 1-2 | x=2085.5
+Episódio 209 | Mundo 1-2 | x=-208.0
+Episódio 218 | Mundo 1-2 | x=1863.3
+Episódio 219 | Mundo 1-2 | x=1703.5
+Episódio 203 | Mundo 1-2 | x=-208.0
+Episódio 199 | Mundo 1-2 | x=1935.1
+Episódio 200 | Mundo 1-2 | x=-208.0
+Episódio 199 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=1896.3
+Episódio 197 | Mundo 1-2 | x=-208.0
+Episódio 219 | Mundo 1-2 | x=-208.0
+Episódio 178 | Mundo 1-2 | x=306.6
+Episódio 195 | Mundo 1-2 | x=2074.9
+Episódio 200 | Mundo 1-2 | x=-208.0
+Episódio 199 | Mundo 1-2 | x=-208.0
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 188         |
+|    ep_rew_mean          | 98          |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 69          |
+|    time_elapsed         | 7967        |
+|    total_timesteps      | 17641584    |
+| train/                  |             |
+|    approx_kl            | 0.059498888 |
+|    clip_fraction        | 0.232       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -0.689      |
+|    explained_variance   | 0.853       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.215       |
+|    n_updates            | 34930       |
+|    policy_gradient_loss | -0.0282     |
+|    value_loss           | 0.685       |
+-----------------------------------------
+Episódio 220 | Mundo 1-2 | x=2083.0
+Episódio 207 | Mundo 1-2 | x=2126.9
+Episódio 201 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=-208.0
+Episódio 201 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=2177.7
+Episódio 204 | Mundo 1-2 | x=-208.0
+Episódio 221 | Mundo 1-2 | x=737.9
+Episódio 199 | Mundo 1-2 | x=-208.0
+Episódio 179 | Mundo 1-2 | x=-208.0
+Episódio 196 | Mundo 1-2 | x=1933.0
+Episódio 197 | Mundo 1-2 | x=345.9
+Episódio 210 | Mundo 1-2 | x=-208.0
+Episódio 200 | Mundo 1-2 | x=-208.0
+Episódio 202 | Mundo 1-2 | x=2075.1
+Episódio 220 | Mundo 1-2 | x=-208.0
+Episódio 222 | Mundo 1-2 | x=514.6
+Episódio 211 | Mundo 1-2 | x=1940.4
+Episódio 212 | Mundo 1-2 | x=2072.4
+Episódio 203 | Mundo 1-2 | x=-208.0
+Episódio 202 | Mundo 1-2 | x=2074.3
+Episódio 180 | Mundo 1-2 | x=2073.6
+Episódio 200 | Mundo 1-2 | x=2315.2
+Episódio 197 | Mundo 1-2 | x=2070.3
+Episódio 208 | Mundo 1-2 | x=2150.1
+Episódio 201 | Mundo 1-2 | x=2075.7
+Episódio 209 | Mundo 1-2 | x=2077.0
+Episódio 213 | Mundo 1-2 | x=2071.1
+Episódio 203 | Mundo 1-2 | x=2179.3
+Episódio 181 | Mundo 1-2 | x=2083.5
+Episódio 204 | Mundo 1-2 | x=-208.0
+Episódio 223 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=-208.0
+Episódio 205 | Mundo 1-2 | x=-208.0
+Episódio 198 | Mundo 1-2 | x=1710.2
+Episódio 204 | Mundo 1-2 | x=750.1
+Episódio 202 | Mundo 1-2 | x=-208.0
+Episódio 210 | Mundo 1-2 | x=1709.6
+Episódio 214 | Mundo 1-2 | x=-208.0
+Episódio 201 | Mundo 1-2 | x=517.6
+Episódio 182 | Mundo 1-2 | x=-208.0
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 185       |
+|    ep_rew_mean          | 93.8      |
+| time/                   |           |
+|    fps                  | 53        |
+|    iterations           | 70        |
+|    time_elapsed         | 8096      |
+|    total_timesteps      | 17647728  |
+| train/                  |           |
+|    approx_kl            | 0.0758254 |
+|    clip_fraction        | 0.231     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -0.623    |
+|    explained_variance   | 0.813     |
+|    learning_rate        | 0.0001    |
+|    loss                 | 0.124     |
+|    n_updates            | 34940     |
+|    policy_gradient_loss | -0.0304   |
+|    value_loss           | 0.679     |
+---------------------------------------
+Episódio 206 | Mundo 1-2 | x=2134.3
+Episódio 205 | Mundo 1-2 | x=-208.0
+Episódio 221 | Mundo 1-2 | x=1945.8
+Episódio 222 | Mundo 1-2 | x=1939.7
+Episódio 223 | Mundo 1-2 | x=-208.0
+Episódio 199 | Mundo 1-2 | x=-208.0
+Episódio 205 | Mundo 1-2 | x=-208.0
+Episódio 211 | Mundo 1-2 | x=-208.0
+Episódio 207 | Mundo 1-2 | x=-208.0
+Episódio 203 | Mundo 1-2 | x=-208.0
+Episódio 215 | Mundo 1-2 | x=1938.6
+Episódio 216 | Mundo 1-2 | x=-208.0
+Episódio 224 | Mundo 1-2 | x=-208.0
+Episódio 204 | Mundo 1-2 | x=-208.0
+Episódio 224 | Mundo 1-2 | x=1937.1
+Episódio 225 | Mundo 1-2 | x=-208.0
+Episódio 199 | Mundo 1-2 | x=2074.7
+Episódio 208 | Mundo 1-2 | x=2076.6
+Episódio 183 | Mundo 1-2 | x=-208.0
+Episódio 206 | Mundo 1-2 | x=2085.9
+Episódio 202 | Mundo 1-2 | x=-208.0
+Episódio 206 | Mundo 1-2 | x=304.8
+Episódio 200 | Mundo 1-2 | x=-208.0
+Episódio 209 | Mundo 1-2 | x=1250.5
+Episódio 210 | Mundo 1-2 | x=-208.0
+Episódio 207 | Mundo 1-2 | x=-208.0
+Episódio 211 | Mundo 1-2 | x=-208.0
+Episódio 200 | Mundo 1-2 | x=-208.0
+Episódio 217 | Mundo 1-2 | x=-208.0
+Episódio 212 | Mundo 1-2 | x=-208.0
+Episódio 207 | Mundo 1-2 | x=1930.7
+Episódio 208 | Mundo 1-2 | x=-208.0
+Episódio 225 | Mundo 1-2 | x=2074.8
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 188        |
+|    ep_rew_mean          | 95.5       |
+| time/                   |            |
+|    fps                  | 53         |
+|    iterations           | 71         |
+|    time_elapsed         | 8214       |
+|    total_timesteps      | 17653872   |
+| train/                  |            |
+|    approx_kl            | 0.08504335 |
+|    clip_fraction        | 0.242      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -0.659     |
+|    explained_variance   | 0.87       |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.18       |
+|    n_updates            | 34950      |
+|    policy_gradient_loss | -0.0411    |
+|    value_loss           | 0.493      |
+----------------------------------------
+Episódio 226 | Mundo 1-2 | x=-208.0
+Episódio 184 | Mundo 1-2 | x=-208.0
+Episódio 203 | Mundo 1-2 | x=307.6
+Episódio 204 | Mundo 1-2 | x=2097.0
+Episódio 218 | Mundo 1-2 | x=-208.0
+Episódio 205 | Mundo 1-2 | x=-208.0
