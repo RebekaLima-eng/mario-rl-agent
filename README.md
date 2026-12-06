@@ -27,6 +27,8 @@ Projeto Final da disciplina **Inteligência Artificial 2026.2**, Departamento de
 
 A integração com Super Mario Bros. Remastered 1.1-stable abre o Mundo 1-1 ao lado da visão do agente, da política e das métricas do episódio. Execute a partir da raiz do projeto em uma sessão gráfica Linux com X11 ou XWayland e Python com suporte a Tk. O executável, o pacote de dados, as bibliotecas e a ROM local ficam em `Jogo_base/`. O lançamento cria um perfil temporário para os episódios.
 
+Em Linux x86-64, `bash Jogo_base/instalar.sh` baixa e verifica o pacote da [release oficial 1.1-stable](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/releases/tag/1.1-stable). O script usa `curl`, `unzip` e `sha256sum`. Depois, coloque sua própria ROM original de Super Mario Bros. (`.nes`) em `Jogo_base/`. O [FAQ do Remastered](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Frequently-Asked-Questions#how-can-i-dump-a-rom-of-super-mario-bros-to-play-smb1r) descreve como preparar a ROM.
+
 ```bash
 # Preparar o ambiente em um novo checkout (Python 3.12, CPU)
 uv venv --python 3.12 .venv
@@ -59,6 +61,8 @@ O PPO atualiza os pesos em lotes de 64 decisões. Os CSVs em `logs/` registram o
 
 O estudo do artigo (`plan.md`) compara quatro recompensas (R0 a R3, em `src/remaster/rewards.py`) com um Double DQN dueling (`src/remaster/dqn.py`) e, depois, o DQN com o PPO. Os dois usam a mesma rede: três convoluções e uma projeção de 512 unidades. A fila em `configs/estudo.toml` treina e avalia cada execução, pula as que já terminaram e grava tudo em `results/runs/<algo>-<recompensa>-s<semente>/` (`monitor.csv`, `config.json`, `checkpoints/`, `modelo.zip` e `avaliacao-modelo.csv`).
 
+Os modelos finais disponíveis dos experimentos estão em `results/runs/<execução>/modelo.zip`. Para execuções com treino salvo em etapas, a pasta `checkpoints/` contém o arquivo com mais decisões registradas no backup.
+
 ```bash
 .venv/bin/python -m src.remaster.estudo piloto --listar     # execuções e estado
 .venv/bin/python -m src.remaster.estudo piloto --paralelo 2   # piloto (semente 99), 2 execuções por vez
@@ -74,7 +78,7 @@ O estudo do artigo (`plan.md`) compara quatro recompensas (R0 a R3, em `src/rema
 .venv/bin/python -m src.remaster.run assistir --run dqn-R3-s0 --intervalo 2  # 1 episódio por checkpoint
 ```
 
-Cada execução guarda 21 modelos em `checkpoints/`: o agente antes de aprender (`modelo_0_steps.zip`) e um a cada 5% do orçamento (`--checkpoint` muda o intervalo). Depois do treino, são cerca de 27 MB por modelo DQN e 20 MB por PPO (incluem o estado do otimizador), uns 13 GB para o estudo inteiro. Eles não vão para o git (`*.zip`), então faça um backup. A avaliação usa ação gulosa com ε = 0,05 no DQN e a ação sorteada da política no PPO. O modo `assistir` joga um episódio com cada checkpoint em ordem, em tempo real, para gravar a evolução do aprendizado. Ele anota cada episódio em `results/runs/<execução>/assistir-<data>.md`, com horário, tempo desde o início, modelo, decisões de treino, resultado e distância, para localizar cada modelo na gravação.
+Cada execução guarda 21 modelos em `checkpoints/`: o agente antes de aprender (`modelo_0_steps.zip`) e um a cada 5% do orçamento (`--checkpoint` muda o intervalo). Depois do treino, são cerca de 27 MB por modelo DQN e 20 MB por PPO (incluem o estado do otimizador), uns 13 GB para o estudo inteiro. Guarde uma cópia local da sequência completa de checkpoints para acompanhar a evolução do treino. A avaliação usa ação gulosa com ε = 0,05 no DQN e a ação sorteada da política no PPO. O modo `assistir` joga um episódio com cada checkpoint em ordem, em tempo real, para gravar a evolução do aprendizado. Ele anota cada episódio em `results/runs/<execução>/assistir-<data>.md`, com horário, tempo desde o início, modelo, decisões de treino, resultado e distância, para localizar cada modelo na gravação.
 
 A fila abre o painel e usa o modo rápido por padrão (`--sem-painel` e `--tempo-real` desligam). Com `--paralelo N`, cada execução tem o próprio jogo e painel, a saída vai para `results/runs/<nome>/saida.log`, e uma execução só começa se couber na memória livre (DQN cerca de 2,5 GB, PPO cerca de 1 GB). Nesta máquina, 2 em paralelo rendem cerca de 23% a mais que 1, e 3 ou 4 não rendem mais. No modo rápido, o jogo roda com `--fixed-fps 60` e sem limite de FPS: cada quadro continua valendo 1/60 s de física, mas sem esperar o relógio. Um novo episódio recomeça o 1-1 dentro do próprio jogo, pelo mesmo caminho de `reset_values()` e `reload_level()` que o jogo usa, e só reabre o processo se esse reinício falhar. Com a mesma sequência de ações, as trajetórias em `results/medicao/` são idênticas nos modos normal e rápido, com e sem reabrir o jogo. Com o painel, ao carregar um DQN, as barras mostram softmax dos valores Q, que não é uma probabilidade de política. Os testes rodam com `.venv/bin/python -m unittest tests.test_remaster`.
 
