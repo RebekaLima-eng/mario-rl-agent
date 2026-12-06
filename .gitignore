@@ -23,6 +23,9 @@ wandb/
 *.zip
 *.pt
 *.pth
+!/models/ensaio.zip
+!/models/ppo-remaster.zip
+!/models/ppo-rl-puro-bandeira.zip
 
 # Videos pesados
 results/*.mp4

@@ -47,6 +47,8 @@ uv pip install --python .venv/bin/python --torch-backend cpu -r src/remaster/req
 
 O atalho `./jogar.sh` abre a partida manual e carrega `models/ppo-remaster.zip` quando esse arquivo existe. Nos comandos Python, sem `--model`, a rede começa com pesos aleatórios. No modo manual, a ação destacada é a sugestão mais provável. No treino e no modo agente, o destaque mostra a ação amostrada. O diagrama mostra neurônios selecionados e até três das conexões mais fortes por destino entre os nós visíveis. Os traços percorrem as conexões visíveis e os rótulos mostram as probabilidades das seis ações. As métricas ao lado do mapa mostram a distância atual e máxima, o retorno acumulado e o resultado do episódio anterior. As barras abaixo do jogo mostram ao vivo a probabilidade de cada uma das seis ações, com a ação escolhida destacada.
 
+Os pesos disponíveis em `models/` incluem `ensaio.zip`, `ppo-remaster.zip` e `ppo-rl-puro-bandeira.zip` (fase 1-1). Para usar `avaliar --mundo`, coloque também os pesos das fases 1-2, 1-3 e 1-4 listados em `plano-bandeira.md` na pasta `models/`.
+
 A cada quatro passos de física, o mod recorta os 23% superiores da imagem e envia o restante em um quadro de 84 × 84 em cinza. A rede recebe os quatro últimos quadros. O painel também mostra uma grade 16 × 15 baseada nas colisões do terreno e nas posições de Mario e dos inimigos. A borda rosa indica a região aproximada capturada pela CNN. Três convoluções da NatureCNN extraem 128 características, compartilhadas entre a política de seis ações e a estimativa de valor do PPO. A recompensa soma o novo avanço horizontal em blocos de 16 pixels, desconta 0,01 por decisão, aplica −5 por morte e +15 ao alcançar a saída. O treino reinicia no 1-1 após morte, chegada, 150 decisões sem avanço ou 1.800 decisões no episódio.
 
 Cada neurônio aparece como um círculo, e quanto mais claro, maior a ativação da unidade. As linhas cinza mostram as três conexões mais fortes de cada destino, com espessura e brilho proporcionais ao |peso|. Em dourado aparece o caminho da decisão: a partir da ação escolhida, as conexões em que ativação × peso mais contribuem, camada por camada. O mesmo dourado marca a barra da ação escolhida. O botão Maximizar no topo, ou a tecla F11, amplia o painel e o jogo para a tela inteira.
@@ -104,7 +106,7 @@ mario-rl-agent/
 ├── .gitignore
 ├── src/            # código: ambiente, wrappers, treino e avaliação
 ├── configs/        # hiperparâmetros dos experimentos
-├── models/         # checkpoints treinados (não versionados)
+├── models/         # pesos treinados para execução local
 ├── results/        # curvas, tabelas e vídeos dos experimentos
 ├── docs/           # artigo, slides e figuras
 └── notebooks/      # análises exploratórias
@@ -179,7 +181,7 @@ python src/record.py --model models/ppo_base.zip --out results/ppo_base.mp4
 
 ## Aviso sobre direitos autorais
 
-*Super Mario Bros.* é propriedade da Nintendo. Este repositório contém apenas código próprio, com fins educacionais. ROMs e binários do jogo **não** são versionados.
+*Super Mario Bros.* é propriedade da Nintendo. O código do agente e os pesos treinados são disponibilizados para fins educacionais. A ROM e os binários usados na execução local ficam em `Jogo_base/`.
 
 ## Autora
 
