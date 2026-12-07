@@ -32,9 +32,7 @@ func _ready():
 	manual = OS.get_environment("MARIO_RL_MANUAL") == "1"
 	if OS.has_environment("MARIO_RL_LEVEL"):
 		level = OS.get_environment("MARIO_RL_LEVEL")
-	world_num = int(level.get_slice("-", 0))
-	level_num = int(level.get_slice("-", 1))
-	stage_prefix = "res://Scenes/Levels/SMB1/World%d/%s" % [world_num, level]
+	set_level(level)
 	if OS.get_environment("MARIO_RL_FAST") == "1":
 		fast_mode()
 	var dimensions := OS.get_environment("MARIO_RL_EMBED_SIZE").split(",", false)
@@ -143,6 +141,8 @@ func _physics_process(_delta):
 	if command.has("reset"):
 		spawn_top = float(command.get("spawn_top", -2000.0))
 		spawn_air = command.get("spawn_air")
+		if command.has("level"):
+			set_level(str(command.level))
 		restart_episode(player, command.get("spawn_x"))
 		return
 	if not manual:
@@ -154,6 +154,14 @@ func _physics_process(_delta):
 				event.action = BUTTONS[i]
 				event.pressed = pressed
 				Input.parse_input_event(event)
+
+# A fase vem de MARIO_RL_LEVEL ao abrir e pode mudar a cada reinício ("level" no comando):
+# restart_episode recarrega a fase a partir de world_num/level_num, sem reabrir o jogo.
+func set_level(name: String):
+	level = name
+	world_num = int(level.get_slice("-", 0))
+	level_num = int(level.get_slice("-", 1))
+	stage_prefix = "res://Scenes/Levels/SMB1/World%d/%s" % [world_num, level]
 
 func on_axe():
 	axe_hit = true

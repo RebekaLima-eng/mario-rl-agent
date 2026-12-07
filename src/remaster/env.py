@@ -122,8 +122,10 @@ class MarioEnv(gym.Env):
                 if not self.reader.readline(30000):
                     break
         except (OSError, ValueError):
-            pass  # a cena mudou e o mod parou de mandar quadros: fim da demonstração da fase
-        self.stop_game()
+            # A cena mudou e o mod parou de mandar quadros: o próximo reset reabre o jogo.
+            self.stop_game()
+            return
+        self.conn.settimeout(90)
 
     def set_level(self, level, full_jump=False):
         """Troca de fase com o painel aberto: o próximo reset reabre o jogo na fase nova."""
@@ -131,7 +133,9 @@ class MarioEnv(gym.Env):
         self.full_jump = full_jump and not self.manual
         self.origin = self.frontier = None
         self.death_xs.clear()
-        self.stop_game()
+        self.stall_streak = 0  # o reinício leva a fase nova ao mod, que troca sem reabrir o jogo
+        if self.dashboard:
+            self.dashboard.stage = level
 
     def stop_game(self):
         if self.process and self.process.poll() is None:
@@ -182,7 +186,7 @@ class MarioEnv(gym.Env):
         if not self.conn or not self.process or self.process.poll() is not None:
             return None
         try:
-            command = dict(reset=True)
+            command = dict(reset=True, level=self.level)
             if spawn_x is not None:
                 command["spawn_x"] = float(spawn_x)
                 # 1-2: o raio começa abaixo do teto, senão o Mario nasce em cima dele.
@@ -269,7 +273,8 @@ class MarioEnv(gym.Env):
                        MARIO_RL_MANUAL=str(int(self.manual)),
                        MARIO_RL_FAST=str(int(self.fast)), MARIO_RL_LEVEL=self.level)
             launch = [GAME / "SMB1R.x86_64"]
-            if not self.manual:
+            # MARIO_RL_AUDIO=1 deixa o som do jogo ligado com o agente (vídeo com música).
+            if not self.manual and os.environ.get("MARIO_RL_AUDIO") != "1":
                 launch += ["--audio-driver", "Dummy"]
             if self.fast:
                 launch += ["--fixed-fps", "60", "--disable-vsync"]

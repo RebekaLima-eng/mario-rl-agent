@@ -8,6 +8,7 @@ map, the path through the network to the chosen action, and that action's bar.
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import math
+import os
 import time
 import tkinter as tk
 
@@ -86,6 +87,10 @@ class Dashboard:
         self.root.minsize(500, 338)
         self.scale = min(1.0, self.root.winfo_screenwidth() / 1024,
                          (self.root.winfo_screenheight() - 70) / 676)
+        # MARIO_RL_ESCALA abre o painel maior (ex.: 1.45 para gravar vídeo). O jogo nasce no
+        # tamanho do painel; aumentar a janela depois deixa a fase aberta com borda preta.
+        if os.environ.get("MARIO_RL_ESCALA"):
+            self.scale = float(os.environ["MARIO_RL_ESCALA"])
         self.canvas = tk.Canvas(self.root, width=self.px(1000), height=self.px(676),
                                 bg=BACKGROUND, highlightthickness=0)
         self.canvas.place(relx=.5, rely=.5, anchor="center")
