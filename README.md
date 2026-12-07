@@ -49,7 +49,7 @@ uv pip install --python .venv/bin/python --torch-backend cpu -r src/remaster/req
 
 O atalho `./jogar.sh` abre a partida manual e carrega `models/ppo-remaster.zip` quando esse arquivo existe. Nos comandos Python, sem `--model`, a rede começa com pesos aleatórios. No modo manual, a ação destacada é a sugestão mais provável. No treino e no modo agente, o destaque mostra a ação amostrada. O diagrama mostra neurônios selecionados e até três das conexões mais fortes por destino entre os nós visíveis. Os traços percorrem as conexões visíveis e os rótulos mostram as probabilidades das seis ações. As métricas ao lado do mapa mostram a distância atual e máxima, o retorno acumulado e o resultado do episódio anterior. As barras abaixo do jogo mostram ao vivo a probabilidade de cada uma das seis ações, com a ação escolhida destacada.
 
-Os pesos disponíveis em `models/` incluem `ensaio.zip`, `ppo-remaster.zip` e `ppo-rl-puro-bandeira.zip` (fase 1-1). Para usar `avaliar --mundo`, coloque também os pesos das fases 1-2, 1-3 e 1-4 listados em `plano-bandeira.md` na pasta `models/`.
+Os pesos disponíveis em `models/` incluem `ensaio.zip`, `ppo-remaster.zip` e `ppo-rl-puro-bandeira.zip` (fase 1-1). Para usar `avaliar --mundo`, coloque também em `models/` os arquivos `ppo-rl-puro-1-2.zip`, `ppo-rl-puro-1-3.zip` e `ppo-rl-puro-1-4.zip`.
 
 A cada quatro passos de física, o mod recorta os 23% superiores da imagem e envia o restante em um quadro de 84 × 84 em cinza. A rede recebe os quatro últimos quadros. O painel também mostra uma grade 16 × 15 baseada nas colisões do terreno e nas posições de Mario e dos inimigos. A borda rosa indica a região aproximada capturada pela CNN. Três convoluções da NatureCNN extraem 128 características, compartilhadas entre a política de seis ações e a estimativa de valor do PPO. A recompensa soma o novo avanço horizontal em blocos de 16 pixels, desconta 0,01 por decisão, aplica −5 por morte e +15 ao alcançar a saída. O treino reinicia no 1-1 após morte, chegada, 150 decisões sem avanço ou 1.800 decisões no episódio.
 
@@ -59,7 +59,7 @@ O PPO atualiza os pesos em lotes de 64 decisões. Os CSVs em `logs/` registram o
 
 ### Estudo: recompensas, DQN e PPO
 
-O estudo do artigo (`plan.md`) compara quatro recompensas (R0 a R3, em `src/remaster/rewards.py`) com um Double DQN dueling (`src/remaster/dqn.py`) e, depois, o DQN com o PPO. Os dois usam a mesma rede: três convoluções e uma projeção de 512 unidades. A fila em `configs/estudo.toml` treina e avalia cada execução, pula as que já terminaram e grava tudo em `results/runs/<algo>-<recompensa>-s<semente>/` (`monitor.csv`, `config.json`, `checkpoints/`, `modelo.zip` e `avaliacao-modelo.csv`).
+O estudo do artigo compara quatro recompensas (R0 a R3, em `src/remaster/rewards.py`) com um Double DQN dueling (`src/remaster/dqn.py`) e, depois, o DQN com o PPO. Os dois usam a mesma rede: três convoluções e uma projeção de 512 unidades. A fila em `configs/estudo.toml` treina e avalia cada execução, pula as que já terminaram e grava tudo em `results/runs/<algo>-<recompensa>-s<semente>/` (`monitor.csv`, `config.json`, `checkpoints/`, `modelo.zip` e `avaliacao-modelo.csv`).
 
 Os modelos finais disponíveis dos experimentos estão em `results/runs/<execução>/modelo.zip`. Para execuções com treino salvo em etapas, a pasta `checkpoints/` contém o arquivo com mais decisões registradas no backup.
 
